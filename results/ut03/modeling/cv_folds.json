@@ -1,0 +1,59 @@
+[
+  {
+    "fit_runs": [
+      "asymmetric_seed43",
+      "asymmetric_seed44",
+      "high_seed43",
+      "high_seed44",
+      "low_seed43",
+      "low_seed44",
+      "medium_seed43",
+      "medium_seed44"
+    ],
+    "fold": 0,
+    "held_out_runs": [
+      "low_seed42",
+      "medium_seed42",
+      "high_seed42",
+      "asymmetric_seed42"
+    ]
+  },
+  {
+    "fit_runs": [
+      "asymmetric_seed42",
+      "asymmetric_seed44",
+      "high_seed42",
+      "high_seed44",
+      "low_seed42",
+      "low_seed44",
+      "medium_seed42",
+      "medium_seed44"
+    ],
+    "fold": 1,
+    "held_out_runs": [
+      "low_seed43",
+      "medium_seed43",
+      "high_seed43",
+      "asymmetric_seed43"
+    ]
+  },
+  {
+    "fit_runs": [
+      "asymmetric_seed42",
+      "asymmetric_seed43",
+      "high_seed42",
+      "high_seed43",
+      "low_seed42",
+      "low_seed43",
+      "medium_seed42",
+      "medium_seed43"
+    ],
+    "fold": 2,
+    "held_out_runs": [
+      "low_seed44",
+      "medium_seed44",
+      "high_seed44",
+      "asymmetric_seed44"
+    ]
+  }
+]

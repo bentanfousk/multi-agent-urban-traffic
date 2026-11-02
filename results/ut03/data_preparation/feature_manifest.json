@@ -1,0 +1,281 @@
+{
+  "checks": [
+    {
+      "check": "Peak thresholds re-derived from clean training targets",
+      "detail": "{'primary': 12, 'sensitivity': 5}",
+      "status": "PASS"
+    },
+    {
+      "check": "No run occurs in more than one official split",
+      "detail": "",
+      "status": "PASS"
+    },
+    {
+      "check": "Split column equals data/processed/splits.json for every run",
+      "detail": "",
+      "status": "PASS"
+    },
+    {
+      "check": "Official split sizes 12/4/4 runs",
+      "detail": "{'train': 12, 'validation': 4, 'test': 4}",
+      "status": "PASS"
+    },
+    {
+      "check": "primary: no excluded column in X",
+      "detail": "42 features",
+      "status": "PASS"
+    },
+    {
+      "check": "primary: every feature is a lag (t-10k, k>=0) or an anchor-time observation",
+      "detail": "",
+      "status": "PASS"
+    },
+    {
+      "check": "no_signal: no excluded column in X",
+      "detail": "40 features",
+      "status": "PASS"
+    },
+    {
+      "check": "no_signal: every feature is a lag (t-10k, k>=0) or an anchor-time observation",
+      "detail": "",
+      "status": "PASS"
+    },
+    {
+      "check": "primary/train: deterministic (hash identical for shuffled input)",
+      "detail": "b7d3b7dd4823cc49",
+      "status": "PASS"
+    },
+    {
+      "check": "primary/validation: deterministic (hash identical for shuffled input)",
+      "detail": "f1e597cbfc2033e3",
+      "status": "PASS"
+    },
+    {
+      "check": "primary/test: deterministic (hash identical for shuffled input)",
+      "detail": "ded44a6059086091",
+      "status": "PASS"
+    },
+    {
+      "check": "no_signal/train: deterministic (hash identical for shuffled input)",
+      "detail": "1d02c4a3cdd95b31",
+      "status": "PASS"
+    },
+    {
+      "check": "no_signal/validation: deterministic (hash identical for shuffled input)",
+      "detail": "134187e5d0d9773d",
+      "status": "PASS"
+    },
+    {
+      "check": "no_signal/test: deterministic (hash identical for shuffled input)",
+      "detail": "ac136b95841f02d7",
+      "status": "PASS"
+    },
+    {
+      "check": "No missing values in any X",
+      "detail": "",
+      "status": "PASS"
+    },
+    {
+      "check": "500 random samples: all lags, anchor features and labels equal the UT-02 raw records at the exact timestamps",
+      "detail": "0 mismatches",
+      "status": "PASS"
+    }
+  ],
+  "empty_lane_speed_mps": 13.89,
+  "excluded": [
+    "anchor_time_s",
+    "approach",
+    "approach_group",
+    "collision_affected",
+    "intersection_id",
+    "lane_id",
+    "phase_elapsed_s",
+    "quality_reason",
+    "quality_status",
+    "run_id",
+    "scenario_id",
+    "seed",
+    "split",
+    "target_queue_t_plus_30",
+    "target_time_s",
+    "tls_phase_index"
+  ],
+  "feature_sets": {
+    "no_signal": [
+      "queue_lag_0",
+      "queue_lag_1",
+      "queue_lag_2",
+      "queue_lag_3",
+      "queue_lag_4",
+      "queue_lag_5",
+      "queue_lag_6",
+      "queue_lag_7",
+      "queue_lag_8",
+      "queue_lag_9",
+      "queue_lag_10",
+      "queue_lag_11",
+      "queue_lag_12",
+      "vehicle_count_lag_0",
+      "vehicle_count_lag_1",
+      "vehicle_count_lag_2",
+      "vehicle_count_lag_3",
+      "vehicle_count_lag_4",
+      "vehicle_count_lag_5",
+      "vehicle_count_lag_6",
+      "vehicle_count_lag_7",
+      "vehicle_count_lag_8",
+      "vehicle_count_lag_9",
+      "vehicle_count_lag_10",
+      "vehicle_count_lag_11",
+      "vehicle_count_lag_12",
+      "mean_speed_lag_0",
+      "mean_speed_lag_1",
+      "mean_speed_lag_2",
+      "mean_speed_lag_3",
+      "mean_speed_lag_4",
+      "mean_speed_lag_5",
+      "mean_speed_lag_6",
+      "mean_speed_lag_7",
+      "mean_speed_lag_8",
+      "mean_speed_lag_9",
+      "mean_speed_lag_10",
+      "mean_speed_lag_11",
+      "mean_speed_lag_12",
+      "arrivals_10s"
+    ],
+    "primary": [
+      "queue_lag_0",
+      "queue_lag_1",
+      "queue_lag_2",
+      "queue_lag_3",
+      "queue_lag_4",
+      "queue_lag_5",
+      "queue_lag_6",
+      "queue_lag_7",
+      "queue_lag_8",
+      "queue_lag_9",
+      "queue_lag_10",
+      "queue_lag_11",
+      "queue_lag_12",
+      "vehicle_count_lag_0",
+      "vehicle_count_lag_1",
+      "vehicle_count_lag_2",
+      "vehicle_count_lag_3",
+      "vehicle_count_lag_4",
+      "vehicle_count_lag_5",
+      "vehicle_count_lag_6",
+      "vehicle_count_lag_7",
+      "vehicle_count_lag_8",
+      "vehicle_count_lag_9",
+      "vehicle_count_lag_10",
+      "vehicle_count_lag_11",
+      "vehicle_count_lag_12",
+      "mean_speed_lag_0",
+      "mean_speed_lag_1",
+      "mean_speed_lag_2",
+      "mean_speed_lag_3",
+      "mean_speed_lag_4",
+      "mean_speed_lag_5",
+      "mean_speed_lag_6",
+      "mean_speed_lag_7",
+      "mean_speed_lag_8",
+      "mean_speed_lag_9",
+      "mean_speed_lag_10",
+      "mean_speed_lag_11",
+      "mean_speed_lag_12",
+      "arrivals_10s",
+      "lane_signal_green",
+      "lane_signal_elapsed_s"
+    ]
+  },
+  "matrices": {
+    "no_signal/test": {
+      "columns": 40,
+      "rows": 25920,
+      "sha256": "ac136b95841f02d7862f989c926f07f795784f7d4e72d93a00099851641d0ff8"
+    },
+    "no_signal/train": {
+      "columns": 40,
+      "rows": 77760,
+      "sha256": "1d02c4a3cdd95b318626f95c65f5a1af18ed2a788b43232f7d210c9a9e3fced8"
+    },
+    "no_signal/validation": {
+      "columns": 40,
+      "rows": 25920,
+      "sha256": "134187e5d0d9773dbf3ad51a4d7941de479feedcee9ae9db5e843652f3e66881"
+    },
+    "primary/test": {
+      "columns": 42,
+      "rows": 25920,
+      "sha256": "ded44a6059086091a578c75ce000309e1d79288985e49e59a10c5b823663b09c"
+    },
+    "primary/train": {
+      "columns": 42,
+      "rows": 77760,
+      "sha256": "b7d3b7dd4823cc49ad313330634b1b8f0113e3b7955dd24b5027f0e8b4ddb582"
+    },
+    "primary/validation": {
+      "columns": 42,
+      "rows": 25920,
+      "sha256": "f1e597cbfc2033e3ed75def034e9ba35d8466971ed350045c5d952b1137a21e2"
+    }
+  },
+  "observed_signal_states_train": [
+    [
+      0.0,
+      2.0
+    ],
+    [
+      0.0,
+      7.0
+    ],
+    [
+      0.0,
+      12.0
+    ],
+    [
+      0.0,
+      17.0
+    ],
+    [
+      0.0,
+      22.0
+    ],
+    [
+      0.0,
+      27.0
+    ],
+    [
+      0.0,
+      32.0
+    ],
+    [
+      0.0,
+      37.0
+    ],
+    [
+      1.0,
+      5.0
+    ],
+    [
+      1.0,
+      10.0
+    ],
+    [
+      1.0,
+      15.0
+    ],
+    [
+      1.0,
+      20.0
+    ],
+    [
+      1.0,
+      25.0
+    ],
+    [
+      1.0,
+      30.0
+    ]
+  ]
+}

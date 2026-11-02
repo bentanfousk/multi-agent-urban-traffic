@@ -1,0 +1,6 @@
+{
+  "error": "[WinError 5] Acc\u00e8s refus\u00e9",
+  "error_type": "PermissionError",
+  "protocol_sha256": "88ac2c2062eb6cf28e8c247b56e6fff401c16aef3cec0f3294eee363eae8ebaa",
+  "status": "failed_after_start"
+}

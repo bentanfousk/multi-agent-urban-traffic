@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-10-30T02:09:15.063362+01:00 by Eclipse SUMO sumo 1.28.0
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\config\../network/urban.net.xml"/>
+        <route-files value="C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\data\routes\high_seed43.rou.xml"/>
+        <additional-files value="C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\config\traffic_lights.add.xml"/>
+    </input>
+
+    <output>
+        <summary-output value="C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\data\raw\runs\high_seed43\summary.xml"/>
+        <tripinfo-output value="C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\data\raw\runs\high_seed43\tripinfo.xml"/>
+        <collision-output value="C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\data\raw\runs\high_seed43\collisions.xml"/>
+        <statistic-output value="C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\data\raw\runs\high_seed43\statistics.xml"/>
+    </output>
+
+    <time>
+        <begin value="0"/>
+        <end value="4200"/>
+        <step-length value="1"/>
+    </time>
+
+    <processing>
+        <collision.action value="warn"/>
+        <collision.check-junctions value="true"/>
+    </processing>
+
+    <report>
+        <log value="C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\data\raw\runs\high_seed43\sumo.log"/>
+        <duration-log.statistics value="true"/>
+        <no-step-log value="true"/>
+    </report>
+
+    <traci_server>
+        <remote-port value="51261"/>
+    </traci_server>
+
+    <random_number>
+        <seed value="43"/>
+    </random_number>
+
+</sumoConfiguration>
+-->
+
+<collisions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/collision_file.xsd">
+    <collision time="4149.00" type="junction" lane=":J2_15_0" pos="6.04" collider="high_02314" victim="high_02303" colliderType="passenger" victimType="passenger" colliderSpeed="4.35" victimSpeed="3.63" colliderFront="300.95,303.18" colliderBack="297.69,299.58" victimFront="297.49,300.54" victimBack="300.83,297.02"/>
+</collisions>

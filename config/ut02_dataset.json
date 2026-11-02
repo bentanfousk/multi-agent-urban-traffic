@@ -1,0 +1,22 @@
+{
+  "description": "UT-02 dataset generation plan. Locked prediction specification: target = stopped-vehicle count (SUMO halting number) per incoming lane 30 s ahead; 120 s history sampled every 10 s.",
+  "sampling_interval_s": 10,
+  "history_s": 120,
+  "horizon_s": 30,
+  "scenarios": ["low", "medium", "high", "asymmetric"],
+  "seeds": [42, 43, 44, 45, 46],
+  "seed_policy": "Each seed regenerates the scenario's routes (demand/generate_routes.py) AND seeds SUMO, so runs with different seeds are independent demand realisations. Seed 42 reproduces the UT-01 route files byte-for-byte.",
+  "collision_policy": {
+    "scope": "junction",
+    "pre_event_s": 70,
+    "post_event_s": 140,
+    "rationale": "ANALYSIS ASSUMPTION, not a measured fact: one 70 s signal cycle before the first observed collision (the UT-01 victim was already stalled 35 s before impact) and two cycles after it (collision.action=warn lets vehicles continue). Observations of the collision junction's incoming lanes within the interval are flagged."
+  },
+  "split": {
+    "unit": "run",
+    "strategy": "scenario-stratified by seed: every scenario contributes the same seeds to each split",
+    "train_seeds": [42, 43, 44],
+    "validation_seeds": [45],
+    "test_seeds": [46]
+  }
+}

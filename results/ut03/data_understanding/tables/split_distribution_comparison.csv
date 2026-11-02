@@ -1,0 +1,9 @@
+scenario_id,comparison,ks_statistic,mean_difference
+low,train vs validation,0.0028,-0.0009
+low,train vs test,0.0049,0.0068
+medium,train vs validation,0.01,-0.0119
+medium,train vs test,0.0231,0.022
+high,train vs validation,0.0498,-1.0803
+high,train vs test,0.248,6.4878
+asymmetric,train vs validation,0.0083,-0.0207
+asymmetric,train vs test,0.0245,0.1122

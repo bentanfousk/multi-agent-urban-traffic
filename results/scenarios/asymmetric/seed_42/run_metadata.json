@@ -1,0 +1,82 @@
+{
+  "command": [
+    "C:\\Program Files (x86)\\SUMO\\bin\\sumo.exe",
+    "-c",
+    "C:\\Users\\LENOVO\\Documents\\Personal\\Projects\\urban-traffic\\config\\simulation.sumocfg",
+    "-r",
+    "C:\\Users\\LENOVO\\Documents\\Personal\\Projects\\urban-traffic\\routes\\asymmetric.rou.xml",
+    "--seed",
+    "42",
+    "--begin",
+    "0",
+    "--end",
+    "4200",
+    "--step-length",
+    "1",
+    "--tripinfo-output",
+    "C:\\Users\\LENOVO\\Documents\\Personal\\Projects\\urban-traffic\\results\\scenarios\\asymmetric\\seed_42\\tripinfo.xml",
+    "--summary-output",
+    "C:\\Users\\LENOVO\\Documents\\Personal\\Projects\\urban-traffic\\results\\scenarios\\asymmetric\\seed_42\\summary.xml",
+    "--statistic-output",
+    "C:\\Users\\LENOVO\\Documents\\Personal\\Projects\\urban-traffic\\results\\scenarios\\asymmetric\\seed_42\\statistics.xml",
+    "--collision-output",
+    "C:\\Users\\LENOVO\\Documents\\Personal\\Projects\\urban-traffic\\results\\scenarios\\asymmetric\\seed_42\\collisions.xml",
+    "--log",
+    "C:\\Users\\LENOVO\\Documents\\Personal\\Projects\\urban-traffic\\results\\scenarios\\asymmetric\\seed_42\\sumo.log",
+    "--remote-port",
+    "49479"
+  ],
+  "input_sha256": {
+    "config/simulation.sumocfg": "1d3ca1a200926d357688f56c5f5128911ff8b33c2fbd328227651aaaa956d232",
+    "config/traffic_lights.add.xml": "fe915d4257ec03904b6ed6eedcc893621d715f75b74995f2fc4745d9d054d033",
+    "demand/scenarios/asymmetric.json": "4c6172f6dcd00299e90a6618013b6652239c8b1f03ed0c3211bdf5dd6e017581",
+    "network/urban.net.xml": "d2ca91959adfebc712c13dab42ca605ce65bc18429756b71512dfbebd9591f06",
+    "routes/asymmetric.rou.xml": "4c349ef79d71871ff1d085a77ce03fd5f43fd3ed9e74bbd0f7060ce6d86ab123"
+  },
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.12",
+  "returncode": 0,
+  "route_file": "routes/asymmetric.rou.xml",
+  "run_id": null,
+  "scenario": "asymmetric",
+  "scenario_config": {
+    "arrival_process": "poisson",
+    "demand_begin_s": 0,
+    "demand_period_s": 3600,
+    "description": "Directional demand: 75% of arrivals from W1, W2, E1, E2 and 25% from N1, N2, S1, S2; expected East-West imbalance.",
+    "destination_policy": "uniform_over_other_boundary_exits",
+    "entry_weights": {
+      "E1": 3,
+      "E2": 3,
+      "N1": 1,
+      "N2": 1,
+      "S1": 1,
+      "S2": 1,
+      "W1": 3,
+      "W2": 3
+    },
+    "name": "asymmetric",
+    "route_policy": "min_hop_simple_paths_random_tiebreak",
+    "seed": 42,
+    "simulation": {
+      "begin_s": 0,
+      "end_s": 4200,
+      "step_length_s": 1
+    },
+    "total_rate_veh_per_hour": 1200,
+    "vehicle_depart": {
+      "departLane": "best",
+      "departSpeed": "max"
+    },
+    "vehicle_type": {
+      "id": "passenger",
+      "vClass": "passenger"
+    }
+  },
+  "seed": 42,
+  "started_unix": 1793319995.773,
+  "status": "success",
+  "sumo_home": "C:\\Program Files (x86)\\SUMO\\",
+  "sumo_version": "SUMO 1.28.0",
+  "wall_time_s": 15.84
+}

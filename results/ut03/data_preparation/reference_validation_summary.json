@@ -1,0 +1,58 @@
+{
+  "mae_difference_cycle_lag_minus_persistence": [
+    {
+      "ci_high": -0.08109567901234566,
+      "ci_low": -1.2601851851851853,
+      "cluster": "run_id",
+      "n_boot": 2000,
+      "n_clusters": 4,
+      "point": -0.5158950617283949,
+      "seed": 0
+    },
+    {
+      "ci_high": -0.3309191743827162,
+      "ci_low": -0.7316579861111111,
+      "cluster": "run_id+lane_id",
+      "n_boot": 2000,
+      "n_clusters": 64,
+      "point": -0.5158950617283949,
+      "seed": 0
+    }
+  ],
+  "note": "Validation has only 4 independent runs (one per scenario); run-level intervals are coarse and lane-series intervals ignore within-run correlation.",
+  "overall": [
+    {
+      "mae": 1.367091,
+      "n": 25920,
+      "peak12_bias": -4.828365,
+      "peak12_mae": 7.410117,
+      "peak12_n": 1107,
+      "peak12_recall": 0.528455,
+      "peak5_bias": -2.253931,
+      "peak5_mae": 6.012579,
+      "peak5_n": 2544,
+      "peak5_recall": 0.702437,
+      "predictor": "persistence",
+      "rmse": 3.029491
+    },
+    {
+      "mae": 0.851196,
+      "n": 25920,
+      "peak12_bias": -1.461608,
+      "peak12_mae": 4.009033,
+      "peak12_n": 1107,
+      "peak12_recall": 0.770551,
+      "peak5_bias": -1.230739,
+      "peak5_mae": 3.690645,
+      "peak5_n": 2544,
+      "peak5_recall": 0.763365,
+      "predictor": "cycle_lag",
+      "rmse": 1.934269
+    }
+  ],
+  "population": "official validation split (4 runs, no quality flags -> clean = all)",
+  "skill_cycle_lag_vs_persistence": 0.3773670100183434,
+  "validation_quality_status": {
+    "clean": 25920
+  }
+}

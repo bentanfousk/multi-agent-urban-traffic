@@ -1,0 +1,117 @@
+{
+  "checks": [
+    {
+      "check": "Stored intersection-lane mapping matches the network",
+      "detail": "run with --update-mapping only if the network was intentionally changed",
+      "status": "PASS"
+    },
+    {
+      "check": "Each intersection has 4 regular incoming lanes (no internal lanes)",
+      "detail": "J1=4, J2=4, J3=4, J4=4",
+      "status": "PASS"
+    },
+    {
+      "check": "Mapping equals the lanes used for Step 3 queue metrics",
+      "detail": "",
+      "status": "PASS"
+    },
+    {
+      "check": "TraCI lists traffic lights J1-J4",
+      "detail": "['J1', 'J2', 'J3', 'J4']",
+      "status": "PASS"
+    },
+    {
+      "check": "J1: TraCI controlled lanes equal the mapped incoming lanes",
+      "detail": "J2_to_J1_0, J3_to_J1_0, N1_to_J1_0, W1_to_J1_0",
+      "status": "PASS"
+    },
+    {
+      "check": "J2: TraCI controlled lanes equal the mapped incoming lanes",
+      "detail": "E1_to_J2_0, J1_to_J2_0, J4_to_J2_0, N2_to_J2_0",
+      "status": "PASS"
+    },
+    {
+      "check": "J3: TraCI controlled lanes equal the mapped incoming lanes",
+      "detail": "J1_to_J3_0, J4_to_J3_0, S1_to_J3_0, W2_to_J3_0",
+      "status": "PASS"
+    },
+    {
+      "check": "J4: TraCI controlled lanes equal the mapped incoming lanes",
+      "detail": "E2_to_J4_0, J2_to_J4_0, J3_to_J4_0, S2_to_J4_0",
+      "status": "PASS"
+    },
+    {
+      "check": "Simulation time advances 1 s per step (600 steps)",
+      "detail": "",
+      "status": "PASS"
+    },
+    {
+      "check": "Active program is baseline_fixed at every step",
+      "detail": "",
+      "status": "PASS"
+    },
+    {
+      "check": "Current phase index and state string readable and consistent with the program (all 6 phases observed)",
+      "detail": "",
+      "status": "PASS"
+    },
+    {
+      "check": "Vehicle count per incoming lane readable and consistent",
+      "detail": "max 4 vehicles on one lane",
+      "status": "PASS"
+    },
+    {
+      "check": "Halting count per lane equals speed-based stopped count (speed < 0.1 m/s)",
+      "detail": "max 3 stopped vehicles on one lane",
+      "status": "PASS"
+    }
+  ],
+  "mapping_file": "config/intersection_lanes.json",
+  "scenario": "low",
+  "seed": 42,
+  "statistics": {
+    "count_mismatch": 0,
+    "halting_mismatch": 0,
+    "max_stopped": 3,
+    "max_vehicles": 4,
+    "phase_state_mismatch": 0,
+    "phases_seen": {
+      "J1": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "J2": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "J3": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "J4": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "program_mismatch": 0,
+    "steps": 600,
+    "time_mismatch": 0
+  },
+  "steps": 600
+}

@@ -1,0 +1,19 @@
+# UT-01 SUMO Environment - Python dependencies
+#
+# Required compatibility constraints
+#   Python >= 3.10 (tested: 3.12.12)
+#   Eclipse SUMO 1.28.0 binaries (sumo, netconvert) on PATH or under SUMO_HOME/bin
+#   sumolib and traci matching the SUMO version (1.28.0)
+#
+# Everything else used by the scripts is in the Python standard library.
+#
+# Tested environment
+#   Windows 11, Python 3.12.12 (Anaconda), SUMO 1.28.0.
+#   sumolib and traci were NOT pip-installed there: they were imported from the
+#   SUMO installation's tools directory (PYTHONPATH / SUMO_HOME = <SUMO>/tools).
+#   The scripts also append SUMO_HOME/tools to sys.path when SUMO_HOME is set.
+#
+# If you prefer pip instead of the bundled tools, install exactly these
+# versions (they must match the SUMO binaries):
+sumolib==1.28.0
+traci==1.28.0

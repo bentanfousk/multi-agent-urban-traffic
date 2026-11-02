@@ -1,0 +1,65 @@
+[
+ {
+  "index": 5,
+  "junction": "J1",
+  "lane": ":J1_5_0",
+  "t": 135.0,
+  "veh": "smoke_r00_1"
+ },
+ {
+  "index": 5,
+  "junction": "J3",
+  "lane": ":J3_5_0",
+  "t": 135.0,
+  "veh": "smoke_r04_1"
+ },
+ {
+  "index": 5,
+  "junction": "J4",
+  "lane": ":J4_5_0",
+  "t": 135.0,
+  "veh": "smoke_r05_1"
+ },
+ {
+  "index": 1,
+  "junction": "J4",
+  "lane": ":J4_1_0",
+  "t": 170.0,
+  "veh": "smoke_r11_1"
+ },
+ {
+  "index": 4,
+  "junction": "J2",
+  "lane": ":J2_4_0",
+  "t": 205.0,
+  "veh": "smoke_r00_3"
+ },
+ {
+  "index": 8,
+  "junction": "J3",
+  "lane": ":J3_8_0",
+  "t": 240.0,
+  "veh": "smoke_r14_3"
+ },
+ {
+  "index": 2,
+  "junction": "J4",
+  "lane": ":J4_2_0",
+  "t": 240.0,
+  "veh": "smoke_r12_0"
+ },
+ {
+  "index": 8,
+  "junction": "J4",
+  "lane": ":J4_8_0",
+  "t": 310.0,
+  "veh": "smoke_r17_4"
+ },
+ {
+  "index": 11,
+  "junction": "J2",
+  "lane": ":J2_11_0",
+  "t": 345.0,
+  "veh": "smoke_r18_4"
+ }
+]

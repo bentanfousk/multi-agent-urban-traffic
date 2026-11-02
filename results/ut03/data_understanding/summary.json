@@ -1,0 +1,323 @@
+{
+  "files": {
+    "figures": [
+      "results/ut03/data_understanding/figures/fig01_target_distribution.png",
+      "results/ut03/data_understanding/figures/fig02_lane_scenario_mean_target.png",
+      "results/ut03/data_understanding/figures/fig03_time_series_seed42.png",
+      "results/ut03/data_understanding/figures/fig04_conditional_relationships.png",
+      "results/ut03/data_understanding/figures/fig05_lag_correlations.png",
+      "results/ut03/data_understanding/figures/fig06_signal_states.png",
+      "results/ut03/data_understanding/figures/fig07_peak_shares.png",
+      "results/ut03/data_understanding/figures/fig08_quality_flags.png",
+      "results/ut03/data_understanding/figures/fig09_post_demand.png",
+      "results/ut03/data_understanding/figures/fig10_split_ecdf.png"
+    ],
+    "tables": [
+      "results/ut03/data_understanding/tables/target_by_scenario.csv",
+      "results/ut03/data_understanding/tables/target_by_intersection.csv",
+      "results/ut03/data_understanding/tables/target_by_lane.csv",
+      "results/ut03/data_understanding/tables/target_overall_train.csv",
+      "results/ut03/data_understanding/tables/lane_scenario_mean_target.csv",
+      "results/ut03/data_understanding/tables/queue_levels_by_scenario.csv",
+      "results/ut03/data_understanding/tables/extreme_targets_train.csv",
+      "results/ut03/data_understanding/tables/conditional_target_by_queue_lag_0.csv",
+      "results/ut03/data_understanding/tables/conditional_target_by_vehicle_count_lag_0.csv",
+      "results/ut03/data_understanding/tables/conditional_target_by_arrivals_10s.csv",
+      "results/ut03/data_understanding/tables/conditional_target_by_mean_speed_lag_0.csv",
+      "results/ut03/data_understanding/tables/lag_spearman_correlations.csv",
+      "results/ut03/data_understanding/tables/signal_state_summary.csv",
+      "results/ut03/data_understanding/tables/missing_speed.csv",
+      "results/ut03/data_understanding/tables/peak_shares_by_split_scenario.csv",
+      "results/ut03/data_understanding/tables/peak_persistence_train.csv",
+      "results/ut03/data_understanding/tables/quality_flagged_by_run.csv",
+      "results/ut03/data_understanding/tables/quality_status_by_split.csv",
+      "results/ut03/data_understanding/tables/quality_target_clean_vs_flagged.csv",
+      "results/ut03/data_understanding/tables/quality_flag_window_part.csv",
+      "results/ut03/data_understanding/tables/post_demand_vs_demand_train.csv",
+      "results/ut03/data_understanding/tables/target_by_scenario_and_split.csv",
+      "results/ut03/data_understanding/tables/split_distribution_comparison.csv"
+    ]
+  },
+  "missing_speed_null_iff_empty_violations": 0,
+  "overview": {
+    "anchor_range_s": [
+      130,
+      4170
+    ],
+    "duplicate_keys": 0,
+    "intersections": [
+      "J1",
+      "J2",
+      "J3",
+      "J4"
+    ],
+    "label_offset_s": [
+      30
+    ],
+    "lanes": 16,
+    "runs": 20,
+    "samples": 129600,
+    "samples_per_run": [
+      6480
+    ],
+    "scenarios": {
+      "asymmetric": 5,
+      "high": 5,
+      "low": 5,
+      "medium": 5
+    },
+    "split_runs": {
+      "test": 4,
+      "train": 12,
+      "validation": 4
+    },
+    "split_samples": {
+      "test": 25920,
+      "train": 77760,
+      "validation": 25920
+    }
+  },
+  "peak_persistence_train": [
+    {
+      "P(peak at t | peak at t+30)": 0.6606,
+      "P(peak at t+30 | peak at t)": 0.6641,
+      "onset_share (peak at t+30, not at t)": 0.3394,
+      "peak_samples": 3983,
+      "scenario_id": "all",
+      "tau": 12,
+      "threshold": "primary"
+    },
+    {
+      "P(peak at t | peak at t+30)": 0.7354,
+      "P(peak at t+30 | peak at t)": 0.7369,
+      "onset_share (peak at t+30, not at t)": 0.2646,
+      "peak_samples": 8006,
+      "scenario_id": "all",
+      "tau": 5,
+      "threshold": "sensitivity"
+    }
+  ],
+  "peak_thresholds": {
+    "derived_from_clean_train": {
+      "primary": 12.0,
+      "sensitivity": 5.0
+    },
+    "match": {
+      "primary": true,
+      "sensitivity": true
+    },
+    "specified": {
+      "primary": 12,
+      "sensitivity": 5
+    }
+  },
+  "post_demand": {
+    "by_scenario": [
+      {
+        "max": 4,
+        "mean": 0.1296,
+        "n": 16656,
+        "p50": 0.0,
+        "p90": 1.0,
+        "p95": 1.0,
+        "p99": 2.0,
+        "period": "demand (<3600 s)",
+        "scenario_id": "low",
+        "std": 0.3967,
+        "zero_share": 0.8904
+      },
+      {
+        "max": 1,
+        "mean": 0.0061,
+        "n": 2784,
+        "p50": 0.0,
+        "p90": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "period": "post (>=3600 s)",
+        "scenario_id": "low",
+        "std": 0.0779,
+        "zero_share": 0.9939
+      },
+      {
+        "max": 11,
+        "mean": 0.5022,
+        "n": 16656,
+        "p50": 0.0,
+        "p90": 2.0,
+        "p95": 3.0,
+        "p99": 4.0,
+        "period": "demand (<3600 s)",
+        "scenario_id": "medium",
+        "std": 1.019,
+        "zero_share": 0.7206
+      },
+      {
+        "max": 4,
+        "mean": 0.0327,
+        "n": 2784,
+        "p50": 0.0,
+        "p90": 0.0,
+        "p95": 0.0,
+        "p99": 2.0,
+        "period": "post (>=3600 s)",
+        "scenario_id": "medium",
+        "std": 0.2667,
+        "zero_share": 0.9824
+      },
+      {
+        "max": 39,
+        "mean": 6.4613,
+        "n": 16656,
+        "p50": 3.0,
+        "p90": 20.0,
+        "p95": 24.0,
+        "p99": 34.0,
+        "period": "demand (<3600 s)",
+        "scenario_id": "high",
+        "std": 8.1788,
+        "zero_share": 0.297
+      },
+      {
+        "max": 39,
+        "mean": 5.5036,
+        "n": 2784,
+        "p50": 0.0,
+        "p90": 22.0,
+        "p95": 26.0,
+        "p99": 39.0,
+        "period": "post (>=3600 s)",
+        "scenario_id": "high",
+        "std": 9.6474,
+        "zero_share": 0.629
+      },
+      {
+        "max": 14,
+        "mean": 0.5054,
+        "n": 16656,
+        "p50": 0.0,
+        "p90": 2.0,
+        "p95": 3.0,
+        "p99": 5.0,
+        "period": "demand (<3600 s)",
+        "scenario_id": "asymmetric",
+        "std": 1.1024,
+        "zero_share": 0.7333
+      },
+      {
+        "max": 8,
+        "mean": 0.0517,
+        "n": 2784,
+        "p50": 0.0,
+        "p90": 0.0,
+        "p95": 0.0,
+        "p99": 2.0,
+        "period": "post (>=3600 s)",
+        "scenario_id": "asymmetric",
+        "std": 0.4366,
+        "zero_share": 0.9792
+      }
+    ],
+    "train_samples_label_after_demand_end_anchor_before": 576
+  },
+  "queue_levels_train": [
+    {
+      "1-4": 0.0948,
+      "5-11": 0.0,
+      ">=12": 0.0,
+      "max": 4,
+      "n": 19440,
+      "scenario_id": "low",
+      "zero": 0.9052
+    },
+    {
+      "1-4": 0.2336,
+      "5-11": 0.0082,
+      ">=12": 0.0,
+      "max": 11,
+      "n": 19440,
+      "scenario_id": "medium",
+      "zero": 0.7581
+    },
+    {
+      "1-4": 0.2548,
+      "5-11": 0.1898,
+      ">=12": 0.2109,
+      "max": 39,
+      "n": 19440,
+      "scenario_id": "high",
+      "zero": 0.3445
+    },
+    {
+      "1-4": 0.2195,
+      "5-11": 0.0117,
+      ">=12": 0.0003,
+      "max": 14,
+      "n": 19440,
+      "scenario_id": "asymmetric",
+      "zero": 0.7685
+    }
+  ],
+  "spearman_anchor_features": {
+    "arrivals_10s": 0.3429,
+    "phase_elapsed_s": -0.0448,
+    "tls_phase_index": 0.0822
+  },
+  "spearman_lag0": {
+    "lag": 0.0,
+    "mean_speed_rho": -0.1895,
+    "offset_s": 0.0,
+    "queue_rho": 0.395,
+    "vehicle_count_rho": 0.5756
+  },
+  "split_comparison": [
+    {
+      "comparison": "train vs validation",
+      "ks_statistic": 0.0028,
+      "mean_difference": -0.0009,
+      "scenario_id": "low"
+    },
+    {
+      "comparison": "train vs test",
+      "ks_statistic": 0.0049,
+      "mean_difference": 0.0068,
+      "scenario_id": "low"
+    },
+    {
+      "comparison": "train vs validation",
+      "ks_statistic": 0.01,
+      "mean_difference": -0.0119,
+      "scenario_id": "medium"
+    },
+    {
+      "comparison": "train vs test",
+      "ks_statistic": 0.0231,
+      "mean_difference": 0.022,
+      "scenario_id": "medium"
+    },
+    {
+      "comparison": "train vs validation",
+      "ks_statistic": 0.0498,
+      "mean_difference": -1.0803,
+      "scenario_id": "high"
+    },
+    {
+      "comparison": "train vs test",
+      "ks_statistic": 0.248,
+      "mean_difference": 6.4878,
+      "scenario_id": "high"
+    },
+    {
+      "comparison": "train vs validation",
+      "ks_statistic": 0.0083,
+      "mean_difference": -0.0207,
+      "scenario_id": "asymmetric"
+    },
+    {
+      "comparison": "train vs test",
+      "ks_statistic": 0.0245,
+      "mean_difference": 0.1122,
+      "scenario_id": "asymmetric"
+    }
+  ]
+}

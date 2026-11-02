@@ -1,0 +1,34 @@
+{
+  "name": "asymmetric",
+  "description": "Directional demand: 75% of arrivals from W1, W2, E1, E2 and 25% from N1, N2, S1, S2; expected East-West imbalance.",
+  "total_rate_veh_per_hour": 1200,
+  "demand_begin_s": 0,
+  "demand_period_s": 3600,
+  "seed": 42,
+  "arrival_process": "poisson",
+  "entry_weights": {
+    "N1": 1,
+    "N2": 1,
+    "S1": 1,
+    "S2": 1,
+    "E1": 3,
+    "E2": 3,
+    "W1": 3,
+    "W2": 3
+  },
+  "destination_policy": "uniform_over_other_boundary_exits",
+  "route_policy": "min_hop_simple_paths_random_tiebreak",
+  "vehicle_type": {
+    "id": "passenger",
+    "vClass": "passenger"
+  },
+  "vehicle_depart": {
+    "departLane": "best",
+    "departSpeed": "max"
+  },
+  "simulation": {
+    "begin_s": 0,
+    "end_s": 4200,
+    "step_length_s": 1
+  }
+}

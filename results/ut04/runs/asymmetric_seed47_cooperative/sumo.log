@@ -1,0 +1,23 @@
+***Starting server on port 55440 ***
+Loading net-file from 'C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\config\../network/urban.net.xml' ... done (5ms).
+Loading additional-files from 'C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\config\traffic_lights.add.xml' ... done (37ms).
+Loading route-files incrementally from 'C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\results\ut04\routes\asymmetric_seed47.rou.xml'
+Loading done.
+Simulation started with time: 0.00.
+Simulation ended at time: 594.00.
+Performance:
+ Duration: 65.22s
+ TraCI-Duration: 5.24s
+ Real time factor: 9.10791
+ UPS: 279.539391
+Vehicles:
+ Inserted: 208 (Loaded: 212)
+ Running: 47
+ Waiting: 0
+Statistics (avg of 161):
+ RouteLength: 891.68
+ Speed: 9.80
+ Duration: 95.50
+ WaitingTime: 16.97
+ TimeLoss: 30.05
+ DepartDelay: 0.56

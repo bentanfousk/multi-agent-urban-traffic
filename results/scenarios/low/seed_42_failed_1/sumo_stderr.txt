@@ -1,0 +1,4 @@
+Error: '--' sequence is illegal in comment
+Error:  (At line/column 8/70).
+Error: Could not load configuration 'C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\config\simulation.sumocfg'.
+Quitting (on error).

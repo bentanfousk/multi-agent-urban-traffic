@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-10-30T02:10:53.714099+01:00 by Eclipse SUMO sumo 1.28.0
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\config\../network/urban.net.xml"/>
+        <route-files value="C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\data\routes\asymmetric_seed44.rou.xml"/>
+        <additional-files value="C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\config\traffic_lights.add.xml"/>
+    </input>
+
+    <output>
+        <summary-output value="C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\data\raw\runs\asymmetric_seed44\summary.xml"/>
+        <tripinfo-output value="C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\data\raw\runs\asymmetric_seed44\tripinfo.xml"/>
+        <collision-output value="C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\data\raw\runs\asymmetric_seed44\collisions.xml"/>
+        <statistic-output value="C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\data\raw\runs\asymmetric_seed44\statistics.xml"/>
+    </output>
+
+    <time>
+        <begin value="0"/>
+        <end value="4200"/>
+        <step-length value="1"/>
+    </time>
+
+    <processing>
+        <collision.action value="warn"/>
+        <collision.check-junctions value="true"/>
+    </processing>
+
+    <report>
+        <log value="C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\data\raw\runs\asymmetric_seed44\sumo.log"/>
+        <duration-log.statistics value="true"/>
+        <no-step-log value="true"/>
+    </report>
+
+    <traci_server>
+        <remote-port value="62743"/>
+    </traci_server>
+
+    <random_number>
+        <seed value="44"/>
+    </random_number>
+
+</sumoConfiguration>
+-->
+
+<statistics xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/statistic_file.xsd">
+    <performance clockBegin="51711.50" clockEnd="51721.35" clockDuration="9.85" traciDuration="8.39" realTimeFactor="426.31" vehicleUpdatesPerSecond="12956.86" personUpdatesPerSecond="0.00" begin="0.00" end="4200.00" duration="4200.00"/>
+    <vehicles loaded="1154" inserted="1154" running="0" waiting="0"/>
+    <teleports total="0" jam="0" yield="0" wrongLane="0"/>
+    <safety collisions="0" emergencyStops="0" emergencyBraking="0"/>
+    <persons loaded="0" running="0" jammed="0"/>
+    <personTeleports total="0" abortWait="0" wrongDest="0"/>
+    <vehicleTripStatistics count="1154" routeLength="930.92" speed="8.97" duration="110.62" waitingTime="25.45" timeLoss="41.35" departDelay="0.51" departDelayWaiting="-1.00" totalTravelTime="127651.00" totalDepartDelay="591.62"/>
+    <pedestrianStatistics number="0" routeLength="0.00" duration="0.00" timeLoss="0.00"/>
+    <rideStatistics number="0"/>
+    <transportStatistics number="0"/>
+</statistics>

@@ -1,0 +1,31 @@
+{
+  "artifact_bytes": 246187,
+  "batch_shape": [
+    4,
+    42
+  ],
+  "benchmark_source": "medium_seed46 J1 at t=2000 s; warm in-process; loading excluded",
+  "environment": {
+    "machine": "AMD64",
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "python": "3.12.12"
+  },
+  "inference": {
+    "max_ms": 197.1542,
+    "mean_ms": 18.019559666666666,
+    "median_ms": 15.96605,
+    "n": 300,
+    "p95_ms": 23.752229999999997
+  },
+  "input_construction": {
+    "max_ms": 1.732,
+    "mean_ms": 0.17020533333333332,
+    "median_ms": 0.1523,
+    "n": 300,
+    "p95_ms": 0.2627450000000001
+  },
+  "joblib": "1.4.2",
+  "sklearn": "1.4.2"
+}

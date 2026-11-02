@@ -1,0 +1,230 @@
+{
+  "environment": {
+    "netconvert": "Eclipse SUMO netconvert 1.28.0",
+    "os": "Windows 11",
+    "python": "3.12.12",
+    "sumo": "Eclipse SUMO sumo 1.28.0"
+  },
+  "file_sha256": {
+    "config": {
+      "config/intersection_lanes.json": "99a5771f66c8cbbb3fa407e7b03725d78ed6c410ff01793a2ce85ba965c4ca73",
+      "config/simulation.sumocfg": "1d3ca1a200926d357688f56c5f5128911ff8b33c2fbd328227651aaaa956d232",
+      "config/traffic_lights.add.xml": "fe915d4257ec03904b6ed6eedcc893621d715f75b74995f2fc4745d9d054d033"
+    },
+    "network": {
+      "network/connections.con.xml": "6e068b0ca07653a6a92b7fd21b4032b5ecc983df5474065c313d064e8caa9f5b",
+      "network/edges.edg.xml": "b148b7d7268d814c84e0b3099a380fa2cf5e23c510f686074faa99bf5bf29de0",
+      "network/nodes.nod.xml": "da2d7b55bf79f87d6885a5e5de9aae4815beb36bf6034bee6b6053858609db97",
+      "network/urban.net.xml": "d2ca91959adfebc712c13dab42ca605ce65bc18429756b71512dfbebd9591f06"
+    },
+    "network_normalized_sha256": {
+      "network/urban.net.xml": "ba604ef5dbb38ca1a1c6d00adbf41c34ff5c63dcaa6b4e3aa9c3c501b89c7ae7"
+    },
+    "network_note": "urban.net.xml contains a netconvert timestamp comment; a rebuild changes only that comment (verified). Normalized hash below excludes XML comments.",
+    "routes": {
+      "routes/asymmetric.rou.xml": "4c349ef79d71871ff1d085a77ce03fd5f43fd3ed9e74bbd0f7060ce6d86ab123",
+      "routes/high.rou.xml": "a76089261fd9dc613681849d2afb8cc6a6680ee54b0b6ef7b8077f91bdb06d8d",
+      "routes/low.rou.xml": "7d112e0bfc122bb278fef3c0b98e635c8cb81af765420db1ecdb00c233006962",
+      "routes/medium.rou.xml": "56fc13de2a24d22648e0cace5dc48984dbbc31eb6878b48ee8750c575df40d53",
+      "routes/medium_seed123.rou.xml": "3f79d03017bcf6202cb90148b9c1f61ec758a1f653c2635046907556cbc4b0a9",
+      "routes/smoke_test.rou.xml": "9755784aee85fbcb56d06a3904be15d9e38500bbc15475567909705d63e38073"
+    },
+    "scenarios": {
+      "demand/scenarios/asymmetric.json": "4c6172f6dcd00299e90a6618013b6652239c8b1f03ed0c3211bdf5dd6e017581",
+      "demand/scenarios/high.json": "478c0928bd07d63b945ef79e891b31b3ae6f0d75c481f6df67da97567702dac2",
+      "demand/scenarios/low.json": "ab90be816a30f41a0da83393ab7165245e52dc4f66d59d4dd5e940c3d29a28fc",
+      "demand/scenarios/medium.json": "ab2aad6b47add55f7dbcdccebe95530086e2ba35f5e9f39e88d08703d7a99f9c"
+    }
+  },
+  "known_collision": {
+    "events": [
+      {
+        "collider": "high_02180",
+        "lane": ":J4_15_0",
+        "time": "3546.00",
+        "type": "junction",
+        "victim": "high_02049"
+      }
+    ],
+    "junction": "J4",
+    "reproducible": true,
+    "root_cause": "UNVERIFIED (vehicle remained in J4 beyond its permissive green and clearance interval; exit-lane spill-back ruled out)",
+    "scenario": "high",
+    "seed": 42,
+    "status": "OPEN - accepted documented limitation, not a safe outcome",
+    "trace_file": "results/scenarios/high/seed_42/collision_1_trace.csv",
+    "trace_sha256": "71aa3b7afc7605b9086611673c451398f9c34a52730220c6fd6c36d61cc1c4d7",
+    "validator_failures": "scripts/validate_scenarios.py: 2 FAIL (high seed_42 and seed_42_repeat)"
+  },
+  "phase": "UT-01 SUMO Environment (Master Plan v1.0)",
+  "project": "Intelligent Multi-Agent Urban Traffic Management",
+  "python_dependencies": {
+    "standard_library_only_otherwise": true,
+    "third_party": {
+      "sumolib": {
+        "module_path": "C:/Program Files (x86)/SUMO/tools/sumolib",
+        "source": "SUMO 1.28.0 tools directory (SUMO_HOME/tools)"
+      },
+      "traci": {
+        "module_path": "C:/Program Files (x86)/SUMO/tools/traci",
+        "source": "SUMO 1.28.0 tools directory (SUMO_HOME/tools)"
+      }
+    }
+  },
+  "queue_measurement": {
+    "definition": "stopped vehicle = speed < 0.1 m/s on a regular incoming lane of J1-J4; unit vehicles; provisional, to be confirmed in UT-02",
+    "lane_mapping": "config/intersection_lanes.json"
+  },
+  "safety_settings": {
+    "collision.action": "warn",
+    "collision.check-junctions": true,
+    "collision.check-junctions.mingap": "0 (SUMO default)",
+    "collision.mingap-factor": "-1 (SUMO default: car-following model value)",
+    "emergencydecel.warning-threshold": "1 (SUMO default)",
+    "ignore-junction-blocker": "-1 (SUMO default)",
+    "time-to-teleport": "300 (SUMO default)",
+    "vehicle_type": "SUMO passenger defaults (Krauss, sigma 0.5), departLane=best, departSpeed=max"
+  },
+  "scenario_results_seed_42": {
+    "asymmetric": {
+      "arrived": 1152,
+      "collisions": 0,
+      "generated": 1152,
+      "normalized_output_sha256": {
+        "collisions.xml": "9928c3f4d102cf3fe08610a2de0576b2ee139290181de29780d1ac981dbe3f8b",
+        "queue_timeseries.csv": "d6545ce9577b734691ab11cbf733c0987a99e22c70d6129d145ec0849785e4b0",
+        "statistics.xml": "c1bf907009c578deb9c10b154c4f71416b4ddc93945a1209904c07382f826699",
+        "summary.xml": "5464f2b51ff5f91813629f534e67197445e958d11b824b499be9c8f129368355",
+        "tripinfo.xml": "3678428414ae777d3568012cce134c35bca14ae72e0b3ba7e27b5376371ee54e"
+      },
+      "run_dir": "results/scenarios/asymmetric/seed_42"
+    },
+    "high": {
+      "arrived": 2417,
+      "collisions": 1,
+      "generated": 2417,
+      "normalized_output_sha256": {
+        "collisions.xml": "33aa8ed4b01a8609354ce74d73fe839512fc14e1c4aadd3113861b5ffd114807",
+        "queue_timeseries.csv": "637a3a0a8cb17e039f9e0dda556a9c1cb47741f0db73f082620daf730514c2df",
+        "statistics.xml": "cb13fe7b135599816a9b55635c1f4e55d1066591c0956fe00468a751ed2a08ff",
+        "summary.xml": "763f9bec339c84bed47abecfe9d0871a6059a9f1355a35c7beeee7ee98051871",
+        "tripinfo.xml": "81da0d8afac044bc8a3fa6a543df68a957fbca1edb0cda2be08b97da12b44439"
+      },
+      "run_dir": "results/scenarios/high/seed_42"
+    },
+    "low": {
+      "arrived": 384,
+      "collisions": 0,
+      "generated": 384,
+      "normalized_output_sha256": {
+        "collisions.xml": "9928c3f4d102cf3fe08610a2de0576b2ee139290181de29780d1ac981dbe3f8b",
+        "queue_timeseries.csv": "e01e0e9bd515023ff071f7835631326c6fb63535de5777a5d07339eff3863176",
+        "statistics.xml": "26074119d137d94c84143463dd703f72e0a9a0c9229365544a019eff6b62319e",
+        "summary.xml": "48bea9758ca767dbeb9fec7a368e444dec098b7b56754b20a47cd63af37c50cd",
+        "tripinfo.xml": "8043575d0c5804a060b6bf17745cadbcb616bca66292c53d1c0885fa207251bd"
+      },
+      "run_dir": "results/scenarios/low/seed_42"
+    },
+    "medium": {
+      "arrived": 1152,
+      "collisions": 0,
+      "generated": 1152,
+      "normalized_output_sha256": {
+        "collisions.xml": "9928c3f4d102cf3fe08610a2de0576b2ee139290181de29780d1ac981dbe3f8b",
+        "queue_timeseries.csv": "967f29d67dbb0dd682487806b6b5f646402bd4eaf5098e8cc34e42c92265d2c6",
+        "statistics.xml": "3e1c65200358729a3fcc4e0f9e8a722a2d6e236b04a60cff4fd0b2faf152a021",
+        "summary.xml": "506290da5cbd6ab467f6a53d2cdcde53eb21b150751ac0c686bf74ace97786a3",
+        "tripinfo.xml": "7a297c52c0c15507dc6ef0a6008000298730412b55ea3bcd829dc0461b839d55"
+      },
+      "run_dir": "results/scenarios/medium/seed_42"
+    }
+  },
+  "scenarios": {
+    "asymmetric": {
+      "entry_weights": {
+        "E1": 3,
+        "E2": 3,
+        "N1": 1,
+        "N2": 1,
+        "S1": 1,
+        "S2": 1,
+        "W1": 3,
+        "W2": 3
+      },
+      "seed": 42,
+      "total_rate_veh_per_hour": 1200
+    },
+    "high": {
+      "entry_weights": {
+        "E1": 1,
+        "E2": 1,
+        "N1": 1,
+        "N2": 1,
+        "S1": 1,
+        "S2": 1,
+        "W1": 1,
+        "W2": 1
+      },
+      "seed": 42,
+      "total_rate_veh_per_hour": 2400
+    },
+    "low": {
+      "entry_weights": {
+        "E1": 1,
+        "E2": 1,
+        "N1": 1,
+        "N2": 1,
+        "S1": 1,
+        "S2": 1,
+        "W1": 1,
+        "W2": 1
+      },
+      "seed": 42,
+      "total_rate_veh_per_hour": 400
+    },
+    "medium": {
+      "entry_weights": {
+        "E1": 1,
+        "E2": 1,
+        "N1": 1,
+        "N2": 1,
+        "S1": 1,
+        "S2": 1,
+        "W1": 1,
+        "W2": 1
+      },
+      "seed": 42,
+      "total_rate_veh_per_hour": 1200
+    }
+  },
+  "seeds": {
+    "primary": 42,
+    "rule": "the same seed drives route generation (Python random.Random) and SUMO --seed",
+    "seed_variation_test": {
+      "scenario": "medium",
+      "seed": 123
+    },
+    "smoke_test": 42
+  },
+  "signals": {
+    "cycle_s": 70,
+    "file": "config/traffic_lights.add.xml",
+    "phases_s": {
+      "EW_green": 30,
+      "EW_yellow": 3,
+      "NS_green": 30,
+      "NS_yellow": 3,
+      "all_red": 2,
+      "all_red_2": 2
+    },
+    "program_id": "baseline_fixed",
+    "type": "static"
+  },
+  "timing": {
+    "demand_begin_s": 0,
+    "demand_period_s": 3600,
+    "simulation_begin_s": 0,
+    "simulation_horizon_s": 4200,
+    "step_length_s": 1
+  }
+}

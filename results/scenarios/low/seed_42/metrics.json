@@ -1,0 +1,189 @@
+{
+  "demand": {
+    "demand_period_s": 3600,
+    "east_west_entry_share": 0.5443,
+    "entry_counts": {
+      "E1": 40,
+      "E2": 62,
+      "N1": 46,
+      "N2": 49,
+      "S1": 37,
+      "S2": 43,
+      "W1": 62,
+      "W2": 45
+    },
+    "expected_vehicles": 400.0,
+    "generated_vehicles": 384,
+    "rate_veh_per_hour": 400,
+    "route_file_sha256": "7d112e0bfc122bb278fef3c0b98e635c8cb81af765420db1ecdb00c233006962",
+    "route_movements": {
+      "l": 224,
+      "r": 268,
+      "s": 330
+    }
+  },
+  "normalized_output_sha256": {
+    "collisions.xml": "9928c3f4d102cf3fe08610a2de0576b2ee139290181de29780d1ac981dbe3f8b",
+    "queue_timeseries.csv": "e01e0e9bd515023ff071f7835631326c6fb63535de5777a5d07339eff3863176",
+    "statistics.xml": "26074119d137d94c84143463dd703f72e0a9a0c9229365544a019eff6b62319e",
+    "summary.xml": "48bea9758ca767dbeb9fec7a368e444dec098b7b56754b20a47cd63af37c50cd",
+    "tripinfo.xml": "8043575d0c5804a060b6bf17745cadbcb616bca66292c53d1c0885fa207251bd"
+  },
+  "queues_stopped_vehicles": {
+    "definition": "vehicles with speed < 0.1 m/s on regular incoming lanes of J1-J4, counted once per 1 s step; mean over the demand period, max over the horizon",
+    "halting_number_mismatch_steps": 0,
+    "lanes_measured": [
+      "E1_to_J2_0",
+      "E2_to_J4_0",
+      "J1_to_J2_0",
+      "J1_to_J3_0",
+      "J2_to_J1_0",
+      "J2_to_J4_0",
+      "J3_to_J1_0",
+      "J3_to_J4_0",
+      "J4_to_J2_0",
+      "J4_to_J3_0",
+      "N1_to_J1_0",
+      "N2_to_J2_0",
+      "S1_to_J3_0",
+      "S2_to_J4_0",
+      "W1_to_J1_0",
+      "W2_to_J3_0"
+    ],
+    "network": {
+      "max_horizon": 13,
+      "mean_demand_period": 1.7003
+    },
+    "per_approach_group": {
+      "EW": {
+        "max_horizon": 13,
+        "mean_demand_period": 0.9294
+      },
+      "NS": {
+        "max_horizon": 8,
+        "mean_demand_period": 0.7708
+      }
+    },
+    "per_intersection": {
+      "J1": {
+        "max_horizon": 5,
+        "mean_demand_period": 0.4667
+      },
+      "J2": {
+        "max_horizon": 3,
+        "mean_demand_period": 0.4161
+      },
+      "J3": {
+        "max_horizon": 4,
+        "mean_demand_period": 0.4156
+      },
+      "J4": {
+        "max_horizon": 4,
+        "mean_demand_period": 0.4019
+      }
+    },
+    "per_lane_max_horizon": {
+      "E1_to_J2_0": 2,
+      "E2_to_J4_0": 2,
+      "J1_to_J2_0": 3,
+      "J1_to_J3_0": 2,
+      "J2_to_J1_0": 3,
+      "J2_to_J4_0": 3,
+      "J3_to_J1_0": 2,
+      "J3_to_J4_0": 4,
+      "J4_to_J2_0": 2,
+      "J4_to_J3_0": 3,
+      "N1_to_J1_0": 2,
+      "N2_to_J2_0": 2,
+      "S1_to_J3_0": 1,
+      "S2_to_J4_0": 3,
+      "W1_to_J1_0": 3,
+      "W2_to_J3_0": 3
+    },
+    "per_lane_mean_demand_period": {
+      "E1_to_J2_0": 0.0933,
+      "E2_to_J4_0": 0.1394,
+      "J1_to_J2_0": 0.1097,
+      "J1_to_J3_0": 0.1003,
+      "J2_to_J1_0": 0.0769,
+      "J2_to_J4_0": 0.0592,
+      "J3_to_J1_0": 0.07,
+      "J3_to_J4_0": 0.0622,
+      "J4_to_J2_0": 0.0806,
+      "J4_to_J3_0": 0.1044,
+      "N1_to_J1_0": 0.0947,
+      "N2_to_J2_0": 0.1325,
+      "S1_to_J3_0": 0.0925,
+      "S2_to_J4_0": 0.1411,
+      "W1_to_J1_0": 0.225,
+      "W2_to_J3_0": 0.1183
+    }
+  },
+  "run": {
+    "end_time_s": 4200.0,
+    "steps": 4200,
+    "sumo_version": "SUMO 1.28.0"
+  },
+  "safety": {
+    "colliding_vehicles_traci": 0,
+    "collisions_output": 0,
+    "collisions_statistics": 0,
+    "emergency_braking_log": 0,
+    "emergency_braking_statistics": 0,
+    "emergency_stops_statistics": 0,
+    "errors": 0,
+    "teleports_jam": 0,
+    "teleports_statistics": 0,
+    "teleports_traci": 0,
+    "teleports_wrong_lane": 0,
+    "teleports_yield": 0,
+    "warning_categories": {},
+    "warnings": 0
+  },
+  "scenario": "low",
+  "seed": 42,
+  "signals": {
+    "program_mismatch_steps": 0,
+    "programs_at_end": {
+      "J1": "baseline_fixed",
+      "J2": "baseline_fixed",
+      "J3": "baseline_fixed",
+      "J4": "baseline_fixed"
+    },
+    "tls_ids_at_end": [
+      "J1",
+      "J2",
+      "J3",
+      "J4"
+    ],
+    "tls_ids_at_start": [
+      "J1",
+      "J2",
+      "J3",
+      "J4"
+    ],
+    "tls_missing_steps": 0
+  },
+  "throughput": {
+    "arrived": 384,
+    "arrived_in_demand_period": 378,
+    "completed_trips_per_hour_demand_period": 378.0,
+    "inserted": 384,
+    "loaded": 384,
+    "running_at_end": 0,
+    "traci_arrived": 384,
+    "traci_departed": 384,
+    "unexpected_removals": 0,
+    "vaporized": 0,
+    "waiting_for_insertion_at_end": 0,
+    "wrong_exit_edge": 0
+  },
+  "travel": {
+    "max_duration_s": 171.0,
+    "mean_depart_delay_s": 0.5209,
+    "mean_duration_s": 96.9062,
+    "mean_speed_m_s": 10.0034,
+    "mean_time_loss_s": 27.9498,
+    "mean_waiting_time_s": 16.2057
+  }
+}

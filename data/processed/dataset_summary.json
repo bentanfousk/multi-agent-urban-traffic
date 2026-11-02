@@ -1,0 +1,95 @@
+{
+  "discarded_windows": {
+    "no_full_history": 3840,
+    "no_label": 960
+  },
+  "files": {
+    "data/processed/splits.json": "2830ab446a14f67b9dbda9d79fab23dd9ee27ce997e970245290fd0978af8955",
+    "data/processed/supervised_lane_30s.csv": "460db3ac2d4ce88c69531ce36628bc59aa65ff68f3b666afc6d5ed5a116029c7",
+    "data/raw/lane_observations_all.csv": "179cad6a19db7c095ae737e78088aa4fa8f87fb2dc60d193e142f193010e9e1e"
+  },
+  "raw_observations": 134400,
+  "raw_quality_status": {
+    "clean": 133116,
+    "collision_affected": 136,
+    "collision_unknown": 0,
+    "incomplete_run": 0,
+    "invalid": 0,
+    "teleport_affected": 1148
+  },
+  "runs": 20,
+  "runs_per_split_and_scenario": {
+    "test": {
+      "asymmetric": 1,
+      "high": 1,
+      "low": 1,
+      "medium": 1
+    },
+    "train": {
+      "asymmetric": 3,
+      "high": 3,
+      "low": 3,
+      "medium": 3
+    },
+    "validation": {
+      "asymmetric": 1,
+      "high": 1,
+      "low": 1,
+      "medium": 1
+    }
+  },
+  "sample_collision_affected": {
+    "false": 129404,
+    "true": 196
+  },
+  "sample_quality_status": {
+    "clean": 128016,
+    "collision_affected": 196,
+    "collision_unknown": 0,
+    "incomplete_run": 0,
+    "invalid": 0,
+    "teleport_affected": 1388
+  },
+  "samples_per_run": {
+    "asymmetric_seed42": 6480,
+    "asymmetric_seed43": 6480,
+    "asymmetric_seed44": 6480,
+    "asymmetric_seed45": 6480,
+    "asymmetric_seed46": 6480,
+    "high_seed42": 6480,
+    "high_seed43": 6480,
+    "high_seed44": 6480,
+    "high_seed45": 6480,
+    "high_seed46": 6480,
+    "low_seed42": 6480,
+    "low_seed43": 6480,
+    "low_seed44": 6480,
+    "low_seed45": 6480,
+    "low_seed46": 6480,
+    "medium_seed42": 6480,
+    "medium_seed43": 6480,
+    "medium_seed44": 6480,
+    "medium_seed45": 6480,
+    "medium_seed46": 6480
+  },
+  "samples_per_scenario": {
+    "asymmetric": 32400,
+    "high": 32400,
+    "low": 32400,
+    "medium": 32400
+  },
+  "scenarios": [
+    "asymmetric",
+    "high",
+    "low",
+    "medium"
+  ],
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "supervised_samples": 129600
+}

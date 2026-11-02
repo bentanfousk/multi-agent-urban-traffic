@@ -1,0 +1,39 @@
+{
+  "accepted_data_hashes": {
+    "data/processed/splits.json": "2830ab446a14f67b9dbda9d79fab23dd9ee27ce997e970245290fd0978af8955",
+    "data/processed/supervised_lane_30s.csv": "460db3ac2d4ce88c69531ce36628bc59aa65ff68f3b666afc6d5ed5a116029c7",
+    "data/raw/lane_observations_all.csv": "179cad6a19db7c095ae737e78088aa4fa8f87fb2dc60d193e142f193010e9e1e"
+  },
+  "cv_folds": 3,
+  "feature_manifest_sha256": "3b0acf2899ba5473f3dcaafb88d933150a4024bbf7afe99e43feb0b2c08cad22",
+  "model_sha256": {
+    "hgb_no_signal": "9d7c1f46adfd788b0e902081827d8664a6949adb7bd8df850afc28a8c7ec3dd5",
+    "hgb_primary": "b12a3b1f17999d150455ea5d74bebb5cd1ebf7c9c6f955a5d70f2434c318c83f",
+    "rf_no_signal": "4be9c490544a9e4a5158eb32c9ee06a1ba35f9b82a30d7e0a324283099fef8c0",
+    "rf_primary": "ea41aba18212626295246172751c8accc1fa8fb16f88c8e0eab401a4ffad54e6"
+  },
+  "n_train_clean": 77408,
+  "n_validation": 25920,
+  "official_splits_sha256": "2830ab446a14f67b9dbda9d79fab23dd9ee27ce997e970245290fd0978af8955",
+  "refit_seconds": {
+    "hgb_no_signal": 3.2394931000017095,
+    "hgb_primary": 2.2164506999979494,
+    "rf_no_signal": 34.51349379999738,
+    "rf_primary": 74.65648449999935
+  },
+  "rf_threads": 2,
+  "search_candidates_per_algorithm_configuration": 3,
+  "seed": 42,
+  "software": {
+    "joblib": "1.4.2",
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "python": "3.12.12",
+    "sklearn": "1.4.2"
+  },
+  "test_scored": false,
+  "training_population": "quality_status == clean in official train runs",
+  "validation_quality_status": {
+    "clean": 25920
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "checkpoint": 6,
+  "protocol_version": "1.0",
+  "protocol_path": "docs/ut03_test_protocol_v1.0.md",
+  "protocol_sha256": "88ac2c2062eb6cf28e8c247b56e6fff401c16aef3cec0f3294eee363eae8ebaa",
+  "selected_model": "hgb_primary",
+  "selected_model_path": "results/ut03/modeling/models/hgb_primary.joblib",
+  "selected_model_sha256": "b12a3b1f17999d150455ea5d74bebb5cd1ebf7c9c6f955a5d70f2434c318c83f",
+  "feature_set": "primary",
+  "n_features": 42,
+  "feature_manifest_sha256": "3b0acf2899ba5473f3dcaafb88d933150a4024bbf7afe99e43feb0b2c08cad22",
+  "split_manifest_sha256": "2830ab446a14f67b9dbda9d79fab23dd9ee27ce997e970245290fd0978af8955",
+  "test_scored_at_freeze": false,
+  "test_reselection_allowed": false
+}

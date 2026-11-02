@@ -1,0 +1,4 @@
+split,clean,collision_affected,teleport_affected
+train,77408,196,156
+validation,25920,0,0
+test,24688,0,1232

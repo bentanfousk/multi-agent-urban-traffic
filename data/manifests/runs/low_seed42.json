@@ -1,0 +1,102 @@
+{
+  "actual_end_time_s": 4200.0,
+  "collision_detected": false,
+  "collision_events": [],
+  "collision_information": "verified (TraCI and collision-output agree)",
+  "collision_output_events": [],
+  "collision_policy": {
+    "post_event_s": 140,
+    "pre_event_s": 70,
+    "rationale": "ANALYSIS ASSUMPTION, not a measured fact: one 70 s signal cycle before the first observed collision (the UT-01 victim was already stalled 35 s before impact) and two cycles after it (collision.action=warn lets vehicles continue). Observations of the collision junction's incoming lanes within the interval are flagged.",
+    "scope": "junction"
+  },
+  "completion_status": "completed",
+  "emergency_stopping_vehicle_steps": 0,
+  "error": null,
+  "expected_end_time_s": 4200,
+  "expected_observation_count": 6720,
+  "input_file_hashes": {
+    "config/intersection_lanes.json": "99a5771f66c8cbbb3fa407e7b03725d78ed6c410ff01793a2ce85ba965c4ca73",
+    "config/simulation.sumocfg": "1d3ca1a200926d357688f56c5f5128911ff8b33c2fbd328227651aaaa956d232",
+    "config/traffic_lights.add.xml": "fe915d4257ec03904b6ed6eedcc893621d715f75b74995f2fc4745d9d054d033",
+    "data/routes/low_seed42.rou.xml": "7d112e0bfc122bb278fef3c0b98e635c8cb81af765420db1ecdb00c233006962",
+    "demand/scenarios/low.json": "ab90be816a30f41a0da83393ab7165245e52dc4f66d59d4dd5e940c3d29a28fc",
+    "network/urban.net.xml": "d2ca91959adfebc712c13dab42ca605ce65bc18429756b71512dfbebd9591f06"
+  },
+  "observation_count": 6720,
+  "output_file_hashes": {
+    "data/raw/low_seed42_lane_observations.csv": "a75a0a8251095c105db09a1dd9c7fe71173012437fe5c8c6672b5030d8eecf4e",
+    "data/raw/runs/low_seed42/collisions.xml (normalized)": "9928c3f4d102cf3fe08610a2de0576b2ee139290181de29780d1ac981dbe3f8b",
+    "data/raw/runs/low_seed42/statistics.xml (normalized)": "26074119d137d94c84143463dd703f72e0a9a0c9229365544a019eff6b62319e",
+    "data/raw/runs/low_seed42/summary.xml (normalized)": "48bea9758ca767dbeb9fec7a368e444dec098b7b56754b20a47cd63af37c50cd",
+    "data/raw/runs/low_seed42/tripinfo.xml (normalized)": "8043575d0c5804a060b6bf17745cadbcb616bca66292c53d1c0885fa207251bd"
+  },
+  "phase_spent_duration_mismatch_steps": {},
+  "quality_status_counts": {
+    "clean": 6720
+  },
+  "raw_file": "data/raw/low_seed42_lane_observations.csv",
+  "returncode": 0,
+  "route_file": "data/routes/low_seed42.rou.xml",
+  "route_seed": 42,
+  "run_id": "low_seed42",
+  "sampling_interval_s": 10,
+  "scenario_id": "low",
+  "seed": 42,
+  "simulation_config": "config/simulation.sumocfg",
+  "simulation_start_s": 0,
+  "step_length_s": 1,
+  "steps_executed": 4200,
+  "sumo_command_args": [
+    "-c",
+    "config/simulation.sumocfg",
+    "-r",
+    "data/routes/low_seed42.rou.xml",
+    "--seed",
+    "42",
+    "--begin",
+    "0",
+    "--end",
+    "4200",
+    "--step-length",
+    "1",
+    "--tripinfo-output",
+    "data/raw/runs/low_seed42/tripinfo.xml",
+    "--summary-output",
+    "data/raw/runs/low_seed42/summary.xml",
+    "--statistic-output",
+    "data/raw/runs/low_seed42/statistics.xml",
+    "--collision-output",
+    "data/raw/runs/low_seed42/collisions.xml",
+    "--log",
+    "data/raw/runs/low_seed42/sumo.log",
+    "--remote-port",
+    "63769"
+  ],
+  "sumo_errors": [],
+  "sumo_seed": 42,
+  "sumo_statistics": {
+    "safety": {
+      "collisions": 0,
+      "emergencyBraking": 0,
+      "emergencyStops": 0
+    },
+    "teleports": {
+      "jam": 0,
+      "total": 0,
+      "wrongLane": 0,
+      "yield": 0
+    },
+    "vehicles": {
+      "inserted": 384,
+      "loaded": 384,
+      "running": 0,
+      "waiting": 0
+    }
+  },
+  "sumo_version": "SUMO 1.28.0",
+  "sumo_warnings": [],
+  "teleport_events": [],
+  "traci_api_version": 22,
+  "traci_module": "traci bundled with SUMO (no separate package version); path C:\\Program Files (x86)\\SUMO\\tools\\traci\\__init__.py"
+}

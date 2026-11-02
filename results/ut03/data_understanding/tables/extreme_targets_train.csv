@@ -1,0 +1,11 @@
+run_id,intersection_id,lane_id,anchor_time_s,target_queue_t_plus_30,queue_lag_0,quality_status
+high_seed43,J2,E1_to_J2_0,2510,39,36,clean
+high_seed43,J2,E1_to_J2_0,2520,39,38,clean
+high_seed43,J2,E1_to_J2_0,2530,39,37,clean
+high_seed43,J2,E1_to_J2_0,3020,39,20,clean
+high_seed43,J2,E1_to_J2_0,3030,39,28,clean
+high_seed43,J2,E1_to_J2_0,3040,39,35,clean
+high_seed43,J2,E1_to_J2_0,3050,39,39,clean
+high_seed43,J2,E1_to_J2_0,3060,39,39,clean
+high_seed43,J2,E1_to_J2_0,3070,39,39,clean
+high_seed43,J2,E1_to_J2_0,3080,39,39,clean

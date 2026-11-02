@@ -1,0 +1,5 @@
+split,scenario_id,run_id,quality_status,samples
+train,high,high_seed42,collision_affected,144
+train,high,high_seed43,collision_affected,52
+train,high,high_seed43,teleport_affected,156
+test,high,high_seed46,teleport_affected,1232

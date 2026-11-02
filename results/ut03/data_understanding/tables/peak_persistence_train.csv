@@ -1,0 +1,11 @@
+threshold,tau,scenario_id,peak_samples,P(peak at t+30 | peak at t),P(peak at t | peak at t+30),"onset_share (peak at t+30, not at t)"
+primary,12,all,3983,0.6641,0.6606,0.3394
+primary,12,low,0,,,0.0
+primary,12,medium,0,,,0.0
+primary,12,high,3977,0.6651,0.6616,0.3384
+primary,12,asymmetric,6,0.0,0.0,1.0
+sensitivity,5,all,8006,0.7369,0.7354,0.2646
+sensitivity,5,low,0,,,0.0
+sensitivity,5,medium,160,0.2125,0.2125,0.7875
+sensitivity,5,high,7613,0.7639,0.7622,0.2378
+sensitivity,5,asymmetric,233,0.2189,0.2189,0.7811

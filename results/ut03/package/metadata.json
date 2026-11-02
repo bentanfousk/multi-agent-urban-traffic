@@ -1,0 +1,34 @@
+{
+  "package_version": "1.0",
+  "model_id": "hgb_primary",
+  "algorithm": "HistGradientBoostingRegressor",
+  "feature_set": "primary",
+  "n_features": 42,
+  "model_format": "joblib",
+  "model_file": "model.joblib",
+  "model_sha256": "b12a3b1f17999d150455ea5d74bebb5cd1ebf7c9c6f955a5d70f2434c318c83f",
+  "feature_manifest_file": "feature_manifest.json",
+  "feature_manifest_sha256": "3b0acf2899ba5473f3dcaafb88d933150a4024bbf7afe99e43feb0b2c08cad22",
+  "frozen_protocol": "docs/ut03_test_protocol_v1.0.md",
+  "frozen_protocol_sha256": "88ac2c2062eb6cf28e8c247b56e6fff401c16aef3cec0f3294eee363eae8ebaa",
+  "preprocessing_module": "src/queue_prediction/features.py",
+  "signal_module": "src/queue_prediction/signal.py",
+  "inference_module": "src/queue_prediction/deployment.py",
+  "postprocessing": "clip predictions to nonnegative real-valued vehicles; do not round",
+  "target": "stopped-vehicle queue count 30 seconds after anchor for each incoming lane",
+  "history": "13 observations from t-120 through t, every 10 seconds",
+  "software": {
+    "python": "3.12.12",
+    "scikit_learn": "1.4.2",
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "joblib": "1.4.2"
+  },
+  "validation_results": "results/ut03/evaluation/",
+  "official_test_results": "results/ut03/final_test/",
+  "limitations": [
+    "Training and validation use the fixed-time baseline signal program; adaptive control is untested.",
+    "High queues were underpredicted in validation, and capacity saturation was not evaluable there.",
+    "Four validation runs are the only independent validation units."
+  ]
+}

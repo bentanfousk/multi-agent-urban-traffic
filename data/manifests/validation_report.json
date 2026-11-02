@@ -1,0 +1,423 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "message": "data/raw/lane_observations_all.csv exists",
+      "section": "files",
+      "status": "PASS"
+    },
+    {
+      "detail": "",
+      "message": "data/processed/supervised_lane_30s.csv exists",
+      "section": "files",
+      "status": "PASS"
+    },
+    {
+      "detail": "",
+      "message": "data/processed/splits.json exists",
+      "section": "files",
+      "status": "PASS"
+    },
+    {
+      "detail": "20",
+      "message": "Run manifests exist",
+      "section": "files",
+      "status": "PASS"
+    },
+    {
+      "detail": "[]",
+      "message": "Every run manifest has its raw CSV",
+      "section": "files",
+      "status": "PASS"
+    },
+    {
+      "detail": "[]",
+      "message": "Raw CSV hashes match their run manifests",
+      "section": "files",
+      "status": "PASS"
+    },
+    {
+      "detail": "",
+      "message": "All values parse with their declared types (int/float/str)",
+      "section": "A schema",
+      "status": "PASS"
+    },
+    {
+      "detail": "17 columns",
+      "message": "Raw columns match schema",
+      "section": "A schema",
+      "status": "PASS"
+    },
+    {
+      "detail": "55 columns",
+      "message": "Supervised columns match schema",
+      "section": "A schema",
+      "status": "PASS"
+    },
+    {
+      "detail": "134400 rows",
+      "message": "Combined raw file equals the sum of per-run files",
+      "section": "A schema",
+      "status": "PASS"
+    },
+    {
+      "detail": "0 nulls",
+      "message": "raw: identifiers are non-null",
+      "section": "A schema",
+      "status": "PASS"
+    },
+    {
+      "detail": "0 mismatches",
+      "message": "raw: lane IDs, intersections and approaches match config/intersection_lanes.json",
+      "section": "A schema",
+      "status": "PASS"
+    },
+    {
+      "detail": "",
+      "message": "raw: scenario IDs recognized",
+      "section": "A schema",
+      "status": "PASS"
+    },
+    {
+      "detail": "",
+      "message": "raw: quality/collision values are from the allowed sets",
+      "section": "A schema",
+      "status": "PASS"
+    },
+    {
+      "detail": "0 nulls",
+      "message": "supervised: identifiers are non-null",
+      "section": "A schema",
+      "status": "PASS"
+    },
+    {
+      "detail": "0 mismatches",
+      "message": "supervised: lane IDs, intersections and approaches match config/intersection_lanes.json",
+      "section": "A schema",
+      "status": "PASS"
+    },
+    {
+      "detail": "",
+      "message": "supervised: scenario IDs recognized",
+      "section": "A schema",
+      "status": "PASS"
+    },
+    {
+      "detail": "",
+      "message": "supervised: quality/collision values are from the allowed sets",
+      "section": "A schema",
+      "status": "PASS"
+    },
+    {
+      "detail": "16",
+      "message": "Exactly the 16 mapped incoming lanes are observed",
+      "section": "A schema",
+      "status": "PASS"
+    },
+    {
+      "detail": "",
+      "message": "queue_count is an integer >= 0",
+      "section": "B numeric",
+      "status": "PASS"
+    },
+    {
+      "detail": "",
+      "message": "vehicle_count is an integer >= 0",
+      "section": "B numeric",
+      "status": "PASS"
+    },
+    {
+      "detail": "",
+      "message": "queue_count <= vehicle_count for valid observations",
+      "section": "B numeric",
+      "status": "PASS"
+    },
+    {
+      "detail": "",
+      "message": "mean speed is null exactly when the lane is empty (SUMO sentinel removed)",
+      "section": "B numeric",
+      "status": "PASS"
+    },
+    {
+      "detail": "max 19.5672",
+      "message": "mean speeds are finite and within [0, 20] m/s",
+      "section": "B numeric",
+      "status": "PASS"
+    },
+    {
+      "detail": "0",
+      "message": "No empty-lane 13.89 m/s sentinel stored",
+      "section": "B numeric",
+      "status": "PASS"
+    },
+    {
+      "detail": "",
+      "message": "arrivals_10s >= 0",
+      "section": "B numeric",
+      "status": "PASS"
+    },
+    {
+      "detail": "0 mismatches []",
+      "message": "Phase index and elapsed time agree with the baseline_fixed schedule at every observation",
+      "section": "B numeric",
+      "status": "PASS"
+    },
+    {
+      "detail": "0",
+      "message": "Raw observations flagged invalid",
+      "section": "B numeric",
+      "status": "INFO"
+    },
+    {
+      "detail": "",
+      "message": "All raw timestamps are multiples of 10 s",
+      "section": "C timestamps",
+      "status": "PASS"
+    },
+    {
+      "detail": "",
+      "message": "No duplicate run/lane/timestamp keys",
+      "section": "C timestamps",
+      "status": "PASS"
+    },
+    {
+      "detail": "[]",
+      "message": "Completed runs have every 10 s sample from 10 s to the horizon on every lane",
+      "section": "C timestamps",
+      "status": "PASS"
+    },
+    {
+      "detail": "",
+      "message": "target_time_s - anchor_time_s == 30 for every sample",
+      "section": "C timestamps",
+      "status": "PASS"
+    },
+    {
+      "detail": "0 mismatches",
+      "message": "Every lag k equals the raw value at exactly anchor - 10k (k = 0..12) in the same run and lane",
+      "section": "C timestamps",
+      "status": "PASS"
+    },
+    {
+      "detail": "0 mismatches",
+      "message": "Every label equals the raw queue at exactly anchor + 30",
+      "section": "C timestamps",
+      "status": "PASS"
+    },
+    {
+      "detail": "",
+      "message": "Phase, phase elapsed and arrivals come from the anchor row",
+      "section": "C timestamps",
+      "status": "PASS"
+    },
+    {
+      "detail": "anchors 130..4170, 405 per lane",
+      "message": "Completed runs have the full anchor range on every lane",
+      "section": "C timestamps",
+      "status": "PASS"
+    },
+    {
+      "detail": "44 predictors",
+      "message": "Predictor columns are exactly the lag features plus anchor-time features",
+      "section": "D leakage",
+      "status": "PASS"
+    },
+    {
+      "detail": "",
+      "message": "No predictor column refers to a future quantity",
+      "section": "D leakage",
+      "status": "PASS"
+    },
+    {
+      "detail": "",
+      "message": "All predictor values were measured at or before the anchor (verified against raw data above)",
+      "section": "D leakage",
+      "status": "PASS"
+    },
+    {
+      "detail": "",
+      "message": "Every run has exactly one split assignment",
+      "section": "D leakage",
+      "status": "PASS"
+    },
+    {
+      "detail": "",
+      "message": "Every sample's run is assigned to train, validation or test",
+      "section": "D leakage",
+      "status": "PASS"
+    },
+    {
+      "detail": "",
+      "message": "Split groups are complete runs (no run_id in two splits)",
+      "section": "D leakage",
+      "status": "PASS"
+    },
+    {
+      "detail": "[42, 43, 44, 45, 46]",
+      "message": "low: one run per planned seed",
+      "section": "E coverage",
+      "status": "PASS"
+    },
+    {
+      "detail": "[42, 43, 44, 45, 46]",
+      "message": "medium: one run per planned seed",
+      "section": "E coverage",
+      "status": "PASS"
+    },
+    {
+      "detail": "[42, 43, 44, 45, 46]",
+      "message": "high: one run per planned seed",
+      "section": "E coverage",
+      "status": "PASS"
+    },
+    {
+      "detail": "[42, 43, 44, 45, 46]",
+      "message": "asymmetric: one run per planned seed",
+      "section": "E coverage",
+      "status": "PASS"
+    },
+    {
+      "detail": "20",
+      "message": "Run IDs are unique and the plan is complete",
+      "section": "E coverage",
+      "status": "PASS"
+    },
+    {
+      "detail": "{'completed': 20}",
+      "message": "All runs completed (none silently treated as complete)",
+      "section": "E coverage",
+      "status": "PASS"
+    },
+    {
+      "detail": "{'asymmetric': 32400, 'high': 32400, 'low': 32400, 'medium': 32400}",
+      "message": "Supervised samples per scenario",
+      "section": "E coverage",
+      "status": "INFO"
+    },
+    {
+      "detail": "{'J1': 32400, 'J2': 32400, 'J3': 32400, 'J4': 32400}",
+      "message": "Supervised samples per intersection",
+      "section": "E coverage",
+      "status": "INFO"
+    },
+    {
+      "detail": "16 lanes x 8100",
+      "message": "Every lane has the same sample count",
+      "section": "E coverage",
+      "status": "PASS"
+    },
+    {
+      "detail": "",
+      "message": "asymmetric_seed42: route file identical to UT-01 routes/asymmetric.rou.xml",
+      "section": "F reproducibility",
+      "status": "PASS"
+    },
+    {
+      "detail": "",
+      "message": "high_seed42: route file identical to UT-01 routes/high.rou.xml",
+      "section": "F reproducibility",
+      "status": "PASS"
+    },
+    {
+      "detail": "",
+      "message": "low_seed42: route file identical to UT-01 routes/low.rou.xml",
+      "section": "F reproducibility",
+      "status": "PASS"
+    },
+    {
+      "detail": "",
+      "message": "medium_seed42: route file identical to UT-01 routes/medium.rou.xml",
+      "section": "F reproducibility",
+      "status": "PASS"
+    },
+    {
+      "detail": "a75a0a8251095c10",
+      "message": "Re-collecting low_seed42 reproduces the raw CSV byte for byte",
+      "section": "F reproducibility",
+      "status": "PASS"
+    },
+    {
+      "detail": "",
+      "message": "Normalized SUMO outputs (tripinfo, summary, statistics, collisions) are identical",
+      "section": "F reproducibility",
+      "status": "PASS"
+    },
+    {
+      "detail": "{'asymmetric': 3, 'high': 3, 'low': 3, 'medium': 3}",
+      "message": "train: every scenario represented",
+      "section": "G splits",
+      "status": "PASS"
+    },
+    {
+      "detail": "{'asymmetric': 1, 'high': 1, 'low': 1, 'medium': 1}",
+      "message": "validation: every scenario represented",
+      "section": "G splits",
+      "status": "PASS"
+    },
+    {
+      "detail": "{'asymmetric': 1, 'high': 1, 'low': 1, 'medium': 1}",
+      "message": "test: every scenario represented",
+      "section": "G splits",
+      "status": "PASS"
+    },
+    {
+      "detail": "{'train': 77760, 'validation': 25920, 'test': 25920}",
+      "message": "Samples per split",
+      "section": "G splits",
+      "status": "INFO"
+    },
+    {
+      "detail": "only 5 independent runs per scenario; validation and test contain one run per scenario each",
+      "message": "Statistical reliability of the split",
+      "section": "G splits",
+      "status": "UNVERIFIED"
+    },
+    {
+      "detail": "[]",
+      "message": "Collision information verified (TraCI = collision-output) for every run",
+      "section": "collision",
+      "status": "PASS"
+    },
+    {
+      "detail": "[{'collider': 'high_02180', 'event_id': 'high_seed42#c1', 'junction': 'J4', 'lane': ':J4_15_0', 'source': 'TraCI getCollisions + SUMO collision-output', 'sumo_step_time_s': 3546, 'time_s': 3547, 'type': 'junction', 'victim': 'high_02049'}]",
+      "message": "UT-01 collision (high, seed 42, t=3546 s, J4, high_02049/high_02180) is reproduced in high_seed42",
+      "section": "collision",
+      "status": "PASS"
+    },
+    {
+      "detail": "[('high_seed42', 3546, 'J4', 'high_02180', 'high_02049'), ('high_seed43', 4149, 'J2', 'high_02314', 'high_02303')]",
+      "message": "Collision events across all runs",
+      "section": "collision",
+      "status": "INFO"
+    },
+    {
+      "detail": "136 flagged, 0 untraced",
+      "message": "Every collision-affected observation names its source event",
+      "section": "collision",
+      "status": "PASS"
+    },
+    {
+      "detail": "",
+      "message": "Runs verified collision-free contain no collision-affected observations",
+      "section": "collision",
+      "status": "PASS"
+    },
+    {
+      "detail": "[]",
+      "message": "'unknown' collision status occurs exactly in runs without collision information",
+      "section": "collision",
+      "status": "PASS"
+    },
+    {
+      "detail": "17 files",
+      "message": "UT-01 network, signal, config, scenario and route files are unchanged (hashes from docs/reproducibility_manifest.json)",
+      "section": "UT-01",
+      "status": "PASS"
+    }
+  ],
+  "counts": {
+    "INFO": 5,
+    "PASS": 63,
+    "UNVERIFIED": 1
+  }
+}

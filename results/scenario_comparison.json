@@ -1,0 +1,2110 @@
+{
+  "checks": {
+    "FAIL": 2,
+    "PASS": 163,
+    "UNVERIFIED": 1,
+    "items": [
+      {
+        "detail": "low.json",
+        "message": "Scenario JSON exists",
+        "section": "config/low",
+        "status": "PASS"
+      },
+      {
+        "detail": "",
+        "message": "Configuration is complete and valid",
+        "section": "config/low",
+        "status": "PASS"
+      },
+      {
+        "detail": "rate=400 veh/h, period=3600 s, seed=42, EW share=0.50, balanced=True",
+        "message": "Matches the locked scenario definition",
+        "section": "config/low",
+        "status": "PASS"
+      },
+      {
+        "detail": "medium.json",
+        "message": "Scenario JSON exists",
+        "section": "config/medium",
+        "status": "PASS"
+      },
+      {
+        "detail": "",
+        "message": "Configuration is complete and valid",
+        "section": "config/medium",
+        "status": "PASS"
+      },
+      {
+        "detail": "rate=1200 veh/h, period=3600 s, seed=42, EW share=0.50, balanced=True",
+        "message": "Matches the locked scenario definition",
+        "section": "config/medium",
+        "status": "PASS"
+      },
+      {
+        "detail": "high.json",
+        "message": "Scenario JSON exists",
+        "section": "config/high",
+        "status": "PASS"
+      },
+      {
+        "detail": "",
+        "message": "Configuration is complete and valid",
+        "section": "config/high",
+        "status": "PASS"
+      },
+      {
+        "detail": "rate=2400 veh/h, period=3600 s, seed=42, EW share=0.50, balanced=True",
+        "message": "Matches the locked scenario definition",
+        "section": "config/high",
+        "status": "PASS"
+      },
+      {
+        "detail": "asymmetric.json",
+        "message": "Scenario JSON exists",
+        "section": "config/asymmetric",
+        "status": "PASS"
+      },
+      {
+        "detail": "",
+        "message": "Configuration is complete and valid",
+        "section": "config/asymmetric",
+        "status": "PASS"
+      },
+      {
+        "detail": "rate=1200 veh/h, period=3600 s, seed=42, EW share=0.75, balanced=False",
+        "message": "Matches the locked scenario definition",
+        "section": "config/asymmetric",
+        "status": "PASS"
+      },
+      {
+        "detail": "PASS: 108, FAIL: 0, UNVERIFIED: 0",
+        "message": "All generated route files pass validation",
+        "section": "routes",
+        "status": "PASS"
+      },
+      {
+        "detail": "results\\scenarios\\low\\seed_42",
+        "message": "Run directory with run_metadata.json exists",
+        "section": "run/low/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "status=success, returncode=0, ",
+        "message": "SUMO exited successfully (status=success, exit code 0)",
+        "section": "run/low/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "missing []",
+        "message": "All expected output files exist",
+        "section": "run/low/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "SUMO 1.28.0",
+        "message": "SUMO version 1.28.x",
+        "section": "run/low/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "",
+        "message": "Route file on disk is the one that was simulated (SHA-256)",
+        "section": "run/low/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "generated=384, loaded=384, inserted=384, waiting=0, arrived=384, running=0, removed=0",
+        "message": "Counts reconcile: generated = loaded = inserted + waiting; inserted = arrived + running; TraCI departures/arrivals agree",
+        "section": "run/low/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "wrong exit=0, vaporized=0",
+        "message": "Every arrived vehicle left on its route's boundary exit edge; none vaporized",
+        "section": "run/low/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "",
+        "message": "metrics.json agrees with SUMO's statistics/tripinfo/collision/log files",
+        "section": "run/low/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "",
+        "message": "J1-J4 accessible through TraCI at every step",
+        "section": "run/low/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "mismatch steps=0",
+        "message": "Active program stayed baseline_fixed at every step",
+        "section": "run/low/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "measured 16",
+        "message": "Queue measured on exactly the 16 regular incoming lanes of J1-J4",
+        "section": "run/low/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "0 mismatching steps",
+        "message": "Stopped-vehicle count equals SUMO's lane halting number at every step",
+        "section": "run/low/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "0 collision(s): ",
+        "message": "No collisions",
+        "section": "run/low/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "",
+        "message": "No emergency braking (statistics and log)",
+        "section": "run/low/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "0",
+        "message": "No teleports",
+        "section": "run/low/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "",
+        "message": "No SUMO errors in the log",
+        "section": "run/low/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "results\\scenarios\\low\\seed_42_repeat",
+        "message": "Run directory with run_metadata.json exists",
+        "section": "run/low/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "status=success, returncode=0, ",
+        "message": "SUMO exited successfully (status=success, exit code 0)",
+        "section": "run/low/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "missing []",
+        "message": "All expected output files exist",
+        "section": "run/low/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "SUMO 1.28.0",
+        "message": "SUMO version 1.28.x",
+        "section": "run/low/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "",
+        "message": "Route file on disk is the one that was simulated (SHA-256)",
+        "section": "run/low/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "generated=384, loaded=384, inserted=384, waiting=0, arrived=384, running=0, removed=0",
+        "message": "Counts reconcile: generated = loaded = inserted + waiting; inserted = arrived + running; TraCI departures/arrivals agree",
+        "section": "run/low/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "wrong exit=0, vaporized=0",
+        "message": "Every arrived vehicle left on its route's boundary exit edge; none vaporized",
+        "section": "run/low/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "",
+        "message": "metrics.json agrees with SUMO's statistics/tripinfo/collision/log files",
+        "section": "run/low/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "",
+        "message": "J1-J4 accessible through TraCI at every step",
+        "section": "run/low/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "mismatch steps=0",
+        "message": "Active program stayed baseline_fixed at every step",
+        "section": "run/low/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "measured 16",
+        "message": "Queue measured on exactly the 16 regular incoming lanes of J1-J4",
+        "section": "run/low/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "0 mismatching steps",
+        "message": "Stopped-vehicle count equals SUMO's lane halting number at every step",
+        "section": "run/low/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "0 collision(s): ",
+        "message": "No collisions",
+        "section": "run/low/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "",
+        "message": "No emergency braking (statistics and log)",
+        "section": "run/low/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "0",
+        "message": "No teleports",
+        "section": "run/low/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "",
+        "message": "No SUMO errors in the log",
+        "section": "run/low/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "results\\scenarios\\medium\\seed_42",
+        "message": "Run directory with run_metadata.json exists",
+        "section": "run/medium/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "status=success, returncode=0, ",
+        "message": "SUMO exited successfully (status=success, exit code 0)",
+        "section": "run/medium/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "missing []",
+        "message": "All expected output files exist",
+        "section": "run/medium/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "SUMO 1.28.0",
+        "message": "SUMO version 1.28.x",
+        "section": "run/medium/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "",
+        "message": "Route file on disk is the one that was simulated (SHA-256)",
+        "section": "run/medium/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "generated=1152, loaded=1152, inserted=1152, waiting=0, arrived=1152, running=0, removed=0",
+        "message": "Counts reconcile: generated = loaded = inserted + waiting; inserted = arrived + running; TraCI departures/arrivals agree",
+        "section": "run/medium/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "wrong exit=0, vaporized=0",
+        "message": "Every arrived vehicle left on its route's boundary exit edge; none vaporized",
+        "section": "run/medium/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "",
+        "message": "metrics.json agrees with SUMO's statistics/tripinfo/collision/log files",
+        "section": "run/medium/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "",
+        "message": "J1-J4 accessible through TraCI at every step",
+        "section": "run/medium/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "mismatch steps=0",
+        "message": "Active program stayed baseline_fixed at every step",
+        "section": "run/medium/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "measured 16",
+        "message": "Queue measured on exactly the 16 regular incoming lanes of J1-J4",
+        "section": "run/medium/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "0 mismatching steps",
+        "message": "Stopped-vehicle count equals SUMO's lane halting number at every step",
+        "section": "run/medium/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "0 collision(s): ",
+        "message": "No collisions",
+        "section": "run/medium/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "",
+        "message": "No emergency braking (statistics and log)",
+        "section": "run/medium/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "0",
+        "message": "No teleports",
+        "section": "run/medium/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "",
+        "message": "No SUMO errors in the log",
+        "section": "run/medium/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "results\\scenarios\\medium\\seed_42_repeat",
+        "message": "Run directory with run_metadata.json exists",
+        "section": "run/medium/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "status=success, returncode=0, ",
+        "message": "SUMO exited successfully (status=success, exit code 0)",
+        "section": "run/medium/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "missing []",
+        "message": "All expected output files exist",
+        "section": "run/medium/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "SUMO 1.28.0",
+        "message": "SUMO version 1.28.x",
+        "section": "run/medium/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "",
+        "message": "Route file on disk is the one that was simulated (SHA-256)",
+        "section": "run/medium/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "generated=1152, loaded=1152, inserted=1152, waiting=0, arrived=1152, running=0, removed=0",
+        "message": "Counts reconcile: generated = loaded = inserted + waiting; inserted = arrived + running; TraCI departures/arrivals agree",
+        "section": "run/medium/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "wrong exit=0, vaporized=0",
+        "message": "Every arrived vehicle left on its route's boundary exit edge; none vaporized",
+        "section": "run/medium/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "",
+        "message": "metrics.json agrees with SUMO's statistics/tripinfo/collision/log files",
+        "section": "run/medium/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "",
+        "message": "J1-J4 accessible through TraCI at every step",
+        "section": "run/medium/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "mismatch steps=0",
+        "message": "Active program stayed baseline_fixed at every step",
+        "section": "run/medium/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "measured 16",
+        "message": "Queue measured on exactly the 16 regular incoming lanes of J1-J4",
+        "section": "run/medium/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "0 mismatching steps",
+        "message": "Stopped-vehicle count equals SUMO's lane halting number at every step",
+        "section": "run/medium/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "0 collision(s): ",
+        "message": "No collisions",
+        "section": "run/medium/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "",
+        "message": "No emergency braking (statistics and log)",
+        "section": "run/medium/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "0",
+        "message": "No teleports",
+        "section": "run/medium/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "",
+        "message": "No SUMO errors in the log",
+        "section": "run/medium/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "results\\scenarios\\high\\seed_42",
+        "message": "Run directory with run_metadata.json exists",
+        "section": "run/high/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "status=success, returncode=0, ",
+        "message": "SUMO exited successfully (status=success, exit code 0)",
+        "section": "run/high/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "missing []",
+        "message": "All expected output files exist",
+        "section": "run/high/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "SUMO 1.28.0",
+        "message": "SUMO version 1.28.x",
+        "section": "run/high/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "",
+        "message": "Route file on disk is the one that was simulated (SHA-256)",
+        "section": "run/high/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "generated=2417, loaded=2417, inserted=2417, waiting=0, arrived=2417, running=0, removed=0",
+        "message": "Counts reconcile: generated = loaded = inserted + waiting; inserted = arrived + running; TraCI departures/arrivals agree",
+        "section": "run/high/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "wrong exit=0, vaporized=0",
+        "message": "Every arrived vehicle left on its route's boundary exit edge; none vaporized",
+        "section": "run/high/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "",
+        "message": "metrics.json agrees with SUMO's statistics/tripinfo/collision/log files",
+        "section": "run/high/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "",
+        "message": "J1-J4 accessible through TraCI at every step",
+        "section": "run/high/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "mismatch steps=0",
+        "message": "Active program stayed baseline_fixed at every step",
+        "section": "run/high/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "measured 16",
+        "message": "Queue measured on exactly the 16 regular incoming lanes of J1-J4",
+        "section": "run/high/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "0 mismatching steps",
+        "message": "Stopped-vehicle count equals SUMO's lane halting number at every step",
+        "section": "run/high/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "1 collision(s): t=3546.00 junction high_02180 x high_02049 on :J4_15_0",
+        "message": "No collisions",
+        "section": "run/high/seed_42",
+        "status": "FAIL"
+      },
+      {
+        "detail": "",
+        "message": "No emergency braking (statistics and log)",
+        "section": "run/high/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "0",
+        "message": "No teleports",
+        "section": "run/high/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "",
+        "message": "No SUMO errors in the log",
+        "section": "run/high/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "Warning: Vehicle 'high_02180'; junction collision with vehicle 'high_02049', lane=':J4_15_0', gap=-1.00, time=3546.00, stage=move.",
+        "message": "1 SUMO warning(s)",
+        "section": "run/high/seed_42",
+        "status": "INFO"
+      },
+      {
+        "detail": "results\\scenarios\\high\\seed_42_repeat",
+        "message": "Run directory with run_metadata.json exists",
+        "section": "run/high/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "status=success, returncode=0, ",
+        "message": "SUMO exited successfully (status=success, exit code 0)",
+        "section": "run/high/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "missing []",
+        "message": "All expected output files exist",
+        "section": "run/high/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "SUMO 1.28.0",
+        "message": "SUMO version 1.28.x",
+        "section": "run/high/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "",
+        "message": "Route file on disk is the one that was simulated (SHA-256)",
+        "section": "run/high/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "generated=2417, loaded=2417, inserted=2417, waiting=0, arrived=2417, running=0, removed=0",
+        "message": "Counts reconcile: generated = loaded = inserted + waiting; inserted = arrived + running; TraCI departures/arrivals agree",
+        "section": "run/high/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "wrong exit=0, vaporized=0",
+        "message": "Every arrived vehicle left on its route's boundary exit edge; none vaporized",
+        "section": "run/high/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "",
+        "message": "metrics.json agrees with SUMO's statistics/tripinfo/collision/log files",
+        "section": "run/high/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "",
+        "message": "J1-J4 accessible through TraCI at every step",
+        "section": "run/high/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "mismatch steps=0",
+        "message": "Active program stayed baseline_fixed at every step",
+        "section": "run/high/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "measured 16",
+        "message": "Queue measured on exactly the 16 regular incoming lanes of J1-J4",
+        "section": "run/high/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "0 mismatching steps",
+        "message": "Stopped-vehicle count equals SUMO's lane halting number at every step",
+        "section": "run/high/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "1 collision(s): t=3546.00 junction high_02180 x high_02049 on :J4_15_0",
+        "message": "No collisions",
+        "section": "run/high/seed_42_repeat",
+        "status": "FAIL"
+      },
+      {
+        "detail": "",
+        "message": "No emergency braking (statistics and log)",
+        "section": "run/high/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "0",
+        "message": "No teleports",
+        "section": "run/high/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "",
+        "message": "No SUMO errors in the log",
+        "section": "run/high/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "Warning: Vehicle 'high_02180'; junction collision with vehicle 'high_02049', lane=':J4_15_0', gap=-1.00, time=3546.00, stage=move.",
+        "message": "1 SUMO warning(s)",
+        "section": "run/high/seed_42_repeat",
+        "status": "INFO"
+      },
+      {
+        "detail": "results\\scenarios\\asymmetric\\seed_42",
+        "message": "Run directory with run_metadata.json exists",
+        "section": "run/asymmetric/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "status=success, returncode=0, ",
+        "message": "SUMO exited successfully (status=success, exit code 0)",
+        "section": "run/asymmetric/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "missing []",
+        "message": "All expected output files exist",
+        "section": "run/asymmetric/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "SUMO 1.28.0",
+        "message": "SUMO version 1.28.x",
+        "section": "run/asymmetric/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "",
+        "message": "Route file on disk is the one that was simulated (SHA-256)",
+        "section": "run/asymmetric/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "generated=1152, loaded=1152, inserted=1152, waiting=0, arrived=1152, running=0, removed=0",
+        "message": "Counts reconcile: generated = loaded = inserted + waiting; inserted = arrived + running; TraCI departures/arrivals agree",
+        "section": "run/asymmetric/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "wrong exit=0, vaporized=0",
+        "message": "Every arrived vehicle left on its route's boundary exit edge; none vaporized",
+        "section": "run/asymmetric/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "",
+        "message": "metrics.json agrees with SUMO's statistics/tripinfo/collision/log files",
+        "section": "run/asymmetric/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "",
+        "message": "J1-J4 accessible through TraCI at every step",
+        "section": "run/asymmetric/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "mismatch steps=0",
+        "message": "Active program stayed baseline_fixed at every step",
+        "section": "run/asymmetric/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "measured 16",
+        "message": "Queue measured on exactly the 16 regular incoming lanes of J1-J4",
+        "section": "run/asymmetric/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "0 mismatching steps",
+        "message": "Stopped-vehicle count equals SUMO's lane halting number at every step",
+        "section": "run/asymmetric/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "0 collision(s): ",
+        "message": "No collisions",
+        "section": "run/asymmetric/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "",
+        "message": "No emergency braking (statistics and log)",
+        "section": "run/asymmetric/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "0",
+        "message": "No teleports",
+        "section": "run/asymmetric/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "",
+        "message": "No SUMO errors in the log",
+        "section": "run/asymmetric/seed_42",
+        "status": "PASS"
+      },
+      {
+        "detail": "results\\scenarios\\asymmetric\\seed_42_repeat",
+        "message": "Run directory with run_metadata.json exists",
+        "section": "run/asymmetric/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "status=success, returncode=0, ",
+        "message": "SUMO exited successfully (status=success, exit code 0)",
+        "section": "run/asymmetric/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "missing []",
+        "message": "All expected output files exist",
+        "section": "run/asymmetric/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "SUMO 1.28.0",
+        "message": "SUMO version 1.28.x",
+        "section": "run/asymmetric/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "",
+        "message": "Route file on disk is the one that was simulated (SHA-256)",
+        "section": "run/asymmetric/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "generated=1152, loaded=1152, inserted=1152, waiting=0, arrived=1152, running=0, removed=0",
+        "message": "Counts reconcile: generated = loaded = inserted + waiting; inserted = arrived + running; TraCI departures/arrivals agree",
+        "section": "run/asymmetric/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "wrong exit=0, vaporized=0",
+        "message": "Every arrived vehicle left on its route's boundary exit edge; none vaporized",
+        "section": "run/asymmetric/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "",
+        "message": "metrics.json agrees with SUMO's statistics/tripinfo/collision/log files",
+        "section": "run/asymmetric/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "",
+        "message": "J1-J4 accessible through TraCI at every step",
+        "section": "run/asymmetric/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "mismatch steps=0",
+        "message": "Active program stayed baseline_fixed at every step",
+        "section": "run/asymmetric/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "measured 16",
+        "message": "Queue measured on exactly the 16 regular incoming lanes of J1-J4",
+        "section": "run/asymmetric/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "0 mismatching steps",
+        "message": "Stopped-vehicle count equals SUMO's lane halting number at every step",
+        "section": "run/asymmetric/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "0 collision(s): ",
+        "message": "No collisions",
+        "section": "run/asymmetric/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "",
+        "message": "No emergency braking (statistics and log)",
+        "section": "run/asymmetric/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "0",
+        "message": "No teleports",
+        "section": "run/asymmetric/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "",
+        "message": "No SUMO errors in the log",
+        "section": "run/asymmetric/seed_42_repeat",
+        "status": "PASS"
+      },
+      {
+        "detail": "results\\scenarios\\medium\\seed_123",
+        "message": "Run directory with run_metadata.json exists",
+        "section": "run/medium/seed_123",
+        "status": "PASS"
+      },
+      {
+        "detail": "status=success, returncode=0, ",
+        "message": "SUMO exited successfully (status=success, exit code 0)",
+        "section": "run/medium/seed_123",
+        "status": "PASS"
+      },
+      {
+        "detail": "missing []",
+        "message": "All expected output files exist",
+        "section": "run/medium/seed_123",
+        "status": "PASS"
+      },
+      {
+        "detail": "SUMO 1.28.0",
+        "message": "SUMO version 1.28.x",
+        "section": "run/medium/seed_123",
+        "status": "PASS"
+      },
+      {
+        "detail": "",
+        "message": "Route file on disk is the one that was simulated (SHA-256)",
+        "section": "run/medium/seed_123",
+        "status": "PASS"
+      },
+      {
+        "detail": "generated=1190, loaded=1190, inserted=1190, waiting=0, arrived=1190, running=0, removed=0",
+        "message": "Counts reconcile: generated = loaded = inserted + waiting; inserted = arrived + running; TraCI departures/arrivals agree",
+        "section": "run/medium/seed_123",
+        "status": "PASS"
+      },
+      {
+        "detail": "wrong exit=0, vaporized=0",
+        "message": "Every arrived vehicle left on its route's boundary exit edge; none vaporized",
+        "section": "run/medium/seed_123",
+        "status": "PASS"
+      },
+      {
+        "detail": "",
+        "message": "metrics.json agrees with SUMO's statistics/tripinfo/collision/log files",
+        "section": "run/medium/seed_123",
+        "status": "PASS"
+      },
+      {
+        "detail": "",
+        "message": "J1-J4 accessible through TraCI at every step",
+        "section": "run/medium/seed_123",
+        "status": "PASS"
+      },
+      {
+        "detail": "mismatch steps=0",
+        "message": "Active program stayed baseline_fixed at every step",
+        "section": "run/medium/seed_123",
+        "status": "PASS"
+      },
+      {
+        "detail": "measured 16",
+        "message": "Queue measured on exactly the 16 regular incoming lanes of J1-J4",
+        "section": "run/medium/seed_123",
+        "status": "PASS"
+      },
+      {
+        "detail": "0 mismatching steps",
+        "message": "Stopped-vehicle count equals SUMO's lane halting number at every step",
+        "section": "run/medium/seed_123",
+        "status": "PASS"
+      },
+      {
+        "detail": "0 collision(s): ",
+        "message": "No collisions",
+        "section": "run/medium/seed_123",
+        "status": "PASS"
+      },
+      {
+        "detail": "",
+        "message": "No emergency braking (statistics and log)",
+        "section": "run/medium/seed_123",
+        "status": "PASS"
+      },
+      {
+        "detail": "0",
+        "message": "No teleports",
+        "section": "run/medium/seed_123",
+        "status": "PASS"
+      },
+      {
+        "detail": "",
+        "message": "No SUMO errors in the log",
+        "section": "run/medium/seed_123",
+        "status": "PASS"
+      },
+      {
+        "detail": "route same=True, differing outputs=[], differing metric groups=[]",
+        "message": "Same seed/config reproduces route file, normalized outputs and all metrics",
+        "section": "repro/low",
+        "status": "PASS"
+      },
+      {
+        "detail": "route same=True, differing outputs=[], differing metric groups=[]",
+        "message": "Same seed/config reproduces route file, normalized outputs and all metrics",
+        "section": "repro/medium",
+        "status": "PASS"
+      },
+      {
+        "detail": "route same=True, differing outputs=[], differing metric groups=[]",
+        "message": "Same seed/config reproduces route file, normalized outputs and all metrics",
+        "section": "repro/high",
+        "status": "PASS"
+      },
+      {
+        "detail": "route same=True, differing outputs=[], differing metric groups=[]",
+        "message": "Same seed/config reproduces route file, normalized outputs and all metrics",
+        "section": "repro/asymmetric",
+        "status": "PASS"
+      },
+      {
+        "detail": "1190 vs 1152 vehicles",
+        "message": "medium seed 123 generates different demand than seed 42",
+        "section": "seed",
+        "status": "PASS"
+      },
+      {
+        "detail": "384 < 1152 < 2417",
+        "message": "Generated demand increases low < medium < high",
+        "section": "demand",
+        "status": "PASS"
+      },
+      {
+        "detail": "EW share asymmetric=0.7448, medium=0.5061",
+        "message": "Asymmetric demand is East-West dominated; medium is balanced",
+        "section": "demand",
+        "status": "PASS"
+      },
+      {
+        "detail": "results/scenarios/high/seed_42/collision_1_trace.csv",
+        "message": "Replay reproduces collision 1 at t=3546.00 and traces both vehicles",
+        "section": "collision/high",
+        "status": "PASS"
+      },
+      {
+        "detail": "exit lanes held at most 5 halting vehicles (capacity ~38), so exit spill-back does not explain it",
+        "message": "Why vehicles stalled inside the junction is not established automatically",
+        "section": "collision/high",
+        "status": "UNVERIFIED"
+      }
+    ]
+  },
+  "collisions": {
+    "high": [
+      {
+        "junction": "J4",
+        "lane": ":J4_15_0",
+        "reproduced": true,
+        "stopped_inside_junction": [
+          {
+            "direction": "s",
+            "exit_lane": "J4_to_J2_0",
+            "exit_lane_capacity_veh": 38,
+            "group": "NS",
+            "id": "high_02302",
+            "link_index": 7,
+            "max_halting_on_exit_lane": 5,
+            "stopped_steps": 9
+          },
+          {
+            "direction": "s",
+            "exit_lane": "J4_to_J2_0",
+            "exit_lane_capacity_veh": 38,
+            "group": "NS",
+            "id": "high_02289",
+            "link_index": 7,
+            "max_halting_on_exit_lane": 2,
+            "stopped_steps": 8
+          }
+        ],
+        "time": 3546.0,
+        "trace_file": "results/scenarios/high/seed_42/collision_1_trace.csv",
+        "type": "junction",
+        "vehicles": [
+          {
+            "direction": "l",
+            "entered_junction_t": 3538.0,
+            "group": "EW",
+            "id": "high_02180",
+            "junction": "J4",
+            "link_index": 11,
+            "own_green_at_collision": true,
+            "role": "collider",
+            "route": "S1_to_J3 J3_to_J4 J4_to_J2 J2_to_E1",
+            "seconds_inside_before_collision": 8.0,
+            "seconds_since_own_green_ended": 0,
+            "signal_at_collision": "g",
+            "signal_at_entry": "g"
+          },
+          {
+            "direction": "l",
+            "entered_junction_t": 3511.0,
+            "group": "NS",
+            "id": "high_02049",
+            "junction": "J4",
+            "link_index": 2,
+            "own_green_at_collision": false,
+            "role": "victim",
+            "route": "W1_to_J1 J1_to_J2 J2_to_J4 J4_to_E2",
+            "seconds_inside_before_collision": 35.0,
+            "seconds_since_own_green_ended": 17.0,
+            "signal_at_collision": "r",
+            "signal_at_entry": "g"
+          }
+        ]
+      }
+    ]
+  },
+  "hypotheses": [
+    {
+      "hypothesis": "low < medium < high in mean waiting time [s]",
+      "measured": "16.21 / 24.93 / 150.52",
+      "supported": true
+    },
+    {
+      "hypothesis": "low < medium < high in mean trip duration [s]",
+      "measured": "96.91 / 109.93 / 297.23",
+      "supported": true
+    },
+    {
+      "hypothesis": "low < medium < high in mean stopped vehicles",
+      "measured": "1.70 / 7.41 / 88.37",
+      "supported": true
+    },
+    {
+      "hypothesis": "asymmetric: East-West approaches hold more stopped vehicles than North-South, and a larger EW share than balanced medium",
+      "measured": "EW share of stopped vehicles asymmetric=0.786, medium=0.554",
+      "supported": true
+    }
+  ],
+  "reproducibility": {
+    "asymmetric": {
+      "differing_metric_groups": [],
+      "differing_outputs": [],
+      "identical": true,
+      "normalized_output_sha256": {
+        "collisions.xml": "9928c3f4d102cf3fe08610a2de0576b2ee139290181de29780d1ac981dbe3f8b",
+        "queue_timeseries.csv": "d6545ce9577b734691ab11cbf733c0987a99e22c70d6129d145ec0849785e4b0",
+        "statistics.xml": "c1bf907009c578deb9c10b154c4f71416b4ddc93945a1209904c07382f826699",
+        "summary.xml": "5464f2b51ff5f91813629f534e67197445e958d11b824b499be9c8f129368355",
+        "tripinfo.xml": "3678428414ae777d3568012cce134c35bca14ae72e0b3ba7e27b5376371ee54e"
+      },
+      "route_file_sha256": "4c349ef79d71871ff1d085a77ce03fd5f43fd3ed9e74bbd0f7060ce6d86ab123"
+    },
+    "high": {
+      "differing_metric_groups": [],
+      "differing_outputs": [],
+      "identical": true,
+      "normalized_output_sha256": {
+        "collisions.xml": "33aa8ed4b01a8609354ce74d73fe839512fc14e1c4aadd3113861b5ffd114807",
+        "queue_timeseries.csv": "637a3a0a8cb17e039f9e0dda556a9c1cb47741f0db73f082620daf730514c2df",
+        "statistics.xml": "cb13fe7b135599816a9b55635c1f4e55d1066591c0956fe00468a751ed2a08ff",
+        "summary.xml": "763f9bec339c84bed47abecfe9d0871a6059a9f1355a35c7beeee7ee98051871",
+        "tripinfo.xml": "81da0d8afac044bc8a3fa6a543df68a957fbca1edb0cda2be08b97da12b44439"
+      },
+      "route_file_sha256": "a76089261fd9dc613681849d2afb8cc6a6680ee54b0b6ef7b8077f91bdb06d8d"
+    },
+    "low": {
+      "differing_metric_groups": [],
+      "differing_outputs": [],
+      "identical": true,
+      "normalized_output_sha256": {
+        "collisions.xml": "9928c3f4d102cf3fe08610a2de0576b2ee139290181de29780d1ac981dbe3f8b",
+        "queue_timeseries.csv": "e01e0e9bd515023ff071f7835631326c6fb63535de5777a5d07339eff3863176",
+        "statistics.xml": "26074119d137d94c84143463dd703f72e0a9a0c9229365544a019eff6b62319e",
+        "summary.xml": "48bea9758ca767dbeb9fec7a368e444dec098b7b56754b20a47cd63af37c50cd",
+        "tripinfo.xml": "8043575d0c5804a060b6bf17745cadbcb616bca66292c53d1c0885fa207251bd"
+      },
+      "route_file_sha256": "7d112e0bfc122bb278fef3c0b98e635c8cb81af765420db1ecdb00c233006962"
+    },
+    "medium": {
+      "differing_metric_groups": [],
+      "differing_outputs": [],
+      "identical": true,
+      "normalized_output_sha256": {
+        "collisions.xml": "9928c3f4d102cf3fe08610a2de0576b2ee139290181de29780d1ac981dbe3f8b",
+        "queue_timeseries.csv": "967f29d67dbb0dd682487806b6b5f646402bd4eaf5098e8cc34e42c92265d2c6",
+        "statistics.xml": "3e1c65200358729a3fcc4e0f9e8a722a2d6e236b04a60cff4fd0b2faf152a021",
+        "summary.xml": "506290da5cbd6ab467f6a53d2cdcde53eb21b150751ac0c686bf74ace97786a3",
+        "tripinfo.xml": "7a297c52c0c15507dc6ef0a6008000298730412b55ea3bcd829dc0461b839d55"
+      },
+      "route_file_sha256": "56fc13de2a24d22648e0cace5dc48984dbbc31eb6878b48ee8750c575df40d53"
+    }
+  },
+  "scenarios": {
+    "asymmetric": {
+      "demand": {
+        "demand_period_s": 3600,
+        "east_west_entry_share": 0.7448,
+        "entry_counts": {
+          "E1": 215,
+          "E2": 219,
+          "N1": 71,
+          "N2": 71,
+          "S1": 78,
+          "S2": 74,
+          "W1": 214,
+          "W2": 210
+        },
+        "expected_vehicles": 1200.0,
+        "generated_vehicles": 1152,
+        "rate_veh_per_hour": 1200,
+        "route_file_sha256": "4c349ef79d71871ff1d085a77ce03fd5f43fd3ed9e74bbd0f7060ce6d86ab123",
+        "route_movements": {
+          "l": 727,
+          "r": 734,
+          "s": 1011
+        }
+      },
+      "normalized_output_sha256": {
+        "collisions.xml": "9928c3f4d102cf3fe08610a2de0576b2ee139290181de29780d1ac981dbe3f8b",
+        "queue_timeseries.csv": "d6545ce9577b734691ab11cbf733c0987a99e22c70d6129d145ec0849785e4b0",
+        "statistics.xml": "c1bf907009c578deb9c10b154c4f71416b4ddc93945a1209904c07382f826699",
+        "summary.xml": "5464f2b51ff5f91813629f534e67197445e958d11b824b499be9c8f129368355",
+        "tripinfo.xml": "3678428414ae777d3568012cce134c35bca14ae72e0b3ba7e27b5376371ee54e"
+      },
+      "queues_stopped_vehicles": {
+        "definition": "vehicles with speed < 0.1 m/s on regular incoming lanes of J1-J4, counted once per 1 s step; mean over the demand period, max over the horizon",
+        "halting_number_mismatch_steps": 0,
+        "lanes_measured": [
+          "E1_to_J2_0",
+          "E2_to_J4_0",
+          "J1_to_J2_0",
+          "J1_to_J3_0",
+          "J2_to_J1_0",
+          "J2_to_J4_0",
+          "J3_to_J1_0",
+          "J3_to_J4_0",
+          "J4_to_J2_0",
+          "J4_to_J3_0",
+          "N1_to_J1_0",
+          "N2_to_J2_0",
+          "S1_to_J3_0",
+          "S2_to_J4_0",
+          "W1_to_J1_0",
+          "W2_to_J3_0"
+        ],
+        "network": {
+          "max_horizon": 27,
+          "mean_demand_period": 7.8725
+        },
+        "per_approach_group": {
+          "EW": {
+            "max_horizon": 26,
+            "mean_demand_period": 6.1889
+          },
+          "NS": {
+            "max_horizon": 13,
+            "mean_demand_period": 1.6836
+          }
+        },
+        "per_intersection": {
+          "J1": {
+            "max_horizon": 12,
+            "mean_demand_period": 1.7472
+          },
+          "J2": {
+            "max_horizon": 12,
+            "mean_demand_period": 2.0986
+          },
+          "J3": {
+            "max_horizon": 10,
+            "mean_demand_period": 2.0144
+          },
+          "J4": {
+            "max_horizon": 16,
+            "mean_demand_period": 2.0122
+          }
+        },
+        "per_lane_max_horizon": {
+          "E1_to_J2_0": 9,
+          "E2_to_J4_0": 13,
+          "J1_to_J2_0": 5,
+          "J1_to_J3_0": 6,
+          "J2_to_J1_0": 6,
+          "J2_to_J4_0": 3,
+          "J3_to_J1_0": 4,
+          "J3_to_J4_0": 7,
+          "J4_to_J2_0": 8,
+          "J4_to_J3_0": 7,
+          "N1_to_J1_0": 3,
+          "N2_to_J2_0": 3,
+          "S1_to_J3_0": 4,
+          "S2_to_J4_0": 3,
+          "W1_to_J1_0": 7,
+          "W2_to_J3_0": 7
+        },
+        "per_lane_mean_demand_period": {
+          "E1_to_J2_0": 1.0058,
+          "E2_to_J4_0": 1.0558,
+          "J1_to_J2_0": 0.5808,
+          "J1_to_J3_0": 0.2358,
+          "J2_to_J1_0": 0.8147,
+          "J2_to_J4_0": 0.1417,
+          "J3_to_J1_0": 0.1433,
+          "J3_to_J4_0": 0.625,
+          "J4_to_J2_0": 0.3317,
+          "J4_to_J3_0": 0.5792,
+          "N1_to_J1_0": 0.1664,
+          "N2_to_J2_0": 0.1803,
+          "S1_to_J3_0": 0.2947,
+          "S2_to_J4_0": 0.1897,
+          "W1_to_J1_0": 0.6228,
+          "W2_to_J3_0": 0.9047
+        }
+      },
+      "run": {
+        "end_time_s": 4200.0,
+        "steps": 4200,
+        "sumo_version": "SUMO 1.28.0"
+      },
+      "safety": {
+        "colliding_vehicles_traci": 0,
+        "collisions_output": 0,
+        "collisions_statistics": 0,
+        "emergency_braking_log": 0,
+        "emergency_braking_statistics": 0,
+        "emergency_stops_statistics": 0,
+        "errors": 0,
+        "teleports_jam": 0,
+        "teleports_statistics": 0,
+        "teleports_traci": 0,
+        "teleports_wrong_lane": 0,
+        "teleports_yield": 0,
+        "warning_categories": {},
+        "warnings": 0
+      },
+      "scenario": "asymmetric",
+      "seed": 42,
+      "signals": {
+        "program_mismatch_steps": 0,
+        "programs_at_end": {
+          "J1": "baseline_fixed",
+          "J2": "baseline_fixed",
+          "J3": "baseline_fixed",
+          "J4": "baseline_fixed"
+        },
+        "tls_ids_at_end": [
+          "J1",
+          "J2",
+          "J3",
+          "J4"
+        ],
+        "tls_ids_at_start": [
+          "J1",
+          "J2",
+          "J3",
+          "J4"
+        ],
+        "tls_missing_steps": 0
+      },
+      "throughput": {
+        "arrived": 1152,
+        "arrived_in_demand_period": 1115,
+        "completed_trips_per_hour_demand_period": 1115.0,
+        "inserted": 1152,
+        "loaded": 1152,
+        "running_at_end": 0,
+        "traci_arrived": 1152,
+        "traci_departed": 1152,
+        "unexpected_removals": 0,
+        "vaporized": 0,
+        "waiting_for_insertion_at_end": 0,
+        "wrong_exit_edge": 0
+      },
+      "travel": {
+        "max_duration_s": 267.0,
+        "mean_depart_delay_s": 0.5128,
+        "mean_duration_s": 111.9852,
+        "mean_speed_m_s": 8.8845,
+        "mean_time_loss_s": 42.6042,
+        "mean_waiting_time_s": 26.4618
+      }
+    },
+    "high": {
+      "demand": {
+        "demand_period_s": 3600,
+        "east_west_entry_share": 0.5035,
+        "entry_counts": {
+          "E1": 291,
+          "E2": 321,
+          "N1": 284,
+          "N2": 316,
+          "S1": 308,
+          "S2": 292,
+          "W1": 306,
+          "W2": 299
+        },
+        "expected_vehicles": 2400.0,
+        "generated_vehicles": 2417,
+        "rate_veh_per_hour": 2400,
+        "route_file_sha256": "a76089261fd9dc613681849d2afb8cc6a6680ee54b0b6ef7b8077f91bdb06d8d",
+        "route_movements": {
+          "l": 1528,
+          "r": 1582,
+          "s": 2088
+        }
+      },
+      "normalized_output_sha256": {
+        "collisions.xml": "33aa8ed4b01a8609354ce74d73fe839512fc14e1c4aadd3113861b5ffd114807",
+        "queue_timeseries.csv": "637a3a0a8cb17e039f9e0dda556a9c1cb47741f0db73f082620daf730514c2df",
+        "statistics.xml": "cb13fe7b135599816a9b55635c1f4e55d1066591c0956fe00468a751ed2a08ff",
+        "summary.xml": "763f9bec339c84bed47abecfe9d0871a6059a9f1355a35c7beeee7ee98051871",
+        "tripinfo.xml": "81da0d8afac044bc8a3fa6a543df68a957fbca1edb0cda2be08b97da12b44439"
+      },
+      "queues_stopped_vehicles": {
+        "definition": "vehicles with speed < 0.1 m/s on regular incoming lanes of J1-J4, counted once per 1 s step; mean over the demand period, max over the horizon",
+        "halting_number_mismatch_steps": 0,
+        "lanes_measured": [
+          "E1_to_J2_0",
+          "E2_to_J4_0",
+          "J1_to_J2_0",
+          "J1_to_J3_0",
+          "J2_to_J1_0",
+          "J2_to_J4_0",
+          "J3_to_J1_0",
+          "J3_to_J4_0",
+          "J4_to_J2_0",
+          "J4_to_J3_0",
+          "N1_to_J1_0",
+          "N2_to_J2_0",
+          "S1_to_J3_0",
+          "S2_to_J4_0",
+          "W1_to_J1_0",
+          "W2_to_J3_0"
+        ],
+        "network": {
+          "max_horizon": 198,
+          "mean_demand_period": 88.3728
+        },
+        "per_approach_group": {
+          "EW": {
+            "max_horizon": 141,
+            "mean_demand_period": 46.2869
+          },
+          "NS": {
+            "max_horizon": 132,
+            "mean_demand_period": 42.0858
+          }
+        },
+        "per_intersection": {
+          "J1": {
+            "max_horizon": 59,
+            "mean_demand_period": 24.6608
+          },
+          "J2": {
+            "max_horizon": 74,
+            "mean_demand_period": 22.1975
+          },
+          "J3": {
+            "max_horizon": 63,
+            "mean_demand_period": 20.6892
+          },
+          "J4": {
+            "max_horizon": 71,
+            "mean_demand_period": 20.8253
+          }
+        },
+        "per_lane_max_horizon": {
+          "E1_to_J2_0": 37,
+          "E2_to_J4_0": 26,
+          "J1_to_J2_0": 16,
+          "J1_to_J3_0": 32,
+          "J2_to_J1_0": 34,
+          "J2_to_J4_0": 32,
+          "J3_to_J1_0": 31,
+          "J3_to_J4_0": 30,
+          "J4_to_J2_0": 35,
+          "J4_to_J3_0": 31,
+          "N1_to_J1_0": 6,
+          "N2_to_J2_0": 27,
+          "S1_to_J3_0": 11,
+          "S2_to_J4_0": 11,
+          "W1_to_J1_0": 14,
+          "W2_to_J3_0": 20
+        },
+        "per_lane_mean_demand_period": {
+          "E1_to_J2_0": 11.1075,
+          "E2_to_J4_0": 5.5692,
+          "J1_to_J2_0": 1.5092,
+          "J1_to_J3_0": 7.0861,
+          "J2_to_J1_0": 10.5919,
+          "J2_to_J4_0": 9.5883,
+          "J3_to_J1_0": 11.6339,
+          "J3_to_J4_0": 3.9906,
+          "J4_to_J2_0": 6.7883,
+          "J4_to_J3_0": 9.8419,
+          "N1_to_J1_0": 1.0053,
+          "N2_to_J2_0": 2.7925,
+          "S1_to_J3_0": 1.5142,
+          "S2_to_J4_0": 1.6772,
+          "W1_to_J1_0": 1.4297,
+          "W2_to_J3_0": 2.2469
+        }
+      },
+      "run": {
+        "end_time_s": 4200.0,
+        "steps": 4200,
+        "sumo_version": "SUMO 1.28.0"
+      },
+      "safety": {
+        "colliding_vehicles_traci": 2,
+        "collisions_output": 1,
+        "collisions_statistics": 1,
+        "emergency_braking_log": 0,
+        "emergency_braking_statistics": 0,
+        "emergency_stops_statistics": 0,
+        "errors": 0,
+        "teleports_jam": 0,
+        "teleports_statistics": 0,
+        "teleports_traci": 0,
+        "teleports_wrong_lane": 0,
+        "teleports_yield": 0,
+        "warning_categories": {
+          "Warning: Vehicle '*'; junction collision with vehicle '*', lane='*', gap=-#, time=#, stage=move.": 1
+        },
+        "warnings": 1
+      },
+      "scenario": "high",
+      "seed": 42,
+      "signals": {
+        "program_mismatch_steps": 0,
+        "programs_at_end": {
+          "J1": "baseline_fixed",
+          "J2": "baseline_fixed",
+          "J3": "baseline_fixed",
+          "J4": "baseline_fixed"
+        },
+        "tls_ids_at_end": [
+          "J1",
+          "J2",
+          "J3",
+          "J4"
+        ],
+        "tls_ids_at_start": [
+          "J1",
+          "J2",
+          "J3",
+          "J4"
+        ],
+        "tls_missing_steps": 0
+      },
+      "throughput": {
+        "arrived": 2417,
+        "arrived_in_demand_period": 2071,
+        "completed_trips_per_hour_demand_period": 2071.0,
+        "inserted": 2417,
+        "loaded": 2417,
+        "running_at_end": 0,
+        "traci_arrived": 2417,
+        "traci_departed": 2417,
+        "unexpected_removals": 0,
+        "vaporized": 0,
+        "waiting_for_insertion_at_end": 0,
+        "wrong_exit_edge": 0
+      },
+      "travel": {
+        "max_duration_s": 1266.0,
+        "mean_depart_delay_s": 10.0361,
+        "mean_duration_s": 297.2288,
+        "mean_speed_m_s": 4.6718,
+        "mean_time_loss_s": 227.6866,
+        "mean_waiting_time_s": 150.5151
+      }
+    },
+    "low": {
+      "demand": {
+        "demand_period_s": 3600,
+        "east_west_entry_share": 0.5443,
+        "entry_counts": {
+          "E1": 40,
+          "E2": 62,
+          "N1": 46,
+          "N2": 49,
+          "S1": 37,
+          "S2": 43,
+          "W1": 62,
+          "W2": 45
+        },
+        "expected_vehicles": 400.0,
+        "generated_vehicles": 384,
+        "rate_veh_per_hour": 400,
+        "route_file_sha256": "7d112e0bfc122bb278fef3c0b98e635c8cb81af765420db1ecdb00c233006962",
+        "route_movements": {
+          "l": 224,
+          "r": 268,
+          "s": 330
+        }
+      },
+      "normalized_output_sha256": {
+        "collisions.xml": "9928c3f4d102cf3fe08610a2de0576b2ee139290181de29780d1ac981dbe3f8b",
+        "queue_timeseries.csv": "e01e0e9bd515023ff071f7835631326c6fb63535de5777a5d07339eff3863176",
+        "statistics.xml": "26074119d137d94c84143463dd703f72e0a9a0c9229365544a019eff6b62319e",
+        "summary.xml": "48bea9758ca767dbeb9fec7a368e444dec098b7b56754b20a47cd63af37c50cd",
+        "tripinfo.xml": "8043575d0c5804a060b6bf17745cadbcb616bca66292c53d1c0885fa207251bd"
+      },
+      "queues_stopped_vehicles": {
+        "definition": "vehicles with speed < 0.1 m/s on regular incoming lanes of J1-J4, counted once per 1 s step; mean over the demand period, max over the horizon",
+        "halting_number_mismatch_steps": 0,
+        "lanes_measured": [
+          "E1_to_J2_0",
+          "E2_to_J4_0",
+          "J1_to_J2_0",
+          "J1_to_J3_0",
+          "J2_to_J1_0",
+          "J2_to_J4_0",
+          "J3_to_J1_0",
+          "J3_to_J4_0",
+          "J4_to_J2_0",
+          "J4_to_J3_0",
+          "N1_to_J1_0",
+          "N2_to_J2_0",
+          "S1_to_J3_0",
+          "S2_to_J4_0",
+          "W1_to_J1_0",
+          "W2_to_J3_0"
+        ],
+        "network": {
+          "max_horizon": 13,
+          "mean_demand_period": 1.7003
+        },
+        "per_approach_group": {
+          "EW": {
+            "max_horizon": 13,
+            "mean_demand_period": 0.9294
+          },
+          "NS": {
+            "max_horizon": 8,
+            "mean_demand_period": 0.7708
+          }
+        },
+        "per_intersection": {
+          "J1": {
+            "max_horizon": 5,
+            "mean_demand_period": 0.4667
+          },
+          "J2": {
+            "max_horizon": 3,
+            "mean_demand_period": 0.4161
+          },
+          "J3": {
+            "max_horizon": 4,
+            "mean_demand_period": 0.4156
+          },
+          "J4": {
+            "max_horizon": 4,
+            "mean_demand_period": 0.4019
+          }
+        },
+        "per_lane_max_horizon": {
+          "E1_to_J2_0": 2,
+          "E2_to_J4_0": 2,
+          "J1_to_J2_0": 3,
+          "J1_to_J3_0": 2,
+          "J2_to_J1_0": 3,
+          "J2_to_J4_0": 3,
+          "J3_to_J1_0": 2,
+          "J3_to_J4_0": 4,
+          "J4_to_J2_0": 2,
+          "J4_to_J3_0": 3,
+          "N1_to_J1_0": 2,
+          "N2_to_J2_0": 2,
+          "S1_to_J3_0": 1,
+          "S2_to_J4_0": 3,
+          "W1_to_J1_0": 3,
+          "W2_to_J3_0": 3
+        },
+        "per_lane_mean_demand_period": {
+          "E1_to_J2_0": 0.0933,
+          "E2_to_J4_0": 0.1394,
+          "J1_to_J2_0": 0.1097,
+          "J1_to_J3_0": 0.1003,
+          "J2_to_J1_0": 0.0769,
+          "J2_to_J4_0": 0.0592,
+          "J3_to_J1_0": 0.07,
+          "J3_to_J4_0": 0.0622,
+          "J4_to_J2_0": 0.0806,
+          "J4_to_J3_0": 0.1044,
+          "N1_to_J1_0": 0.0947,
+          "N2_to_J2_0": 0.1325,
+          "S1_to_J3_0": 0.0925,
+          "S2_to_J4_0": 0.1411,
+          "W1_to_J1_0": 0.225,
+          "W2_to_J3_0": 0.1183
+        }
+      },
+      "run": {
+        "end_time_s": 4200.0,
+        "steps": 4200,
+        "sumo_version": "SUMO 1.28.0"
+      },
+      "safety": {
+        "colliding_vehicles_traci": 0,
+        "collisions_output": 0,
+        "collisions_statistics": 0,
+        "emergency_braking_log": 0,
+        "emergency_braking_statistics": 0,
+        "emergency_stops_statistics": 0,
+        "errors": 0,
+        "teleports_jam": 0,
+        "teleports_statistics": 0,
+        "teleports_traci": 0,
+        "teleports_wrong_lane": 0,
+        "teleports_yield": 0,
+        "warning_categories": {},
+        "warnings": 0
+      },
+      "scenario": "low",
+      "seed": 42,
+      "signals": {
+        "program_mismatch_steps": 0,
+        "programs_at_end": {
+          "J1": "baseline_fixed",
+          "J2": "baseline_fixed",
+          "J3": "baseline_fixed",
+          "J4": "baseline_fixed"
+        },
+        "tls_ids_at_end": [
+          "J1",
+          "J2",
+          "J3",
+          "J4"
+        ],
+        "tls_ids_at_start": [
+          "J1",
+          "J2",
+          "J3",
+          "J4"
+        ],
+        "tls_missing_steps": 0
+      },
+      "throughput": {
+        "arrived": 384,
+        "arrived_in_demand_period": 378,
+        "completed_trips_per_hour_demand_period": 378.0,
+        "inserted": 384,
+        "loaded": 384,
+        "running_at_end": 0,
+        "traci_arrived": 384,
+        "traci_departed": 384,
+        "unexpected_removals": 0,
+        "vaporized": 0,
+        "waiting_for_insertion_at_end": 0,
+        "wrong_exit_edge": 0
+      },
+      "travel": {
+        "max_duration_s": 171.0,
+        "mean_depart_delay_s": 0.5209,
+        "mean_duration_s": 96.9062,
+        "mean_speed_m_s": 10.0034,
+        "mean_time_loss_s": 27.9498,
+        "mean_waiting_time_s": 16.2057
+      }
+    },
+    "medium": {
+      "demand": {
+        "demand_period_s": 3600,
+        "east_west_entry_share": 0.5061,
+        "entry_counts": {
+          "E1": 137,
+          "E2": 162,
+          "N1": 135,
+          "N2": 142,
+          "S1": 152,
+          "S2": 140,
+          "W1": 155,
+          "W2": 129
+        },
+        "expected_vehicles": 1200.0,
+        "generated_vehicles": 1152,
+        "rate_veh_per_hour": 1200,
+        "route_file_sha256": "56fc13de2a24d22648e0cace5dc48984dbbc31eb6878b48ee8750c575df40d53",
+        "route_movements": {
+          "l": 723,
+          "r": 744,
+          "s": 1013
+        }
+      },
+      "normalized_output_sha256": {
+        "collisions.xml": "9928c3f4d102cf3fe08610a2de0576b2ee139290181de29780d1ac981dbe3f8b",
+        "queue_timeseries.csv": "967f29d67dbb0dd682487806b6b5f646402bd4eaf5098e8cc34e42c92265d2c6",
+        "statistics.xml": "3e1c65200358729a3fcc4e0f9e8a722a2d6e236b04a60cff4fd0b2faf152a021",
+        "summary.xml": "506290da5cbd6ab467f6a53d2cdcde53eb21b150751ac0c686bf74ace97786a3",
+        "tripinfo.xml": "7a297c52c0c15507dc6ef0a6008000298730412b55ea3bcd829dc0461b839d55"
+      },
+      "queues_stopped_vehicles": {
+        "definition": "vehicles with speed < 0.1 m/s on regular incoming lanes of J1-J4, counted once per 1 s step; mean over the demand period, max over the horizon",
+        "halting_number_mismatch_steps": 0,
+        "lanes_measured": [
+          "E1_to_J2_0",
+          "E2_to_J4_0",
+          "J1_to_J2_0",
+          "J1_to_J3_0",
+          "J2_to_J1_0",
+          "J2_to_J4_0",
+          "J3_to_J1_0",
+          "J3_to_J4_0",
+          "J4_to_J2_0",
+          "J4_to_J3_0",
+          "N1_to_J1_0",
+          "N2_to_J2_0",
+          "S1_to_J3_0",
+          "S2_to_J4_0",
+          "W1_to_J1_0",
+          "W2_to_J3_0"
+        ],
+        "network": {
+          "max_horizon": 23,
+          "mean_demand_period": 7.4133
+        },
+        "per_approach_group": {
+          "EW": {
+            "max_horizon": 21,
+            "mean_demand_period": 4.1103
+          },
+          "NS": {
+            "max_horizon": 18,
+            "mean_demand_period": 3.3031
+          }
+        },
+        "per_intersection": {
+          "J1": {
+            "max_horizon": 14,
+            "mean_demand_period": 2.0725
+          },
+          "J2": {
+            "max_horizon": 10,
+            "mean_demand_period": 1.7536
+          },
+          "J3": {
+            "max_horizon": 11,
+            "mean_demand_period": 1.8478
+          },
+          "J4": {
+            "max_horizon": 10,
+            "mean_demand_period": 1.7394
+          }
+        },
+        "per_lane_max_horizon": {
+          "E1_to_J2_0": 6,
+          "E2_to_J4_0": 5,
+          "J1_to_J2_0": 6,
+          "J1_to_J3_0": 4,
+          "J2_to_J1_0": 7,
+          "J2_to_J4_0": 4,
+          "J3_to_J1_0": 5,
+          "J3_to_J4_0": 8,
+          "J4_to_J2_0": 7,
+          "J4_to_J3_0": 5,
+          "N1_to_J1_0": 4,
+          "N2_to_J2_0": 4,
+          "S1_to_J3_0": 5,
+          "S2_to_J4_0": 6,
+          "W1_to_J1_0": 4,
+          "W2_to_J3_0": 8
+        },
+        "per_lane_mean_demand_period": {
+          "E1_to_J2_0": 0.4514,
+          "E2_to_J4_0": 0.5725,
+          "J1_to_J2_0": 0.4494,
+          "J1_to_J3_0": 0.3228,
+          "J2_to_J1_0": 0.6667,
+          "J2_to_J4_0": 0.2792,
+          "J3_to_J1_0": 0.4358,
+          "J3_to_J4_0": 0.4347,
+          "J4_to_J2_0": 0.4631,
+          "J4_to_J3_0": 0.4289,
+          "N1_to_J1_0": 0.4817,
+          "N2_to_J2_0": 0.3897,
+          "S1_to_J3_0": 0.4778,
+          "S2_to_J4_0": 0.4531,
+          "W1_to_J1_0": 0.4883,
+          "W2_to_J3_0": 0.6183
+        }
+      },
+      "run": {
+        "end_time_s": 4200.0,
+        "steps": 4200,
+        "sumo_version": "SUMO 1.28.0"
+      },
+      "safety": {
+        "colliding_vehicles_traci": 0,
+        "collisions_output": 0,
+        "collisions_statistics": 0,
+        "emergency_braking_log": 0,
+        "emergency_braking_statistics": 0,
+        "emergency_stops_statistics": 0,
+        "errors": 0,
+        "teleports_jam": 0,
+        "teleports_statistics": 0,
+        "teleports_traci": 0,
+        "teleports_wrong_lane": 0,
+        "teleports_yield": 0,
+        "warning_categories": {},
+        "warnings": 0
+      },
+      "scenario": "medium",
+      "seed": 42,
+      "signals": {
+        "program_mismatch_steps": 0,
+        "programs_at_end": {
+          "J1": "baseline_fixed",
+          "J2": "baseline_fixed",
+          "J3": "baseline_fixed",
+          "J4": "baseline_fixed"
+        },
+        "tls_ids_at_end": [
+          "J1",
+          "J2",
+          "J3",
+          "J4"
+        ],
+        "tls_ids_at_start": [
+          "J1",
+          "J2",
+          "J3",
+          "J4"
+        ],
+        "tls_missing_steps": 0
+      },
+      "throughput": {
+        "arrived": 1152,
+        "arrived_in_demand_period": 1114,
+        "completed_trips_per_hour_demand_period": 1114.0,
+        "inserted": 1152,
+        "loaded": 1152,
+        "running_at_end": 0,
+        "traci_arrived": 1152,
+        "traci_departed": 1152,
+        "unexpected_removals": 0,
+        "vaporized": 0,
+        "waiting_for_insertion_at_end": 0,
+        "wrong_exit_edge": 0
+      },
+      "travel": {
+        "max_duration_s": 273.0,
+        "mean_depart_delay_s": 0.5049,
+        "mean_duration_s": 109.9314,
+        "mean_speed_m_s": 9.0584,
+        "mean_time_loss_s": 40.4757,
+        "mean_waiting_time_s": 24.9262
+      }
+    }
+  },
+  "seed_variant": {
+    "medium_seed123": {
+      "demand": {
+        "demand_period_s": 3600,
+        "east_west_entry_share": 0.5252,
+        "entry_counts": {
+          "E1": 149,
+          "E2": 176,
+          "N1": 143,
+          "N2": 158,
+          "S1": 117,
+          "S2": 147,
+          "W1": 154,
+          "W2": 146
+        },
+        "expected_vehicles": 1200.0,
+        "generated_vehicles": 1190,
+        "rate_veh_per_hour": 1200,
+        "route_file_sha256": "3f79d03017bcf6202cb90148b9c1f61ec758a1f653c2635046907556cbc4b0a9",
+        "route_movements": {
+          "l": 778,
+          "r": 759,
+          "s": 999
+        }
+      },
+      "normalized_output_sha256": {
+        "collisions.xml": "9928c3f4d102cf3fe08610a2de0576b2ee139290181de29780d1ac981dbe3f8b",
+        "queue_timeseries.csv": "a38b83733531475a08b8a64e92300777ef4143dbae0295b322196af7e07875b3",
+        "statistics.xml": "6ea4ae02f47a72c02d7ef9cf09749da10bdf079ac6f0279496cd3bd63473d58a",
+        "summary.xml": "e46b92670e8112b7caf0246eb003119c3bbcaab007944bbe91820c357819bd13",
+        "tripinfo.xml": "c43257bf7935f78272f9377c7973b39b101957d15c3985ed0c41add9e52d0e86"
+      },
+      "queues_stopped_vehicles": {
+        "definition": "vehicles with speed < 0.1 m/s on regular incoming lanes of J1-J4, counted once per 1 s step; mean over the demand period, max over the horizon",
+        "halting_number_mismatch_steps": 0,
+        "lanes_measured": [
+          "E1_to_J2_0",
+          "E2_to_J4_0",
+          "J1_to_J2_0",
+          "J1_to_J3_0",
+          "J2_to_J1_0",
+          "J2_to_J4_0",
+          "J3_to_J1_0",
+          "J3_to_J4_0",
+          "J4_to_J2_0",
+          "J4_to_J3_0",
+          "N1_to_J1_0",
+          "N2_to_J2_0",
+          "S1_to_J3_0",
+          "S2_to_J4_0",
+          "W1_to_J1_0",
+          "W2_to_J3_0"
+        ],
+        "network": {
+          "max_horizon": 31,
+          "mean_demand_period": 7.9056
+        },
+        "per_approach_group": {
+          "EW": {
+            "max_horizon": 25,
+            "mean_demand_period": 4.0122
+          },
+          "NS": {
+            "max_horizon": 26,
+            "mean_demand_period": 3.8933
+          }
+        },
+        "per_intersection": {
+          "J1": {
+            "max_horizon": 11,
+            "mean_demand_period": 1.91
+          },
+          "J2": {
+            "max_horizon": 14,
+            "mean_demand_period": 2.0606
+          },
+          "J3": {
+            "max_horizon": 10,
+            "mean_demand_period": 1.8125
+          },
+          "J4": {
+            "max_horizon": 10,
+            "mean_demand_period": 2.1225
+          }
+        },
+        "per_lane_max_horizon": {
+          "E1_to_J2_0": 11,
+          "E2_to_J4_0": 6,
+          "J1_to_J2_0": 5,
+          "J1_to_J3_0": 5,
+          "J2_to_J1_0": 7,
+          "J2_to_J4_0": 6,
+          "J3_to_J1_0": 4,
+          "J3_to_J4_0": 6,
+          "J4_to_J2_0": 13,
+          "J4_to_J3_0": 7,
+          "N1_to_J1_0": 8,
+          "N2_to_J2_0": 6,
+          "S1_to_J3_0": 6,
+          "S2_to_J4_0": 9,
+          "W1_to_J1_0": 7,
+          "W2_to_J3_0": 4
+        },
+        "per_lane_mean_demand_period": {
+          "E1_to_J2_0": 0.5619,
+          "E2_to_J4_0": 0.4747,
+          "J1_to_J2_0": 0.3739,
+          "J1_to_J3_0": 0.4764,
+          "J2_to_J1_0": 0.5069,
+          "J2_to_J4_0": 0.5297,
+          "J3_to_J1_0": 0.2481,
+          "J3_to_J4_0": 0.4578,
+          "J4_to_J2_0": 0.6697,
+          "J4_to_J3_0": 0.5928,
+          "N1_to_J1_0": 0.5197,
+          "N2_to_J2_0": 0.455,
+          "S1_to_J3_0": 0.3344,
+          "S2_to_J4_0": 0.6603,
+          "W1_to_J1_0": 0.6353,
+          "W2_to_J3_0": 0.4089
+        }
+      },
+      "run": {
+        "end_time_s": 4200.0,
+        "steps": 4200,
+        "sumo_version": "SUMO 1.28.0"
+      },
+      "safety": {
+        "colliding_vehicles_traci": 0,
+        "collisions_output": 0,
+        "collisions_statistics": 0,
+        "emergency_braking_log": 0,
+        "emergency_braking_statistics": 0,
+        "emergency_stops_statistics": 0,
+        "errors": 0,
+        "teleports_jam": 0,
+        "teleports_statistics": 0,
+        "teleports_traci": 0,
+        "teleports_wrong_lane": 0,
+        "teleports_yield": 0,
+        "warning_categories": {},
+        "warnings": 0
+      },
+      "scenario": "medium",
+      "seed": 123,
+      "signals": {
+        "program_mismatch_steps": 0,
+        "programs_at_end": {
+          "J1": "baseline_fixed",
+          "J2": "baseline_fixed",
+          "J3": "baseline_fixed",
+          "J4": "baseline_fixed"
+        },
+        "tls_ids_at_end": [
+          "J1",
+          "J2",
+          "J3",
+          "J4"
+        ],
+        "tls_ids_at_start": [
+          "J1",
+          "J2",
+          "J3",
+          "J4"
+        ],
+        "tls_missing_steps": 0
+      },
+      "throughput": {
+        "arrived": 1190,
+        "arrived_in_demand_period": 1152,
+        "completed_trips_per_hour_demand_period": 1152.0,
+        "inserted": 1190,
+        "loaded": 1190,
+        "running_at_end": 0,
+        "traci_arrived": 1190,
+        "traci_departed": 1190,
+        "unexpected_removals": 0,
+        "vaporized": 0,
+        "waiting_for_insertion_at_end": 0,
+        "wrong_exit_edge": 0
+      },
+      "travel": {
+        "max_duration_s": 274.0,
+        "mean_depart_delay_s": 0.5253,
+        "mean_duration_s": 110.9664,
+        "mean_speed_m_s": 8.9291,
+        "mean_time_loss_s": 41.956,
+        "mean_waiting_time_s": 25.7908
+      }
+    }
+  }
+}

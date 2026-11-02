@@ -1,0 +1,26 @@
+{
+  "assignment": {
+    "asymmetric_seed42": "train",
+    "asymmetric_seed43": "train",
+    "asymmetric_seed44": "train",
+    "asymmetric_seed45": "validation",
+    "asymmetric_seed46": "test",
+    "high_seed42": "train",
+    "high_seed43": "train",
+    "high_seed44": "train",
+    "high_seed45": "validation",
+    "high_seed46": "test",
+    "low_seed42": "train",
+    "low_seed43": "train",
+    "low_seed44": "train",
+    "low_seed45": "validation",
+    "low_seed46": "test",
+    "medium_seed42": "train",
+    "medium_seed43": "train",
+    "medium_seed44": "train",
+    "medium_seed45": "validation",
+    "medium_seed46": "test"
+  },
+  "strategy": "scenario-stratified by seed: every scenario contributes the same seeds to each split",
+  "unit": "run_id"
+}

@@ -1,0 +1,110 @@
+{
+  "hgb_no_signal": {
+    "batch_shape": [
+      4,
+      40
+    ],
+    "environment": {
+      "machine": "AMD64",
+      "numpy": "1.26.4",
+      "pandas": "2.2.2",
+      "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+      "python": "3.12.12"
+    },
+    "inference": {
+      "max_ms": 115.1,
+      "mean_ms": 8.779170333333333,
+      "median_ms": 7.6758,
+      "n": 300,
+      "p95_ms": 13.755475000000002
+    },
+    "input_construction": {
+      "max_ms": 0.209,
+      "mean_ms": 0.10156566666666665,
+      "median_ms": 0.1075,
+      "n": 300,
+      "p95_ms": 0.11833500000000001
+    }
+  },
+  "hgb_primary": {
+    "batch_shape": [
+      4,
+      42
+    ],
+    "environment": {
+      "machine": "AMD64",
+      "numpy": "1.26.4",
+      "pandas": "2.2.2",
+      "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+      "python": "3.12.12"
+    },
+    "inference": {
+      "max_ms": 49.9902,
+      "mean_ms": 7.257944666666666,
+      "median_ms": 6.5572,
+      "n": 300,
+      "p95_ms": 10.550465
+    },
+    "input_construction": {
+      "max_ms": 0.4471,
+      "mean_ms": 0.11795366666666666,
+      "median_ms": 0.1075,
+      "n": 300,
+      "p95_ms": 0.15296000000000032
+    }
+  },
+  "rf_no_signal": {
+    "batch_shape": [
+      4,
+      40
+    ],
+    "environment": {
+      "machine": "AMD64",
+      "numpy": "1.26.4",
+      "pandas": "2.2.2",
+      "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+      "python": "3.12.12"
+    },
+    "inference": {
+      "max_ms": 44.4492,
+      "mean_ms": 26.061141333333335,
+      "median_ms": 25.86795,
+      "n": 300,
+      "p95_ms": 29.073845000000016
+    },
+    "input_construction": {
+      "max_ms": 0.5547,
+      "mean_ms": 0.11899899999999998,
+      "median_ms": 0.12015,
+      "n": 300,
+      "p95_ms": 0.23803000000000007
+    }
+  },
+  "rf_primary": {
+    "batch_shape": [
+      4,
+      42
+    ],
+    "environment": {
+      "machine": "AMD64",
+      "numpy": "1.26.4",
+      "pandas": "2.2.2",
+      "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+      "python": "3.12.12"
+    },
+    "inference": {
+      "max_ms": 75.1788,
+      "mean_ms": 26.75626,
+      "median_ms": 25.502049999999997,
+      "n": 300,
+      "p95_ms": 37.026045
+    },
+    "input_construction": {
+      "max_ms": 0.461,
+      "mean_ms": 0.13105033333333332,
+      "median_ms": 0.1279,
+      "n": 300,
+      "p95_ms": 0.21710500000000002
+    }
+  }
+}

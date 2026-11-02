@@ -1,0 +1,6 @@
+Warning: Teleporting vehicle 'high_01306'; waited too long (jam), lane=':J2_4_0', time=2741.00.
+Warning: Vehicle 'high_01306' ends teleporting on edge 'J2_to_J1', time=2741.00.
+Warning: Vehicle 'high_01368'; junction collision with vehicle 'high_01498', lane=':J2_13_0', gap=-1.00, time=2743.00, stage=move.
+Warning: Teleporting vehicle 'high_02054'; waited too long (yield), lane='W2_to_J3_0', time=3447.00.
+Warning: Vehicle 'high_02054' ends teleporting on edge 'J3_to_J4', time=3472.00.
+Warning: Vehicle 'high_02086'; junction collision with vehicle 'high_02062', lane=':J3_2_0', gap=-1.00, time=3514.00, stage=move.

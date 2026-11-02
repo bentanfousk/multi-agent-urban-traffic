@@ -1,0 +1,9 @@
+scenario_id,predictor,n,mae,rmse,peak12_n,peak12_mae,peak12_bias,peak12_recall,peak5_n,peak5_mae,peak5_bias,peak5_recall
+low,persistence,928,0.019397,0.146805,0,,,,0,,,
+low,cycle_lag,928,0.023707,0.173702,0,,,,0,,,
+medium,persistence,928,0.043103,0.236716,0,,,,0,,,
+medium,cycle_lag,928,0.0625,0.304421,0,,,,0,,,
+high,persistence,928,2.929957,5.940709,132,8.143939,-5.416667,0.55303,212,8.146226,-1.674528,0.830189
+high,cycle_lag,928,1.801724,3.602561,132,3.734848,1.628788,0.977273,212,4.207547,2.415094,0.971698
+asymmetric,persistence,928,0.034483,0.222641,0,,,,0,,,
+asymmetric,cycle_lag,928,0.038793,0.236716,0,,,,0,,,

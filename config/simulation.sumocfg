@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    Base SUMO configuration for the UT-01 demand scenarios.
+    Relative paths are resolved against this file's directory.
+
+    The route file and per-run output paths (tripinfo, summary, statistics,
+    collisions, log) are supplied on the command line by scripts/run_simulation.py.
+    Demand is generated over [0, 3600) s; the fixed 4200 s horizon lets late
+    departures finish. Vehicles still in the network at 4200 s are reported, not waited for.
+-->
+<configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+    <input>
+        <net-file value="../network/urban.net.xml"/>
+        <additional-files value="traffic_lights.add.xml"/>
+    </input>
+    <time>
+        <begin value="0"/>
+        <end value="4200"/>
+        <step-length value="1"/>
+    </time>
+    <processing>
+        <collision.action value="warn"/>
+        <collision.check-junctions value="true"/>
+    </processing>
+    <random_number>
+        <seed value="42"/>
+    </random_number>
+    <report>
+        <duration-log.statistics value="true"/>
+        <no-step-log value="true"/>
+    </report>
+</configuration>

@@ -1,0 +1,59 @@
+{
+  "checkpoint": 6,
+  "feature_manifest_sha256": "3b0acf2899ba5473f3dcaafb88d933150a4024bbf7afe99e43feb0b2c08cad22",
+  "importance_repeats": 3,
+  "importance_sample": "100 rows per scenario, random_state=42, 400 total",
+  "importance_seed": 42,
+  "model_sha256": {
+    "hgb_no_signal": "9d7c1f46adfd788b0e902081827d8664a6949adb7bd8df850afc28a8c7ec3dd5",
+    "hgb_primary": "b12a3b1f17999d150455ea5d74bebb5cd1ebf7c9c6f955a5d70f2434c318c83f",
+    "rf_no_signal": "4be9c490544a9e4a5158eb32c9ee06a1ba35f9b82a30d7e0a324283099fef8c0",
+    "rf_primary": "ea41aba18212626295246172751c8accc1fa8fb16f88c8e0eab401a4ffad54e6"
+  },
+  "n_validation": 25920,
+  "output_sha256": {
+    "by_direction.csv": "008c7de7451b677aa25ab8d12c5be5aef39cd449feb11d776a048103f80fa44a",
+    "by_intersection.csv": "d52e2b1cdfc0b28cb3f2d5a931e3873ca14b4e6aad78737a8beb2d948f3ed87c",
+    "by_lane.csv": "8a33385f22bdf06505cdee895f009e0a61044766c150e088302b155e50c190c0",
+    "by_post_demand.csv": "897dae51536b026b62e6145cb15b9d39858795b6c1e0475b033b8d5b8c0ae08b",
+    "by_run.csv": "53f64225ceb68e8b6c0be65bab3540ec37a51f013ad1651f20dc2daf29aaa7b9",
+    "by_scenario.csv": "b63088ffc4b06d5d644ea9ce1817090cf4f1210974dc2b9c29d61438e894a498",
+    "by_severity.csv": "cee26af9b52884ac6e7e97984bafb54dcd7c1edbb0a52ea8c0ee75bc010712ac",
+    "by_signal_elapsed.csv": "7a82f347178766a6fa886a593f3e52bde321f87392435a6fa9b7c05824a72a5d",
+    "by_signal_state.csv": "410758849964fa0d7b2a00116a3b2f1fbd42d1dab9fcb738e9c6433566855f66",
+    "difficult_cases.csv": "776d0430c7a824ee7c970617b82ffd4694205c9ecf90223ed3d165a350245f69",
+    "figures/actual_vs_predicted.png": "a2d76759cb90b972fd305aa0e354ae30683e3b38b6d27ddff92d9bcddf6e9273",
+    "figures/difficult_case.png": "5e25b92f115b9057a767566e04d32f07aa561743fe9361b1b760af865359e680",
+    "figures/family_importance.png": "f17b970f935420b29525fae6bd739dfa930ea95ba0b298a0e917fd5272ace8ec",
+    "figures/residual_distribution.png": "f475058ce0d775fae00c517db2aa2c5b73d0efdb4fa10148f93ec2763111a2c0",
+    "figures/signal_ablation.png": "e2bdae664490c1e78608718cee87fa1ee7442f7cdbe3598f4456d7613c1814e6",
+    "freeze_manifest.json": "86e805c201501f93e753122c3eba08178830171c3c6dcbf4a10cf22de203c042",
+    "high_demand_direction.csv": "5bf68ba1da39e80e3afe70c7b1e3d72f05332bf2dd809b4e08b70a59dbbded43",
+    "latency_review.csv": "80556a0ef3a6aac3c7653f1f8691e18f1146cd555007a25685321af85609e95b",
+    "low_queue_post_demand.csv": "e4171c6b4d9b194cb615c766abf2d4cf5992ca8b11919417e1ea11d41decab8d",
+    "overall.csv": "415924229a6c8db558d3bec0419c3285c496a1cced43821e7271a782092407f0",
+    "paired_by_run.csv": "ec71784ac5461e509aed91d713bba6616be1ad46a5106541f9f9b483cf17cd69",
+    "paired_uncertainty.csv": "c3fffde0989a5fba52ad7bb30b24a0e348e6cc1a3de531b15a5d206584eb36cd",
+    "peak12.csv": "3445c5fa81394e1bb53837cdde935358ed38f90c75ae5074570c3b8e825d2c7b",
+    "peak5.csv": "d6162ea230706bed446d6fcfe9e53e3e0c30d670afe4fa823d4697d9c2a54732",
+    "permutation_importance.csv": "0679a2884d2720a7f23754a8f740f041f8b69354a1769f27b02da39858715d2b",
+    "signal_ablation.csv": "2d32ca294c8a2ebff1cb1a8c9c753303e5279ea4c59db1733db44d2bc123cef9",
+    "ut02_validation_recheck.json": "0e9069ff0ec730c0ce12b423b5203c6e3033e10d167ae3dc23fd412da62e14ec"
+  },
+  "population": "official validation only",
+  "prediction_sha256": "6ffa9bcb5f9bc91df62fc61e6cf61ba630334736546f87a9e9ba367bd1d31a96",
+  "raw_validation_sha256": {
+    "asymmetric_seed45_lane_observations.csv": "5e4240f8bad5372ea2a4da05bb393c697fffad72a50df344b9c95b6c33d8c452",
+    "high_seed45_lane_observations.csv": "1454f307c839a912fd64178088d285a8e8e68fcb1dd624dd8be3c30d47e9d8b6",
+    "low_seed45_lane_observations.csv": "5251025a43b60802899a953507a50bf6690082da01aaaf4ddfd0ca312cbe17e8",
+    "medium_seed45_lane_observations.csv": "c5ef1d534568c803053edbd6c19deb5c8a399ddf8b6c3c28411c9780a9faf950"
+  },
+  "split_manifest_sha256": "2830ab446a14f67b9dbda9d79fab23dd9ee27ce997e970245290fd0978af8955",
+  "test_scored": false,
+  "validation_runs": [
+    "asymmetric_seed45",
+    "high_seed45",
+    "low_seed45",
+    "medium_seed45"
+  ]
+}

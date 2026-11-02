@@ -1,0 +1,7 @@
+predictor,n,mae,rmse
+persistence,0,,
+cycle_lag,0,,
+rf_primary,0,,
+rf_no_signal,0,,
+hgb_primary,0,,
+hgb_no_signal,0,,

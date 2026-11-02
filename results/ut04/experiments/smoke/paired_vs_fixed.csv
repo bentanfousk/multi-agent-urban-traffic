@@ -1,0 +1,9 @@
+scenario,seed,mode,delta_mean_waiting_time_s,delta_mean_time_loss_s,delta_total_time_loss_s,delta_mean_lane_queue_veh,delta_max_lane_queue_veh,delta_trips_completed,delta_teleports,delta_collisions
+low,47,reactive,-1.8122,-2.0387,-153.5,-0.0271,0,1,0,0
+low,47,predictive,-1.8122,-2.0387,-153.5,-0.0271,0,1,0,0
+low,47,cooperative,-1.8122,-2.0387,-153.5,-0.0271,0,1,0,0
+low,47,predictive_raw,-1.8122,-2.0387,-153.5,-0.0271,0,1,0,0
+medium,47,reactive,-0.4309,-1.3182,-396.8,-0.0014,-1,-1,0,0
+medium,47,predictive,-0.4309,-1.3182,-396.8,-0.0014,-1,-1,0,0
+medium,47,cooperative,-0.4309,-1.3182,-396.8,-0.0014,-1,-1,0,0
+medium,47,predictive_raw,0.2701,-0.3916,-224.0,0.0181,0,-3,0,0

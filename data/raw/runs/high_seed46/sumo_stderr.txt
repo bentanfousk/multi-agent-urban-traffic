@@ -1,0 +1,16 @@
+Warning: Teleporting vehicle 'high_01252'; waited too long (jam), lane=':J1_4_0', time=3094.00.
+Warning: Vehicle 'high_01252' ends teleporting on edge 'J1_to_W1', time=3094.00.
+Warning: Teleporting vehicle 'high_01313'; waited too long (yield), lane=':J1_8_0', time=3103.00.
+Warning: Vehicle 'high_01313' ends teleporting on edge 'J1_to_W1', time=3103.00.
+Warning: Teleporting vehicle 'high_01321'; waited too long (yield), lane='E1_to_J2_0', time=3155.00.
+Warning: Vehicle 'high_01321' ends teleporting on edge 'J2_to_J1', time=3235.00.
+Warning: Teleporting vehicle 'high_01687'; waited too long (yield), lane='E2_to_J4_0', time=3239.00.
+Warning: Vehicle 'high_01687' ends teleporting on edge 'J4_to_J2', time=3277.00.
+Warning: Teleporting vehicle 'high_01636'; waited too long (jam), lane=':J2_7_0', time=4041.00.
+Warning: Vehicle 'high_01636' ends teleporting on edge 'J2_to_N2', time=4041.00.
+Warning: Teleporting vehicle 'high_01854'; waited too long (yield), lane='E2_to_J4_0', time=4081.00.
+Warning: Teleporting vehicle 'high_02263'; waited too long (jam), lane='S2_to_J4_0', time=4087.00.
+Warning: Teleporting vehicle 'high_02024'; waited too long (yield), lane='J3_to_J4_0', time=4120.00.
+Warning: Vehicle 'high_01854' ends teleporting on edge 'J4_to_J2', time=4136.00.
+Warning: Teleporting vehicle 'high_02229'; waited too long (yield), lane='W2_to_J3_0', time=4149.00.
+Warning: Teleporting vehicle 'high_02325'; waited too long (yield), lane='S1_to_J3_0', time=4175.00.

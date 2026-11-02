@@ -1,0 +1,30 @@
+***Starting server on port 51261 ***
+Loading net-file from 'C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\config\../network/urban.net.xml' ... done (19ms).
+Loading additional-files from 'C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\config\traffic_lights.add.xml' ... done (52ms).
+Loading route-files incrementally from 'C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\data\routes\high_seed43.rou.xml'
+Loading done.
+Simulation version 1.28.0 started with time: 0.00.
+Warning: Teleporting vehicle 'high_01303'; waited too long (jam), lane=':J2_4_0', time=4147.00.
+Warning: Vehicle 'high_01303' ends teleporting on edge 'J2_to_J1', time=4147.00.
+Warning: Teleporting vehicle 'high_01312'; waited too long (jam), lane=':J2_4_0', time=4149.00.
+Warning: Vehicle 'high_02314'; junction collision with vehicle 'high_02303', lane=':J2_15_0', gap=-1.00, time=4149.00, stage=move.
+Warning: Vehicle 'high_01312' ends teleporting on edge 'J2_to_J1', time=4149.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 24.34s
+ TraCI-Duration: 16.70s
+ Real time factor: 172.527
+ UPS: 39793.172856
+Vehicles:
+ Inserted: 2291 (Loaded: 2398)
+ Running: 162
+ Waiting: 107
+ Teleports: 2 (Collisions: 1, Jam: 2)
+Statistics (avg of 2129):
+ RouteLength: 925.96
+ Speed: 4.11
+ Duration: 396.99
+ WaitingTime: 230.07
+ TimeLoss: 328.56
+ DepartDelay: 9.78

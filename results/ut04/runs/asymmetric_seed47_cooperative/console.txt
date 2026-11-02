@@ -1,0 +1,627 @@
+  File "C:\Users\LENOVO\anaconda3\Lib\site-packages\joblib\externals\loky\backend\context.py", line 257, in _count_physical_cores
+    cpu_info = subprocess.run(
+               ^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UT-04 cooperative control | scenario asymmetric seed 47 | route asymmetric_seed47.rou.xml | output C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\results\ut04\runs\asymmetric_seed47_cooperative
+[t=   30s] J1 NS_green   green=30s | queue NS= 0 EW= 1 | pred     n/a           | req=SWITCH applied=HOLD   (natural_end_of_green) | COLD_START -> fallback(forecast_COLD_START)
+[t=   30s] J2 NS_green   green=30s | queue NS= 0 EW= 0 | pred     n/a           | req=HOLD   applied=HOLD   (served_demand_sufficient) | COLD_START -> fallback(forecast_COLD_START)
+[t=   30s] J3 NS_green   green=30s | queue NS= 0 EW= 0 | pred     n/a           | req=HOLD   applied=HOLD   (served_demand_sufficient) | COLD_START -> fallback(forecast_COLD_START)
+[t=   30s] J4 NS_green   green=30s | queue NS= 0 EW= 0 | pred     n/a           | req=HOLD   applied=HOLD   (served_demand_sufficient) | COLD_START -> fallback(forecast_COLD_START)
+[t=   60s] J1 EW_green   green=25s | queue NS= 0 EW= 0 | pred     n/a           | req=HOLD   applied=HOLD   (served_demand_sufficient) | COLD_START -> fallback(forecast_COLD_START)
+[t=   60s] J2 EW_green   green=25s | queue NS= 0 EW= 0 | pred     n/a           | req=HOLD   applied=HOLD   (served_demand_sufficient) | COLD_START -> fallback(forecast_COLD_START)
+[t=   60s] J3 EW_green   green=25s | queue NS= 3 EW= 0 | pred     n/a           | req=HOLD   applied=HOLD   (served_demand_sufficient) | COLD_START -> fallback(forecast_COLD_START)
+[t=   60s] J4 EW_green   green=25s | queue NS= 0 EW= 0 | pred     n/a           | req=HOLD   applied=HOLD   (served_demand_sufficient) | COLD_START -> fallback(forecast_COLD_START)
+[t=   90s] J1 NS_green   green=20s | queue NS= 0 EW= 0 | pred     n/a           | req=HOLD   applied=HOLD   (served_demand_sufficient) | COLD_START -> fallback(forecast_COLD_START)
+[t=   90s] J2 NS_green   green=20s | queue NS= 0 EW= 0 | pred     n/a           | req=HOLD   applied=HOLD   (served_demand_sufficient) | COLD_START -> fallback(forecast_COLD_START)
+[t=   90s] J3 NS_green   green=20s | queue NS= 0 EW= 2 | pred     n/a           | req=HOLD   applied=HOLD   (served_demand_sufficient) | COLD_START -> fallback(forecast_COLD_START)
+[t=   90s] J4 NS_green   green=20s | queue NS= 0 EW= 2 | pred     n/a           | req=SWITCH applied=SWITCH (served_group_empty) | COLD_START -> fallback(forecast_COLD_START)
+[t=  120s] J1 EW_green   green=15s | queue NS= 0 EW= 0 | pred     n/a           | req=HOLD   applied=HOLD   (served_demand_sufficient) | COLD_START -> fallback(forecast_COLD_START)
+[t=  120s] J2 EW_green   green=15s | queue NS= 1 EW= 0 | pred     n/a           | req=HOLD   applied=HOLD   (served_demand_sufficient) | COLD_START -> fallback(forecast_COLD_START)
+[t=  120s] J3 EW_green   green=15s | queue NS= 1 EW= 0 | pred     n/a           | req=HOLD   applied=HOLD   (served_demand_sufficient) | COLD_START -> fallback(forecast_COLD_START)
+[t=  120s] J4 EW_green   green=25s | queue NS= 0 EW= 0 | pred     n/a           | req=HOLD   applied=HOLD   (served_demand_sufficient) | COLD_START -> fallback(forecast_COLD_START)
+[t=  150s] J1 NS_green   green=10s | queue NS= 0 EW= 1 | pred NS=  0.1 EW=  0.5 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t=  150s] J2 NS_green   green=10s | queue NS= 0 EW= 0 | pred NS=  0.1 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  150s] J3 NS_green   green=10s | queue NS= 0 EW= 0 | pred NS=  0.2 EW=  0.2 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  150s] J4 NS_green   green=20s | queue NS= 0 EW= 4 | pred NS=  0.4 EW=  0.7 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  160s] J2 NS_green   green=20s | queue NS= 0 EW= 1 | pred NS=  0.1 EW=  0.2 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t=  180s] J1 EW_green   green=25s | queue NS= 0 EW= 0 | pred NS=  0.0 EW=  0.9 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  180s] J2 EW_green   green=15s | queue NS= 0 EW= 0 | pred NS=  0.5 EW=  0.7 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  180s] J3 EW_green   green= 5s | queue NS= 0 EW= 0 | pred NS=  2.8 EW=  0.6 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  180s] J4 EW_green   green=15s | queue NS= 0 EW= 0 | pred NS=  0.1 EW=  2.3 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  210s] J1 NS_green   green=20s | queue NS= 0 EW= 2 | pred NS=  1.3 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  210s] J2 NS_green   green=10s | queue NS= 0 EW= 1 | pred NS=  0.1 EW=  0.5 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t=  210s] J3 all_red_2  green= -- | queue NS= 2 EW= 0 | pred NS=  0.1 EW=  4.1 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t=  210s] J4 NS_green   green=10s | queue NS= 0 EW= 2 | pred NS=  0.1 EW=  0.4 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t=  240s] J1 EW_green   green=15s | queue NS= 3 EW= 0 | pred NS=  0.1 EW=  1.0 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  240s] J2 EW_green   green=25s | queue NS= 0 EW= 0 | pred NS=  1.0 EW=  1.2 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  240s] J3 NS_green   green=30s | queue NS= 0 EW= 5 | pred NS=  1.4 EW=  0.3 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  240s] J4 EW_green   green=25s | queue NS= 0 EW= 0 | pred NS=  0.6 EW=  0.9 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  260s] J3 EW_green   green=15s | queue NS= 2 EW= 0 | pred NS=  0.3 EW=  0.2 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t=  270s] J1 NS_green   green=10s | queue NS= 0 EW= 1 | pred NS=  0.8 EW=  0.2 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  270s] J2 NS_green   green=20s | queue NS= 0 EW= 2 | pred NS=  0.2 EW=  2.0 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  270s] J3 NS_green   green= 5s | queue NS= 0 EW= 0 | pred NS=  0.1 EW=  0.5 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  270s] J4 NS_green   green=20s | queue NS= 0 EW= 1 | pred NS=  0.1 EW=  1.5 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t=  300s] J1 EW_green   green= 5s | queue NS= 1 EW= 0 | pred NS=  3.0 EW=  0.6 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  300s] J2 EW_green   green=15s | queue NS= 0 EW= 0 | pred NS=  0.3 EW=  0.7 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  300s] J3 all_red_1  green= -- | queue NS= 0 EW= 2 | pred NS=  1.3 EW=  0.1 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t=  300s] J4 EW_green   green=25s | queue NS= 1 EW= 0 | pred NS=  0.5 EW=  1.2 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  330s] J1 all_red_2  green= -- | queue NS= 3 EW= 1 | pred NS=  0.2 EW=  3.5 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t=  330s] J2 NS_green   green=10s | queue NS= 0 EW= 1 | pred NS=  0.1 EW=  0.6 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t=  330s] J3 EW_green   green=30s | queue NS= 1 EW= 0 | pred NS=  0.2 EW=  2.0 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  330s] J4 NS_green   green=20s | queue NS= 0 EW= 3 | pred NS=  1.3 EW=  0.2 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  360s] J1 NS_green   green=30s | queue NS= 0 EW= 4 | pred NS=  1.7 EW=  0.6 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  360s] J2 EW_green   green=25s | queue NS= 0 EW= 0 | pred NS=  0.9 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  360s] J3 NS_green   green=25s | queue NS= 0 EW= 4 | pred NS=  1.7 EW=  1.3 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  360s] J4 EW_green   green=15s | queue NS= 1 EW= 0 | pred NS=  0.3 EW=  1.2 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  390s] J1 EW_green   green=25s | queue NS= 2 EW= 0 | pred NS=  0.5 EW=  0.8 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  390s] J2 NS_green   green=20s | queue NS= 0 EW= 1 | pred NS=  0.3 EW=  0.7 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  390s] J3 EW_green   green=20s | queue NS= 2 EW= 1 | pred NS=  0.1 EW=  4.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  390s] J4 NS_green   green=10s | queue NS= 0 EW= 1 | pred NS=  0.3 EW=  0.4 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  400s] J4 NS_green   green=20s | queue NS= 0 EW= 1 | pred NS=  0.2 EW=  0.4 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t=  420s] J1 NS_green   green=20s | queue NS= 0 EW= 1 | pred NS=  0.9 EW=  0.7 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  420s] J2 EW_green   green=15s | queue NS= 0 EW= 0 | pred NS=  0.1 EW=  0.6 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  420s] J3 NS_green   green=15s | queue NS= 0 EW= 5 | pred NS=  0.2 EW=  1.9 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t=  420s] J4 EW_green   green=15s | queue NS= 0 EW= 3 | pred NS=  0.4 EW=  1.6 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  450s] J1 EW_green   green=15s | queue NS= 0 EW= 0 | pred NS=  0.2 EW=  0.7 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  450s] J2 NS_green   green=10s | queue NS= 0 EW= 1 | pred NS=  0.3 EW=  0.3 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  450s] J3 EW_green   green=25s | queue NS= 0 EW= 0 | pred NS=  0.1 EW=  1.4 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  450s] J4 NS_green   green=10s | queue NS= 0 EW= 0 | pred NS=  0.4 EW=  2.3 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  480s] J1 NS_green   green=10s | queue NS= 1 EW= 0 | pred NS=  0.5 EW=  0.2 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  480s] J2 EW_green   green= 5s | queue NS= 0 EW= 0 | pred NS=  0.3 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  480s] J3 NS_green   green=20s | queue NS= 0 EW= 1 | pred NS=  0.1 EW=  0.5 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t=  480s] J4 EW_green   green= 5s | queue NS= 0 EW= 0 | pred NS=  0.3 EW=  0.5 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  510s] J1 EW_green   green= 5s | queue NS= 0 EW= 0 | pred NS=  3.3 EW=  0.3 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  510s] J2 all_red_2  green= -- | queue NS= 1 EW= 0 | pred NS=  0.2 EW=  4.7 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t=  510s] J3 EW_green   green=25s | queue NS= 0 EW= 0 | pred NS=  0.2 EW=  1.4 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  510s] J4 all_red_2  green= -- | queue NS= 0 EW= 2 | pred NS=  0.0 EW=  6.2 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t=  520s] J4 NS_green   green=10s | queue NS= 0 EW= 5 | pred NS=  0.1 EW=  0.7 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t=  540s] J1 all_red_2  green= -- | queue NS= 3 EW= 1 | pred NS=  0.1 EW=  6.4 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t=  540s] J2 NS_green   green=30s | queue NS= 0 EW= 5 | pred NS=  1.0 EW=  0.2 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  540s] J3 NS_green   green=20s | queue NS= 0 EW= 3 | pred NS=  1.9 EW=  0.3 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  540s] J4 EW_green   green=15s | queue NS= 0 EW= 3 | pred NS=  0.1 EW=  2.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  570s] J1 NS_green   green=30s | queue NS= 0 EW= 7 | pred NS=  2.2 EW=  1.5 | req=SWITCH applied=HOLD   (natural_end_of_green) | VALID
+[t=  570s] J2 EW_green   green=25s | queue NS= 2 EW= 0 | pred NS=  0.2 EW=  1.4 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  570s] J3 EW_green   green=15s | queue NS= 3 EW= 0 | pred NS=  0.5 EW=  0.8 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  570s] J4 NS_green   green=10s | queue NS= 0 EW= 2 | pred NS=  0.5 EW=  1.0 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  590s] J2 NS_green   green=10s | queue NS= 0 EW= 1 | pred NS=  0.1 EW=  0.4 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t=  600s] J1 EW_green   green=25s | queue NS= 2 EW= 7 | pred NS=  0.1 EW= 10.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  600s] J2 EW_green   green= 5s | queue NS= 0 EW= 0 | pred NS=  1.1 EW=  0.2 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  600s] J3 NS_green   green=10s | queue NS= 0 EW= 0 | pred NS=  1.2 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  600s] J4 EW_green   green= 5s | queue NS= 0 EW= 0 | pred NS=  0.3 EW=  0.7 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  620s] J1 NS_green   green=10s | queue NS= 0 EW= 9 | pred NS=  0.2 EW=  4.5 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t=  630s] J1 EW_green   green= 5s | queue NS= 0 EW= 4 | pred NS=  1.6 EW=  3.9 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  630s] J2 all_red_2  green= -- | queue NS= 1 EW= 0 | pred NS=  0.0 EW=  3.1 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t=  630s] J3 EW_green   green= 5s | queue NS= 1 EW= 1 | pred NS=  5.6 EW=  0.4 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  630s] J4 all_red_2  green= -- | queue NS= 1 EW= 1 | pred NS=  0.0 EW=  3.8 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t=  640s] J4 NS_green   green=10s | queue NS= 0 EW= 2 | pred NS=  0.1 EW=  0.7 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t=  660s] J1 all_red_2  green= -- | queue NS= 1 EW= 0 | pred NS=  0.1 EW=  1.5 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t=  660s] J2 NS_green   green=30s | queue NS= 0 EW= 4 | pred NS=  1.3 EW=  0.4 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  660s] J3 all_red_2  green= -- | queue NS= 6 EW= 1 | pred NS=  0.4 EW=  6.5 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t=  660s] J4 EW_green   green=15s | queue NS= 0 EW= 0 | pred NS=  0.0 EW=  0.3 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  680s] J3 NS_green   green=20s | queue NS= 0 EW= 4 | pred NS=  0.2 EW=  0.4 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t=  690s] J1 NS_green   green=30s | queue NS= 0 EW= 1 | pred NS=  4.1 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  690s] J2 EW_green   green=25s | queue NS= 4 EW= 0 | pred NS=  1.3 EW=  1.4 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  690s] J3 EW_green   green= 5s | queue NS= 0 EW= 0 | pred NS=  0.4 EW=  0.2 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  690s] J4 NS_green   green=10s | queue NS= 0 EW= 2 | pred NS=  0.4 EW=  1.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  720s] J1 EW_green   green=25s | queue NS= 6 EW= 0 | pred NS=  1.5 EW=  2.0 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  720s] J2 NS_green   green=20s | queue NS= 0 EW= 1 | pred NS=  0.3 EW=  0.7 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  720s] J3 all_red_2  green= -- | queue NS= 0 EW= 0 | pred NS=  0.0 EW=  0.3 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t=  720s] J4 EW_green   green= 5s | queue NS= 2 EW= 1 | pred NS=  1.7 EW=  0.7 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  750s] J1 NS_green   green=20s | queue NS= 0 EW= 2 | pred NS=  0.2 EW=  0.1 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t=  750s] J2 EW_green   green=15s | queue NS= 0 EW= 0 | pred NS=  0.0 EW=  0.5 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  750s] J3 NS_green   green=30s | queue NS= 0 EW= 0 | pred NS=  2.8 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  750s] J4 all_red_2  green= -- | queue NS= 2 EW= 1 | pred NS=  0.4 EW=  2.7 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t=  780s] J1 EW_green   green=25s | queue NS= 0 EW= 0 | pred NS=  0.1 EW=  0.8 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  780s] J2 NS_green   green=10s | queue NS= 0 EW= 1 | pred NS=  0.2 EW=  0.5 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  780s] J3 EW_green   green=25s | queue NS= 3 EW= 0 | pred NS=  0.5 EW=  0.4 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  780s] J4 NS_green   green=30s | queue NS= 0 EW= 3 | pred NS=  1.2 EW=  0.3 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  790s] J2 NS_green   green=20s | queue NS= 0 EW= 2 | pred NS=  0.1 EW=  0.6 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t=  810s] J1 NS_green   green=20s | queue NS= 0 EW= 2 | pred NS=  0.1 EW=  0.1 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t=  810s] J2 EW_green   green=15s | queue NS= 0 EW= 0 | pred NS=  0.4 EW=  0.2 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  810s] J3 NS_green   green=20s | queue NS= 0 EW= 2 | pred NS=  0.2 EW=  0.4 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t=  810s] J4 EW_green   green=25s | queue NS= 2 EW= 0 | pred NS=  0.7 EW=  3.8 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  840s] J1 EW_green   green=25s | queue NS= 0 EW= 0 | pred NS=  0.7 EW=  1.6 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  840s] J2 NS_green   green=10s | queue NS= 0 EW= 0 | pred NS=  0.3 EW=  0.4 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  840s] J3 EW_green   green=25s | queue NS= 0 EW= 0 | pred NS=  0.0 EW=  2.0 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  840s] J4 NS_green   green=20s | queue NS= 0 EW= 4 | pred NS=  0.5 EW=  1.8 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  870s] J1 NS_green   green=20s | queue NS= 0 EW= 2 | pred NS=  0.3 EW=  0.4 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  870s] J2 EW_green   green= 5s | queue NS= 0 EW= 0 | pred NS=  2.1 EW=  0.0 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  870s] J3 NS_green   green=20s | queue NS= 0 EW= 2 | pred NS=  0.4 EW=  0.6 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  870s] J4 EW_green   green=15s | queue NS= 0 EW= 6 | pred NS=  0.6 EW=  6.8 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  900s] J1 EW_green   green=15s | queue NS= 1 EW= 1 | pred NS=  0.2 EW=  1.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  900s] J2 all_red_2  green= -- | queue NS= 2 EW= 0 | pred NS=  0.1 EW=  4.7 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t=  900s] J3 EW_green   green=15s | queue NS= 3 EW= 0 | pred NS=  0.5 EW=  0.8 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  900s] J4 NS_green   green=10s | queue NS= 0 EW= 6 | pred NS=  0.1 EW=  4.0 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t=  930s] J1 NS_green   green=10s | queue NS= 0 EW= 1 | pred NS=  0.5 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  930s] J2 NS_green   green=30s | queue NS= 0 EW= 7 | pred NS=  2.5 EW=  1.7 | req=SWITCH applied=HOLD   (natural_end_of_green) | VALID
+[t=  930s] J3 NS_green   green=10s | queue NS= 0 EW= 3 | pred NS=  0.4 EW=  0.5 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  930s] J4 EW_green   green=25s | queue NS= 0 EW= 0 | pred NS=  0.7 EW=  2.8 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  940s] J3 NS_green   green=20s | queue NS= 0 EW= 4 | pred NS=  0.2 EW=  1.1 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t=  960s] J1 EW_green   green= 5s | queue NS= 1 EW= 0 | pred NS=  4.9 EW=  0.3 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  960s] J2 EW_green   green=25s | queue NS= 5 EW= 0 | pred NS=  0.7 EW=  3.0 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  960s] J3 EW_green   green=15s | queue NS= 0 EW= 1 | pred NS=  0.1 EW=  1.7 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  960s] J4 NS_green   green=20s | queue NS= 0 EW= 4 | pred NS=  2.3 EW=  2.7 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  990s] J1 all_red_2  green= -- | queue NS= 5 EW= 0 | pred NS=  0.2 EW=  5.9 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t=  990s] J2 NS_green   green=20s | queue NS= 0 EW= 4 | pred NS=  1.0 EW=  0.6 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  990s] J3 NS_green   green=10s | queue NS= 0 EW= 1 | pred NS=  0.3 EW=  0.9 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  990s] J4 EW_green   green=15s | queue NS= 4 EW= 2 | pred NS=  1.4 EW=  2.3 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1010s] J1 NS_green   green=20s | queue NS= 0 EW= 4 | pred NS=  0.2 EW=  1.0 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t= 1020s] J1 EW_green   green= 5s | queue NS= 0 EW= 0 | pred NS=  0.6 EW=  0.5 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1020s] J2 EW_green   green=15s | queue NS= 1 EW= 0 | pred NS=  0.5 EW=  1.9 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1020s] J3 EW_green   green= 5s | queue NS= 0 EW= 0 | pred NS=  1.1 EW=  0.4 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1020s] J4 NS_green   green=10s | queue NS= 1 EW= 2 | pred NS=  1.3 EW=  0.9 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1050s] J1 all_red_2  green= -- | queue NS= 0 EW= 0 | pred NS=  0.1 EW=  2.5 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 1050s] J2 NS_green   green=10s | queue NS= 0 EW= 1 | pred NS=  0.4 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1050s] J3 all_red_2  green= -- | queue NS= 2 EW= 1 | pred NS=  0.1 EW=  4.0 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 1050s] J4 EW_green   green= 5s | queue NS= 1 EW= 0 | pred NS=  3.4 EW=  0.5 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1060s] J3 NS_green   green=10s | queue NS= 0 EW= 1 | pred NS=  0.1 EW=  0.2 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t= 1070s] J1 NS_green   green=20s | queue NS= 0 EW= 2 | pred NS=  0.1 EW=  0.2 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t= 1080s] J1 EW_green   green= 5s | queue NS= 0 EW= 0 | pred NS=  1.1 EW=  0.3 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1080s] J2 EW_green   green= 5s | queue NS= 1 EW= 0 | pred NS=  3.0 EW=  0.7 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1080s] J3 EW_green   green=15s | queue NS= 0 EW= 0 | pred NS=  0.2 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1080s] J4 all_red_2  green= -- | queue NS= 3 EW= 0 | pred NS=  0.1 EW=  4.3 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 1110s] J1 all_red_2  green= -- | queue NS= 1 EW= 0 | pred NS=  0.2 EW=  0.4 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 1110s] J2 all_red_2  green= -- | queue NS= 3 EW= 0 | pred NS=  0.1 EW=  2.5 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 1110s] J3 NS_green   green=10s | queue NS= 0 EW= 1 | pred NS=  0.1 EW=  0.6 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t= 1110s] J4 NS_green   green=30s | queue NS= 0 EW= 4 | pred NS=  2.1 EW=  0.7 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1140s] J1 NS_green   green=30s | queue NS= 0 EW= 2 | pred NS=  2.4 EW=  0.2 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1140s] J2 NS_green   green=30s | queue NS= 0 EW= 2 | pred NS=  2.3 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1140s] J3 EW_green   green=25s | queue NS= 0 EW= 0 | pred NS=  0.2 EW=  2.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1140s] J4 EW_green   green=25s | queue NS= 2 EW= 0 | pred NS=  0.2 EW=  0.3 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t= 1170s] J1 EW_green   green=25s | queue NS= 4 EW= 1 | pred NS=  0.2 EW=  2.9 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1170s] J2 EW_green   green=25s | queue NS= 4 EW= 0 | pred NS=  0.2 EW=  2.9 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1170s] J3 NS_green   green=20s | queue NS= 0 EW= 3 | pred NS=  0.9 EW=  1.6 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1170s] J4 NS_green   green=25s | queue NS= 0 EW= 1 | pred NS=  1.5 EW=  0.3 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1190s] J1 NS_green   green=10s | queue NS= 0 EW= 3 | pred NS=  0.1 EW=  0.5 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t= 1200s] J1 EW_green   green= 5s | queue NS= 0 EW= 0 | pred NS=  1.1 EW=  0.5 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1200s] J2 NS_green   green=20s | queue NS= 0 EW= 3 | pred NS=  2.0 EW=  0.7 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1200s] J3 EW_green   green=15s | queue NS= 2 EW= 3 | pred NS=  0.1 EW=  2.9 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1200s] J4 EW_green   green=20s | queue NS= 1 EW= 0 | pred NS=  0.0 EW=  3.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1230s] J1 all_red_2  green= -- | queue NS= 2 EW= 0 | pred NS=  0.0 EW=  2.7 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 1230s] J2 EW_green   green=15s | queue NS= 2 EW= 5 | pred NS=  0.2 EW=  3.9 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1230s] J3 NS_green   green=10s | queue NS= 0 EW= 6 | pred NS=  0.4 EW=  1.6 | req=SWITCH applied=SWITCH (opposing_demand_exceeds_threshold) | VALID
+[t= 1230s] J4 NS_green   green=15s | queue NS= 0 EW= 3 | pred NS=  1.1 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1260s] J1 NS_green   green=30s | queue NS= 0 EW= 2 | pred NS=  1.9 EW=  0.2 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1260s] J2 NS_green   green=10s | queue NS= 0 EW= 4 | pred NS=  0.5 EW=  1.6 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1260s] J3 EW_green   green=25s | queue NS= 1 EW= 1 | pred NS=  0.3 EW=  2.8 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1260s] J4 EW_green   green=10s | queue NS= 2 EW= 1 | pred NS=  1.0 EW=  0.7 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1270s] J2 NS_green   green=20s | queue NS= 0 EW= 6 | pred NS=  0.6 EW=  1.4 | req=SWITCH applied=SWITCH (opposing_demand_exceeds_threshold) | VALID
+[t= 1290s] J1 EW_green   green=25s | queue NS= 2 EW= 0 | pred NS=  1.3 EW=  4.5 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1290s] J2 EW_green   green=15s | queue NS= 1 EW= 0 | pred NS=  1.2 EW=  0.8 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1290s] J3 NS_green   green=20s | queue NS= 0 EW= 2 | pred NS=  0.4 EW=  1.8 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1290s] J4 NS_green   green= 5s | queue NS= 0 EW= 0 | pred NS=  0.5 EW=  3.5 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1320s] J1 NS_green   green=20s | queue NS= 0 EW= 5 | pred NS=  1.7 EW=  1.0 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1320s] J2 NS_green   green=10s | queue NS= 0 EW= 0 | pred NS=  0.1 EW=  0.4 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1320s] J3 EW_green   green=15s | queue NS= 1 EW= 2 | pred NS=  0.4 EW=  1.6 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1320s] J4 all_red_1  green= -- | queue NS= 1 EW= 3 | pred NS=  4.9 EW=  0.3 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 1350s] J1 EW_green   green=15s | queue NS= 2 EW= 0 | pred NS=  0.2 EW=  0.6 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1350s] J2 EW_green   green= 5s | queue NS= 0 EW= 0 | pred NS=  4.2 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1350s] J3 NS_green   green=10s | queue NS= 0 EW= 3 | pred NS=  0.7 EW=  0.8 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1350s] J4 EW_green   green=30s | queue NS= 4 EW= 0 | pred NS=  0.1 EW=  3.5 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1360s] J3 NS_green   green=20s | queue NS= 0 EW= 7 | pred NS=  1.9 EW=  1.2 | req=SWITCH applied=SWITCH (opposing_demand_exceeds_threshold) | VALID
+[t= 1370s] J2 EW_green   green=25s | queue NS= 5 EW= 0 | pred NS=  1.0 EW=  0.1 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t= 1380s] J1 NS_green   green=10s | queue NS= 0 EW= 0 | pred NS=  1.7 EW=  0.3 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1380s] J2 NS_green   green= 5s | queue NS= 1 EW= 0 | pred NS=  0.6 EW=  3.2 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1380s] J3 EW_green   green=15s | queue NS= 2 EW= 1 | pred NS=  1.0 EW=  1.0 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1380s] J4 NS_green   green=25s | queue NS= 0 EW= 3 | pred NS=  0.2 EW=  1.9 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t= 1410s] J1 EW_green   green= 5s | queue NS= 4 EW= 1 | pred NS=  8.3 EW=  0.1 | req=SWITCH applied=HOLD   (min_green) | VALID
+[t= 1410s] J2 all_red_1  green= -- | queue NS= 0 EW= 4 | pred NS=  1.3 EW=  0.2 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 1410s] J3 NS_green   green=10s | queue NS= 0 EW= 1 | pred NS=  0.4 EW=  1.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1410s] J4 EW_green   green=25s | queue NS= 0 EW= 0 | pred NS=  0.1 EW=  0.2 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1420s] J1 EW_green   green=15s | queue NS= 6 EW= 0 | pred NS=  2.1 EW=  1.3 | req=SWITCH applied=SWITCH (opposing_demand_exceeds_threshold) | VALID
+[t= 1440s] J1 NS_green   green=15s | queue NS= 4 EW= 0 | pred NS=  2.6 EW=  1.2 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1440s] J2 EW_green   green=30s | queue NS= 1 EW= 0 | pred NS=  0.0 EW=  0.6 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1440s] J3 EW_green   green= 5s | queue NS= 1 EW= 0 | pred NS=  6.8 EW=  0.5 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1440s] J4 NS_green   green=20s | queue NS= 0 EW= 0 | pred NS=  0.7 EW=  0.2 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1470s] J1 EW_green   green=10s | queue NS= 6 EW= 2 | pred NS=  1.5 EW=  0.5 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1470s] J2 NS_green   green=25s | queue NS= 0 EW= 1 | pred NS=  2.1 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1470s] J3 all_red_2  green= -- | queue NS= 6 EW= 0 | pred NS=  0.3 EW=  3.8 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 1470s] J4 EW_green   green=15s | queue NS= 0 EW= 0 | pred NS=  0.0 EW=  0.7 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1500s] J1 NS_green   green= 5s | queue NS= 2 EW= 0 | pred NS=  1.4 EW=  3.5 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1500s] J2 EW_green   green=20s | queue NS= 2 EW= 0 | pred NS=  0.1 EW=  0.7 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1500s] J3 NS_green   green=30s | queue NS= 0 EW= 3 | pred NS=  3.8 EW=  0.2 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1500s] J4 NS_green   green=10s | queue NS= 0 EW= 0 | pred NS=  0.7 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1530s] J1 all_red_1  green= -- | queue NS= 0 EW= 3 | pred NS=  3.7 EW=  0.1 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 1530s] J2 NS_green   green=15s | queue NS= 0 EW= 1 | pred NS=  1.2 EW=  0.2 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1530s] J3 EW_green   green=25s | queue NS= 3 EW= 0 | pred NS=  0.2 EW=  0.2 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t= 1530s] J4 EW_green   green= 5s | queue NS= 1 EW= 0 | pred NS=  1.0 EW=  0.2 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1560s] J1 EW_green   green=30s | queue NS= 3 EW= 0 | pred NS=  0.4 EW=  0.7 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1560s] J2 EW_green   green=10s | queue NS= 2 EW= 1 | pred NS=  0.5 EW=  0.7 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1560s] J3 NS_green   green=25s | queue NS= 0 EW= 2 | pred NS=  0.8 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1560s] J4 all_red_2  green= -- | queue NS= 1 EW= 0 | pred NS=  0.0 EW=  2.2 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 1580s] J1 NS_green   green=15s | queue NS= 0 EW= 1 | pred NS=  0.1 EW=  0.8 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t= 1590s] J1 EW_green   green= 5s | queue NS= 0 EW= 0 | pred NS=  0.4 EW=  0.5 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1590s] J2 NS_green   green= 5s | queue NS= 0 EW= 0 | pred NS=  0.5 EW=  7.9 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1590s] J3 EW_green   green=20s | queue NS= 1 EW= 0 | pred NS=  0.0 EW=  0.9 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1590s] J4 NS_green   green=30s | queue NS= 0 EW= 4 | pred NS=  1.3 EW=  0.5 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1620s] J1 all_red_2  green= -- | queue NS= 1 EW= 0 | pred NS=  0.5 EW=  2.2 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 1620s] J2 all_red_1  green= -- | queue NS= 0 EW= 9 | pred NS=  4.8 EW=  1.5 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 1620s] J3 NS_green   green=15s | queue NS= 0 EW= 1 | pred NS=  1.6 EW=  0.2 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1620s] J4 EW_green   green=25s | queue NS= 3 EW= 0 | pred NS=  0.3 EW=  3.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1650s] J1 NS_green   green=30s | queue NS= 0 EW= 3 | pred NS=  3.8 EW=  1.0 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1650s] J2 EW_green   green=30s | queue NS= 4 EW= 0 | pred NS=  0.1 EW=  1.2 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1650s] J3 EW_green   green=10s | queue NS= 0 EW= 0 | pred NS=  0.0 EW=  0.2 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1650s] J4 NS_green   green=20s | queue NS= 0 EW= 5 | pred NS=  2.1 EW=  1.4 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1680s] J1 EW_green   green=25s | queue NS= 5 EW= 0 | pred NS=  0.4 EW=  4.0 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1680s] J2 NS_green   green=25s | queue NS= 0 EW= 1 | pred NS=  2.9 EW=  0.3 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1680s] J3 NS_green   green= 5s | queue NS= 0 EW= 1 | pred NS=  0.2 EW=  3.9 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1680s] J4 EW_green   green=15s | queue NS= 2 EW= 3 | pred NS=  0.2 EW=  1.7 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1710s] J1 NS_green   green=20s | queue NS= 0 EW= 4 | pred NS=  0.5 EW=  0.7 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1710s] J2 EW_green   green=20s | queue NS= 4 EW= 5 | pred NS=  0.8 EW=  8.6 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1710s] J3 all_red_1  green= -- | queue NS= 0 EW= 4 | pred NS=  2.1 EW=  0.2 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 1710s] J4 NS_green   green=10s | queue NS= 0 EW= 0 | pred NS=  0.5 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1740s] J1 EW_green   green=15s | queue NS= 0 EW= 0 | pred NS=  0.5 EW=  1.8 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1740s] J2 NS_green   green=15s | queue NS= 0 EW=10 | pred NS=  0.3 EW=  3.8 | req=SWITCH applied=SWITCH (opposing_demand_exceeds_threshold) | VALID
+[t= 1740s] J3 EW_green   green=30s | queue NS= 2 EW= 0 | pred NS=  0.4 EW=  1.5 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1740s] J4 EW_green   green= 5s | queue NS= 0 EW= 0 | pred NS=  3.6 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1770s] J1 NS_green   green=10s | queue NS= 0 EW= 1 | pred NS=  0.4 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1770s] J2 EW_green   green=25s | queue NS= 2 EW= 8 | pred NS=  0.1 EW=  8.6 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1770s] J3 NS_green   green=25s | queue NS= 0 EW= 1 | pred NS=  1.5 EW=  0.0 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1770s] J4 all_red_2  green= -- | queue NS= 3 EW= 0 | pred NS=  0.1 EW=  4.7 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 1780s] J1 NS_green   green=20s | queue NS= 0 EW= 3 | pred NS=  0.2 EW=  0.3 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t= 1790s] J2 NS_green   green=10s | queue NS= 0 EW= 8 | pred NS=  0.2 EW=  5.6 | req=SWITCH applied=SWITCH (opposing_demand_exceeds_threshold) | VALID
+[t= 1800s] J1 EW_green   green=15s | queue NS= 0 EW= 0 | pred NS=  0.0 EW=  1.4 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1800s] J2 EW_green   green= 5s | queue NS= 1 EW= 5 | pred NS=  1.1 EW=  4.0 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1800s] J3 EW_green   green=20s | queue NS= 2 EW= 0 | pred NS=  0.3 EW=  0.3 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1800s] J4 NS_green   green=30s | queue NS= 0 EW= 4 | pred NS=  1.0 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1830s] J1 NS_green   green=10s | queue NS= 0 EW= 2 | pred NS=  0.2 EW=  0.7 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1830s] J2 all_red_2  green= -- | queue NS= 1 EW= 0 | pred NS=  1.3 EW=  2.2 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 1830s] J3 NS_green   green=15s | queue NS= 0 EW= 0 | pred NS=  1.0 EW=  0.0 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1830s] J4 EW_green   green=25s | queue NS= 3 EW= 0 | pred NS=  1.0 EW=  1.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1860s] J1 EW_green   green= 5s | queue NS= 0 EW= 0 | pred NS=  4.3 EW=  0.7 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1860s] J2 NS_green   green=30s | queue NS= 0 EW= 3 | pred NS=  0.7 EW=  2.2 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1860s] J3 EW_green   green=10s | queue NS= 2 EW= 0 | pred NS=  0.1 EW=  0.9 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1860s] J4 NS_green   green=20s | queue NS= 0 EW= 1 | pred NS=  0.4 EW=  0.3 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1890s] J1 all_red_2  green= -- | queue NS= 5 EW= 0 | pred NS=  0.1 EW=  7.7 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 1890s] J2 EW_green   green=25s | queue NS= 1 EW= 0 | pred NS=  0.5 EW=  2.8 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1890s] J3 NS_green   green= 5s | queue NS= 0 EW= 2 | pred NS=  0.7 EW=  5.0 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1890s] J4 EW_green   green=15s | queue NS= 0 EW= 0 | pred NS=  0.1 EW=  1.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1910s] J1 NS_green   green=20s | queue NS= 0 EW= 7 | pred NS=  0.9 EW=  0.7 | req=SWITCH applied=SWITCH (opposing_demand_exceeds_threshold) | VALID
+[t= 1920s] J1 EW_green   green= 5s | queue NS= 0 EW= 1 | pred NS=  1.1 EW=  0.2 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1920s] J2 NS_green   green=20s | queue NS= 0 EW= 3 | pred NS=  0.2 EW=  0.8 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1920s] J3 all_red_1  green= -- | queue NS= 0 EW= 7 | pred NS=  4.6 EW=  0.3 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 1920s] J4 NS_green   green=10s | queue NS= 0 EW= 1 | pred NS=  0.7 EW=  0.2 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1950s] J1 all_red_2  green= -- | queue NS= 1 EW= 0 | pred NS=  0.0 EW=  7.3 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 1950s] J2 EW_green   green=15s | queue NS= 0 EW= 0 | pred NS=  0.1 EW=  0.3 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1950s] J3 EW_green   green=30s | queue NS= 5 EW= 0 | pred NS=  0.2 EW=  1.3 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1950s] J4 EW_green   green= 5s | queue NS= 1 EW= 0 | pred NS=  6.3 EW=  0.0 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1970s] J1 NS_green   green=20s | queue NS= 0 EW= 6 | pred NS=  0.2 EW=  0.5 | req=SWITCH applied=SWITCH (opposing_demand_exceeds_threshold) | VALID
+[t= 1980s] J1 EW_green   green= 5s | queue NS= 0 EW= 0 | pred NS=  1.3 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1980s] J2 NS_green   green=10s | queue NS= 0 EW= 1 | pred NS=  0.1 EW=  2.0 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t= 1980s] J3 NS_green   green=25s | queue NS= 0 EW= 1 | pred NS=  0.8 EW=  0.0 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1980s] J4 all_red_2  green= -- | queue NS= 6 EW= 0 | pred NS=  0.4 EW=  5.1 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 2010s] J1 all_red_2  green= -- | queue NS= 1 EW= 0 | pred NS=  0.1 EW=  2.7 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 2010s] J2 EW_green   green=25s | queue NS= 1 EW= 5 | pred NS=  0.0 EW=  3.6 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2010s] J3 EW_green   green=20s | queue NS= 1 EW= 0 | pred NS=  0.2 EW=  0.8 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2010s] J4 NS_green   green=30s | queue NS= 0 EW= 5 | pred NS=  2.1 EW=  1.4 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2040s] J1 NS_green   green=30s | queue NS= 0 EW= 3 | pred NS=  2.7 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2040s] J2 NS_green   green=20s | queue NS= 0 EW= 4 | pred NS=  1.7 EW=  3.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2040s] J3 NS_green   green=15s | queue NS= 0 EW= 1 | pred NS=  0.5 EW=  0.6 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2040s] J4 EW_green   green=25s | queue NS= 6 EW= 0 | pred NS=  0.5 EW=  1.4 | req=SWITCH applied=SWITCH (opposing_demand_exceeds_threshold) | VALID
+[t= 2070s] J1 EW_green   green=25s | queue NS= 3 EW= 0 | pred NS=  0.1 EW=  3.5 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2070s] J2 EW_green   green=15s | queue NS= 2 EW= 0 | pred NS=  0.3 EW=  0.6 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2070s] J3 EW_green   green=10s | queue NS= 0 EW= 0 | pred NS=  0.0 EW=  0.6 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2070s] J4 NS_green   green=25s | queue NS= 0 EW= 1 | pred NS=  2.0 EW=  0.0 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2080s] J2 EW_green   green=25s | queue NS= 3 EW= 0 | pred NS=  0.2 EW=  0.3 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t= 2080s] J3 EW_green   green=20s | queue NS= 1 EW= 0 | pred NS=  0.0 EW=  0.3 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t= 2100s] J1 NS_green   green=20s | queue NS= 0 EW= 7 | pred NS=  0.2 EW=  1.8 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t= 2100s] J2 NS_green   green=15s | queue NS= 0 EW= 0 | pred NS=  0.7 EW=  0.2 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2100s] J3 NS_green   green=15s | queue NS= 0 EW= 0 | pred NS=  0.2 EW=  0.2 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2100s] J4 EW_green   green=20s | queue NS= 3 EW= 0 | pred NS=  0.2 EW=  1.4 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2110s] J2 NS_green   green=25s | queue NS= 0 EW= 1 | pred NS=  0.3 EW=  0.5 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t= 2130s] J1 EW_green   green=25s | queue NS= 0 EW= 7 | pred NS=  0.1 EW= 10.4 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2130s] J2 EW_green   green=15s | queue NS= 0 EW= 0 | pred NS=  0.0 EW=  0.7 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2130s] J3 EW_green   green=10s | queue NS= 0 EW= 0 | pred NS=  0.2 EW=  0.8 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2130s] J4 NS_green   green=15s | queue NS= 0 EW= 1 | pred NS=  0.9 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2150s] J1 NS_green   green=10s | queue NS= 0 EW= 8 | pred NS=  0.6 EW=  4.7 | req=SWITCH applied=SWITCH (opposing_demand_exceeds_threshold) | VALID
+[t= 2160s] J1 EW_green   green= 5s | queue NS= 1 EW= 3 | pred NS=  2.1 EW=  3.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2160s] J2 NS_green   green=10s | queue NS= 0 EW= 1 | pred NS=  0.3 EW=  0.0 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2160s] J3 NS_green   green= 5s | queue NS= 0 EW= 0 | pred NS=  0.1 EW=  3.5 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2160s] J4 EW_green   green=10s | queue NS= 1 EW= 0 | pred NS=  0.1 EW=  0.4 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2190s] J1 all_red_2  green= -- | queue NS= 3 EW= 1 | pred NS=  0.8 EW=  3.3 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 2190s] J2 EW_green   green= 5s | queue NS= 0 EW= 0 | pred NS=  1.4 EW=  0.0 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2190s] J3 all_red_1  green= -- | queue NS= 0 EW= 3 | pred NS=  5.2 EW=  0.3 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 2190s] J4 NS_green   green= 5s | queue NS= 0 EW= 0 | pred NS=  0.2 EW=  2.5 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2220s] J1 NS_green   green=30s | queue NS= 0 EW= 3 | pred NS=  0.8 EW=  0.3 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2220s] J2 all_red_2  green= -- | queue NS= 2 EW= 0 | pred NS=  0.2 EW=  2.3 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 2220s] J3 EW_green   green=30s | queue NS= 5 EW= 0 | pred NS=  0.3 EW=  0.7 | req=SWITCH applied=HOLD   (natural_end_of_green) | VALID
+[t= 2220s] J4 all_red_1  green= -- | queue NS= 0 EW= 2 | pred NS=  1.4 EW=  0.1 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 2240s] J2 NS_green   green=20s | queue NS= 0 EW= 2 | pred NS=  0.1 EW=  0.8 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t= 2250s] J1 EW_green   green=25s | queue NS= 1 EW= 0 | pred NS=  0.1 EW=  3.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2250s] J2 EW_green   green= 5s | queue NS= 0 EW= 0 | pred NS=  1.2 EW=  0.5 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2250s] J3 NS_green   green=25s | queue NS= 0 EW= 3 | pred NS=  1.9 EW=  0.3 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2250s] J4 EW_green   green=30s | queue NS= 1 EW= 0 | pred NS=  0.1 EW=  5.2 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2280s] J1 NS_green   green=20s | queue NS= 0 EW= 2 | pred NS=  2.5 EW=  0.6 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2280s] J2 all_red_2  green= -- | queue NS= 1 EW= 0 | pred NS=  0.0 EW=  1.4 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 2280s] J3 EW_green   green=20s | queue NS= 4 EW= 0 | pred NS=  0.4 EW=  1.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2280s] J4 NS_green   green=25s | queue NS= 0 EW= 6 | pred NS=  1.5 EW=  0.5 | req=SWITCH applied=SWITCH (opposing_demand_exceeds_threshold) | VALID
+[t= 2310s] J1 EW_green   green=15s | queue NS= 3 EW= 0 | pred NS=  0.3 EW=  0.8 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2310s] J2 NS_green   green=30s | queue NS= 0 EW= 3 | pred NS=  1.5 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2310s] J3 NS_green   green=15s | queue NS= 0 EW= 0 | pred NS=  1.8 EW=  0.2 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2310s] J4 EW_green   green=25s | queue NS= 4 EW= 0 | pred NS=  0.4 EW=  4.5 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2340s] J1 NS_green   green=10s | queue NS= 0 EW= 2 | pred NS=  0.6 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2340s] J2 EW_green   green=25s | queue NS= 2 EW= 0 | pred NS=  0.2 EW=  1.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2340s] J3 EW_green   green=10s | queue NS= 1 EW= 2 | pred NS=  0.1 EW=  1.2 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2340s] J4 NS_green   green=20s | queue NS= 0 EW= 4 | pred NS=  0.7 EW=  0.2 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2370s] J1 EW_green   green= 5s | queue NS= 0 EW= 0 | pred NS=  7.4 EW=  0.3 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2370s] J2 NS_green   green=20s | queue NS= 0 EW= 1 | pred NS=  1.0 EW=  0.4 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2370s] J3 NS_green   green= 5s | queue NS= 0 EW= 1 | pred NS=  0.1 EW=  4.8 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2370s] J4 EW_green   green=15s | queue NS= 0 EW= 0 | pred NS=  0.0 EW=  2.5 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2390s] J1 EW_green   green=25s | queue NS= 7 EW= 0 | pred NS=  1.0 EW=  2.6 | req=SWITCH applied=SWITCH (opposing_demand_exceeds_threshold) | VALID
+[t= 2400s] J1 NS_green   green= 5s | queue NS= 0 EW= 1 | pred NS=  0.4 EW=  4.9 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2400s] J2 EW_green   green=15s | queue NS= 1 EW= 0 | pred NS=  0.0 EW=  0.6 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2400s] J3 all_red_1  green= -- | queue NS= 0 EW= 4 | pred NS=  4.0 EW=  0.1 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 2400s] J4 NS_green   green=10s | queue NS= 0 EW= 2 | pred NS=  0.1 EW=  0.8 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t= 2430s] J1 all_red_1  green= -- | queue NS= 0 EW= 4 | pred NS=  3.7 EW=  0.3 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 2430s] J2 NS_green   green=10s | queue NS= 0 EW= 4 | pred NS=  0.8 EW=  0.3 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2430s] J3 EW_green   green=30s | queue NS= 5 EW= 0 | pred NS=  0.2 EW=  1.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2430s] J4 EW_green   green=25s | queue NS= 0 EW= 0 | pred NS=  0.9 EW=  1.0 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2460s] J1 EW_green   green=30s | queue NS= 3 EW= 0 | pred NS=  0.1 EW=  3.6 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2460s] J2 EW_green   green= 5s | queue NS= 1 EW= 0 | pred NS=  3.4 EW=  0.3 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2460s] J3 NS_green   green=25s | queue NS= 1 EW= 1 | pred NS=  3.0 EW=  0.9 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2460s] J4 NS_green   green=20s | queue NS= 0 EW= 0 | pred NS=  0.8 EW=  0.6 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2480s] J2 EW_green   green=25s | queue NS= 3 EW= 0 | pred NS=  0.1 EW=  0.3 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t= 2490s] J1 NS_green   green=25s | queue NS= 0 EW= 4 | pred NS=  2.3 EW=  0.2 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2490s] J2 NS_green   green= 5s | queue NS= 0 EW= 0 | pred NS=  0.1 EW=  3.9 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2490s] J3 EW_green   green=20s | queue NS= 3 EW= 0 | pred NS=  0.4 EW=  1.0 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2490s] J4 EW_green   green=15s | queue NS= 1 EW= 0 | pred NS=  0.1 EW=  1.5 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2520s] J1 EW_green   green=20s | queue NS= 2 EW= 3 | pred NS=  0.3 EW=  3.8 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2520s] J2 all_red_1  green= -- | queue NS= 0 EW= 3 | pred NS=  2.7 EW=  0.2 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 2520s] J3 NS_green   green=15s | queue NS= 0 EW= 1 | pred NS=  0.9 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2520s] J4 NS_green   green=10s | queue NS= 0 EW= 1 | pred NS=  0.2 EW=  0.2 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2550s] J1 NS_green   green=15s | queue NS= 0 EW= 6 | pred NS=  0.2 EW=  2.4 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t= 2550s] J2 EW_green   green=30s | queue NS= 2 EW= 0 | pred NS=  0.1 EW=  3.5 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2550s] J3 EW_green   green=10s | queue NS= 0 EW= 0 | pred NS=  0.1 EW=  0.9 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2550s] J4 EW_green   green= 5s | queue NS= 1 EW= 0 | pred NS=  4.7 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2560s] J4 EW_green   green=15s | queue NS= 3 EW= 0 | pred NS=  0.3 EW=  0.2 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t= 2580s] J1 EW_green   green=25s | queue NS= 1 EW= 0 | pred NS=  0.0 EW=  1.8 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2580s] J2 NS_green   green=25s | queue NS= 0 EW= 2 | pred NS=  1.4 EW=  0.4 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2580s] J3 NS_green   green= 5s | queue NS= 0 EW= 2 | pred NS=  0.3 EW=  6.8 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2580s] J4 NS_green   green=15s | queue NS= 0 EW= 0 | pred NS=  1.0 EW=  0.7 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2610s] J1 NS_green   green=20s | queue NS= 0 EW= 1 | pred NS=  0.3 EW=  0.6 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2610s] J2 EW_green   green=20s | queue NS= 0 EW= 0 | pred NS=  0.1 EW=  0.3 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2610s] J3 all_red_1  green= -- | queue NS= 2 EW= 6 | pred NS=  3.6 EW=  0.3 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 2610s] J4 EW_green   green=10s | queue NS= 1 EW= 0 | pred NS=  1.7 EW=  1.2 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2640s] J1 EW_green   green=15s | queue NS= 1 EW= 0 | pred NS=  0.2 EW=  0.5 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2640s] J2 NS_green   green=15s | queue NS= 0 EW= 0 | pred NS=  1.5 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2640s] J3 EW_green   green=30s | queue NS= 4 EW= 0 | pred NS=  0.9 EW=  2.7 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2640s] J4 NS_green   green= 5s | queue NS= 1 EW= 1 | pred NS=  0.1 EW=  3.6 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2660s] J4 NS_green   green=25s | queue NS= 0 EW= 3 | pred NS=  0.2 EW=  0.4 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t= 2670s] J1 NS_green   green=10s | queue NS= 0 EW= 0 | pred NS=  0.3 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2670s] J2 EW_green   green=10s | queue NS= 3 EW= 0 | pred NS=  0.3 EW=  0.1 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t= 2670s] J3 NS_green   green=25s | queue NS= 0 EW= 7 | pred NS=  0.8 EW=  1.0 | req=SWITCH applied=SWITCH (opposing_demand_exceeds_threshold) | VALID
+[t= 2670s] J4 EW_green   green= 5s | queue NS= 0 EW= 0 | pred NS=  3.6 EW=  0.3 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2700s] J1 EW_green   green= 5s | queue NS= 0 EW= 0 | pred NS=  4.3 EW=  0.3 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2700s] J2 NS_green   green=25s | queue NS= 0 EW= 0 | pred NS=  0.1 EW=  0.2 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2700s] J3 EW_green   green=25s | queue NS= 1 EW= 1 | pred NS=  0.5 EW=  3.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2700s] J4 all_red_2  green= -- | queue NS= 3 EW= 1 | pred NS=  0.1 EW=  4.2 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 2720s] J4 NS_green   green=20s | queue NS= 0 EW= 4 | pred NS=  0.1 EW=  0.3 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t= 2730s] J1 all_red_2  green= -- | queue NS= 6 EW= 0 | pred NS=  0.5 EW=  3.6 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 2730s] J2 EW_green   green=20s | queue NS= 0 EW= 0 | pred NS=  0.0 EW=  0.2 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2730s] J3 NS_green   green=20s | queue NS= 0 EW= 2 | pred NS=  2.4 EW=  0.9 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2730s] J4 EW_green   green= 5s | queue NS= 0 EW= 0 | pred NS=  2.4 EW=  0.4 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2760s] J1 NS_green   green=30s | queue NS= 0 EW= 4 | pred NS=  4.5 EW=  0.3 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2760s] J2 NS_green   green=15s | queue NS= 0 EW= 2 | pred NS=  0.1 EW=  1.0 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t= 2760s] J3 EW_green   green=15s | queue NS= 2 EW= 3 | pred NS=  0.1 EW=  1.7 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2760s] J4 all_red_2  green= -- | queue NS= 2 EW= 1 | pred NS=  0.0 EW=  5.1 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 2770s] J4 NS_green   green=10s | queue NS= 0 EW= 3 | pred NS=  0.1 EW=  1.5 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t= 2790s] J1 EW_green   green=25s | queue NS= 4 EW= 0 | pred NS=  0.4 EW=  2.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2790s] J2 EW_green   green=25s | queue NS= 1 EW= 0 | pred NS=  0.2 EW=  1.2 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2790s] J3 NS_green   green=10s | queue NS= 0 EW= 3 | pred NS=  0.3 EW=  1.5 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2790s] J4 EW_green   green=15s | queue NS= 0 EW= 0 | pred NS=  0.3 EW=  0.3 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2800s] J3 NS_green   green=20s | queue NS= 0 EW= 4 | pred NS=  0.2 EW=  3.8 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t= 2820s] J1 NS_green   green=20s | queue NS= 0 EW= 2 | pred NS=  1.8 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2820s] J2 NS_green   green=20s | queue NS= 0 EW= 1 | pred NS=  0.1 EW=  0.3 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t= 2820s] J3 EW_green   green=15s | queue NS= 0 EW= 0 | pred NS=  0.2 EW=  1.9 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2820s] J4 NS_green   green=10s | queue NS= 0 EW= 2 | pred NS=  0.2 EW=  1.2 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2850s] J1 EW_green   green=15s | queue NS= 4 EW= 0 | pred NS=  0.3 EW=  0.7 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2850s] J2 EW_green   green=25s | queue NS= 1 EW= 0 | pred NS=  0.2 EW=  0.8 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2850s] J3 NS_green   green=10s | queue NS= 0 EW= 1 | pred NS=  0.7 EW=  1.5 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2850s] J4 EW_green   green= 5s | queue NS= 0 EW= 0 | pred NS=  1.0 EW=  0.4 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2880s] J1 NS_green   green=10s | queue NS= 0 EW= 1 | pred NS=  0.2 EW=  0.6 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2880s] J2 NS_green   green=20s | queue NS= 0 EW= 2 | pred NS=  1.3 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2880s] J3 EW_green   green= 5s | queue NS= 0 EW= 0 | pred NS=  1.5 EW=  0.5 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2880s] J4 all_red_2  green= -- | queue NS= 1 EW= 0 | pred NS=  0.0 EW=  7.8 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 2890s] J4 NS_green   green=10s | queue NS= 0 EW= 4 | pred NS=  0.1 EW=  0.4 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t= 2910s] J1 EW_green   green= 5s | queue NS= 0 EW= 1 | pred NS=  3.1 EW=  0.3 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2910s] J2 EW_green   green=15s | queue NS= 3 EW= 1 | pred NS=  0.9 EW=  1.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2910s] J3 all_red_2  green= -- | queue NS= 1 EW= 1 | pred NS=  0.0 EW=  6.7 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 2910s] J4 EW_green   green=15s | queue NS= 0 EW= 0 | pred NS=  0.1 EW=  1.8 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2940s] J1 all_red_2  green= -- | queue NS= 4 EW= 0 | pred NS=  0.1 EW=  5.1 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 2940s] J2 NS_green   green=10s | queue NS= 0 EW= 3 | pred NS=  0.4 EW=  0.8 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2940s] J3 NS_green   green=30s | queue NS= 0 EW= 6 | pred NS=  0.7 EW=  0.3 | req=SWITCH applied=HOLD   (natural_end_of_green) | VALID
+[t= 2940s] J4 NS_green   green=10s | queue NS= 0 EW= 3 | pred NS=  0.3 EW=  1.4 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2950s] J2 NS_green   green=20s | queue NS= 0 EW= 5 | pred NS=  0.2 EW=  0.9 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t= 2970s] J1 NS_green   green=30s | queue NS= 0 EW= 5 | pred NS=  3.7 EW=  0.3 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2970s] J2 EW_green   green=15s | queue NS= 0 EW= 3 | pred NS=  0.2 EW=  2.3 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2970s] J3 EW_green   green=25s | queue NS= 0 EW= 0 | pred NS=  0.0 EW=  1.3 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2970s] J4 EW_green   green= 5s | queue NS= 0 EW= 0 | pred NS=  1.0 EW=  0.2 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 2990s] J3 NS_green   green=10s | queue NS= 0 EW= 2 | pred NS=  0.1 EW=  0.2 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t= 3000s] J1 EW_green   green=25s | queue NS= 3 EW= 0 | pred NS=  0.1 EW=  3.3 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3000s] J2 NS_green   green=10s | queue NS= 0 EW= 3 | pred NS=  0.3 EW=  2.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3000s] J3 EW_green   green= 5s | queue NS= 0 EW= 0 | pred NS=  1.1 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3000s] J4 all_red_2  green= -- | queue NS= 2 EW= 0 | pred NS=  0.1 EW=  1.5 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 3010s] J2 NS_green   green=20s | queue NS= 0 EW= 6 | pred NS=  0.1 EW=  1.0 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t= 3010s] J4 NS_green   green=10s | queue NS= 0 EW= 1 | pred NS=  0.1 EW=  0.0 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t= 3030s] J1 NS_green   green=20s | queue NS= 0 EW= 5 | pred NS=  1.1 EW=  0.6 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3030s] J2 EW_green   green=15s | queue NS= 0 EW= 1 | pred NS=  0.6 EW=  2.2 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3030s] J3 all_red_2  green= -- | queue NS= 1 EW= 0 | pred NS=  0.0 EW=  2.6 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 3030s] J4 EW_green   green=15s | queue NS= 0 EW= 0 | pred NS=  0.5 EW=  1.3 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3040s] J3 NS_green   green=10s | queue NS= 0 EW= 2 | pred NS=  0.1 EW=  0.5 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t= 3060s] J1 EW_green   green=15s | queue NS= 0 EW= 0 | pred NS=  0.2 EW=  1.9 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3060s] J2 NS_green   green=10s | queue NS= 0 EW= 2 | pred NS=  0.2 EW=  1.2 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3060s] J3 EW_green   green=15s | queue NS= 0 EW= 0 | pred NS=  0.6 EW=  0.5 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3060s] J4 NS_green   green=10s | queue NS= 0 EW= 2 | pred NS=  0.5 EW=  0.7 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3070s] J2 NS_green   green=20s | queue NS= 0 EW= 3 | pred NS=  0.1 EW=  0.9 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t= 3090s] J1 NS_green   green=10s | queue NS= 0 EW= 3 | pred NS=  0.2 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3090s] J2 EW_green   green=15s | queue NS= 0 EW= 1 | pred NS=  0.1 EW=  1.7 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3090s] J3 NS_green   green=10s | queue NS= 0 EW= 1 | pred NS=  1.2 EW=  0.7 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3090s] J4 EW_green   green= 5s | queue NS= 0 EW= 0 | pred NS=  0.4 EW=  0.5 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3120s] J1 EW_green   green= 5s | queue NS= 0 EW= 0 | pred NS=  3.8 EW=  0.8 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3120s] J2 NS_green   green=10s | queue NS= 0 EW= 3 | pred NS=  0.3 EW=  1.0 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3120s] J3 EW_green   green= 5s | queue NS= 1 EW= 1 | pred NS=  3.1 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3120s] J4 all_red_2  green= -- | queue NS= 1 EW= 1 | pred NS=  0.0 EW=  5.9 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 3130s] J4 NS_green   green=10s | queue NS= 0 EW= 3 | pred NS=  0.1 EW=  0.1 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t= 3140s] J3 EW_green   green=25s | queue NS= 2 EW= 0 | pred NS=  0.7 EW=  0.2 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t= 3150s] J1 all_red_2  green= -- | queue NS= 3 EW= 0 | pred NS=  0.5 EW=  1.5 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 3150s] J2 EW_green   green= 5s | queue NS= 0 EW= 0 | pred NS=  2.0 EW=  0.4 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3150s] J3 NS_green   green= 5s | queue NS= 0 EW= 0 | pred NS=  0.1 EW=  2.5 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3150s] J4 EW_green   green=15s | queue NS= 0 EW= 0 | pred NS=  0.1 EW=  1.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3170s] J3 NS_green   green=25s | queue NS= 0 EW= 1 | pred NS=  0.2 EW=  0.5 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t= 3180s] J1 NS_green   green=30s | queue NS= 0 EW= 2 | pred NS=  0.4 EW=  0.1 | req=SWITCH applied=HOLD   (natural_end_of_green) | VALID
+[t= 3180s] J2 all_red_2  green= -- | queue NS= 2 EW= 0 | pred NS=  0.2 EW=  4.6 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 3180s] J3 EW_green   green= 5s | queue NS= 0 EW= 0 | pred NS=  1.2 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3180s] J4 NS_green   green=10s | queue NS= 0 EW= 2 | pred NS=  0.2 EW=  0.9 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3200s] J2 NS_green   green=20s | queue NS= 0 EW= 4 | pred NS=  0.1 EW=  1.0 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t= 3210s] J1 EW_green   green=25s | queue NS= 0 EW= 0 | pred NS=  0.0 EW=  2.4 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3210s] J2 EW_green   green= 5s | queue NS= 0 EW= 0 | pred NS=  1.2 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3210s] J3 all_red_2  green= -- | queue NS= 1 EW= 0 | pred NS=  0.2 EW=  3.3 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 3210s] J4 EW_green   green= 5s | queue NS= 1 EW= 0 | pred NS=  1.6 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3220s] J4 EW_green   green=15s | queue NS= 2 EW= 0 | pred NS=  0.1 EW=  0.2 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t= 3230s] J3 NS_green   green=20s | queue NS= 0 EW= 3 | pred NS=  0.1 EW=  0.3 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t= 3240s] J1 NS_green   green=20s | queue NS= 0 EW= 5 | pred NS=  0.7 EW=  0.5 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3240s] J2 all_red_2  green= -- | queue NS= 2 EW= 0 | pred NS=  0.1 EW=  1.5 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 3240s] J3 EW_green   green= 5s | queue NS= 0 EW= 0 | pred NS=  0.3 EW=  0.3 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3240s] J4 NS_green   green=15s | queue NS= 0 EW= 0 | pred NS=  0.1 EW=  1.0 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3250s] J2 NS_green   green=10s | queue NS= 0 EW= 1 | pred NS=  0.1 EW=  0.5 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t= 3250s] J4 NS_green   green=25s | queue NS= 0 EW= 1 | pred NS=  0.1 EW=  0.1 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t= 3270s] J1 EW_green   green=15s | queue NS= 0 EW= 0 | pred NS=  0.1 EW=  1.6 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3270s] J2 EW_green   green=15s | queue NS= 0 EW= 0 | pred NS=  0.3 EW=  0.6 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3270s] J3 all_red_2  green= -- | queue NS= 0 EW= 0 | pred NS=  0.0 EW=  3.2 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 3270s] J4 EW_green   green=15s | queue NS= 0 EW= 0 | pred NS=  0.0 EW=  0.8 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3300s] J1 NS_green   green=10s | queue NS= 0 EW= 1 | pred NS=  0.2 EW=  0.9 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3300s] J2 NS_green   green=10s | queue NS= 0 EW= 1 | pred NS=  0.7 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3300s] J3 NS_green   green=30s | queue NS= 0 EW= 4 | pred NS=  0.9 EW=  0.3 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3300s] J4 NS_green   green=10s | queue NS= 0 EW= 0 | pred NS=  0.3 EW=  0.7 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3330s] J1 EW_green   green= 5s | queue NS= 1 EW= 1 | pred NS=  1.6 EW=  0.4 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3330s] J2 EW_green   green= 5s | queue NS= 1 EW= 0 | pred NS=  1.1 EW=  0.3 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3330s] J3 EW_green   green=25s | queue NS= 2 EW= 0 | pred NS=  0.3 EW=  1.2 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3330s] J4 EW_green   green= 5s | queue NS= 0 EW= 0 | pred NS=  1.0 EW=  0.4 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3360s] J1 all_red_2  green= -- | queue NS= 2 EW= 0 | pred NS=  0.1 EW=  1.2 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 3360s] J2 all_red_2  green= -- | queue NS= 3 EW= 1 | pred NS=  0.1 EW=  3.1 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 3360s] J3 NS_green   green=20s | queue NS= 0 EW= 1 | pred NS=  0.9 EW=  0.3 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3360s] J4 all_red_2  green= -- | queue NS= 2 EW= 0 | pred NS=  0.1 EW=  3.3 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 3390s] J1 NS_green   green=30s | queue NS= 0 EW= 2 | pred NS=  0.7 EW=  0.2 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3390s] J2 NS_green   green=30s | queue NS= 0 EW= 4 | pred NS=  0.2 EW=  0.2 | req=SWITCH applied=HOLD   (natural_end_of_green) | VALID
+[t= 3390s] J3 EW_green   green=15s | queue NS= 0 EW= 0 | pred NS=  0.1 EW=  1.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3390s] J4 NS_green   green=30s | queue NS= 0 EW= 3 | pred NS=  0.2 EW=  0.1 | req=SWITCH applied=HOLD   (natural_end_of_green) | VALID
+[t= 3420s] J1 EW_green   green=25s | queue NS= 2 EW= 0 | pred NS=  0.2 EW=  0.7 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3420s] J2 EW_green   green=25s | queue NS= 0 EW= 0 | pred NS=  0.0 EW=  1.9 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3420s] J3 NS_green   green=10s | queue NS= 0 EW= 0 | pred NS=  0.8 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3420s] J4 EW_green   green=25s | queue NS= 0 EW= 0 | pred NS=  0.1 EW=  0.7 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3450s] J1 NS_green   green=20s | queue NS= 0 EW= 1 | pred NS=  1.7 EW=  0.3 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3450s] J2 NS_green   green=20s | queue NS= 0 EW= 1 | pred NS=  0.9 EW=  0.2 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3450s] J3 EW_green   green= 5s | queue NS= 0 EW= 0 | pred NS=  1.3 EW=  0.3 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3450s] J4 NS_green   green=20s | queue NS= 0 EW= 1 | pred NS=  0.1 EW=  0.1 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t= 3480s] J1 EW_green   green=15s | queue NS= 2 EW= 0 | pred NS=  0.1 EW=  0.6 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3480s] J2 EW_green   green=15s | queue NS= 2 EW= 0 | pred NS=  0.3 EW=  2.6 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3480s] J3 all_red_2  green= -- | queue NS= 1 EW= 0 | pred NS=  0.2 EW=  2.5 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 3480s] J4 EW_green   green=25s | queue NS= 0 EW= 0 | pred NS=  0.5 EW=  1.7 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3510s] J1 NS_green   green=10s | queue NS= 0 EW= 1 | pred NS=  0.2 EW=  0.2 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t= 3510s] J2 NS_green   green=10s | queue NS= 0 EW= 1 | pred NS=  0.6 EW=  0.3 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3510s] J3 NS_green   green=30s | queue NS= 0 EW= 2 | pred NS=  0.6 EW=  0.8 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3510s] J4 NS_green   green=20s | queue NS= 0 EW= 2 | pred NS=  1.3 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3540s] J1 EW_green   green=25s | queue NS= 0 EW= 0 | pred NS=  1.4 EW=  0.7 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3540s] J2 EW_green   green= 5s | queue NS= 0 EW= 0 | pred NS=  2.7 EW=  0.0 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3540s] J3 EW_green   green=25s | queue NS= 1 EW= 0 | pred NS=  0.1 EW=  2.5 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3540s] J4 EW_green   green=15s | queue NS= 2 EW= 0 | pred NS=  0.2 EW=  3.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3570s] J1 NS_green   green=20s | queue NS= 0 EW= 2 | pred NS=  0.4 EW=  0.5 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3570s] J2 all_red_2  green= -- | queue NS= 3 EW= 1 | pred NS=  0.1 EW=  5.7 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 3570s] J3 NS_green   green=20s | queue NS= 0 EW= 3 | pred NS=  0.4 EW=  0.5 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3570s] J4 NS_green   green=10s | queue NS= 0 EW= 3 | pred NS=  0.2 EW=  0.2 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3580s] J4 NS_green   green=20s | queue NS= 0 EW= 4 | pred NS=  0.3 EW=  0.4 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t= 3600s] J1 EW_green   green=15s | queue NS= 1 EW= 0 | pred NS=  1.1 EW=  0.6 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3600s] J2 NS_green   green=30s | queue NS= 0 EW= 6 | pred NS=  3.3 EW=  0.6 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3600s] J3 EW_green   green=15s | queue NS= 2 EW= 1 | pred NS=  0.1 EW=  2.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3600s] J4 EW_green   green=15s | queue NS= 0 EW= 0 | pred NS=  0.1 EW=  0.6 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3630s] J1 NS_green   green=10s | queue NS= 0 EW= 0 | pred NS=  0.3 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3630s] J2 EW_green   green=25s | queue NS= 3 EW= 0 | pred NS=  0.1 EW=  0.3 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t= 3630s] J3 NS_green   green=10s | queue NS= 0 EW= 0 | pred NS=  0.8 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3630s] J4 NS_green   green=10s | queue NS= 0 EW= 1 | pred NS=  0.6 EW=  1.0 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3640s] J1 NS_green   green=20s | queue NS= 0 EW= 1 | pred NS=  0.2 EW=  0.0 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t= 3660s] J1 EW_green   green=15s | queue NS= 0 EW= 0 | pred NS=  0.5 EW=  0.2 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3660s] J2 NS_green   green=25s | queue NS= 0 EW= 1 | pred NS=  1.2 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3660s] J3 EW_green   green= 5s | queue NS= 2 EW= 0 | pred NS=  2.1 EW=  0.0 | req=SWITCH applied=HOLD   (min_green) | VALID
+[t= 3660s] J4 EW_green   green= 5s | queue NS= 1 EW= 0 | pred NS=  1.2 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3670s] J3 EW_green   green=15s | queue NS= 2 EW= 0 | pred NS=  0.1 EW=  0.1 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t= 3670s] J4 EW_green   green=15s | queue NS= 1 EW= 0 | pred NS=  0.2 EW=  0.2 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t= 3690s] J1 NS_green   green=10s | queue NS= 0 EW= 0 | pred NS=  0.1 EW=  0.0 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3690s] J2 EW_green   green=20s | queue NS= 2 EW= 0 | pred NS=  0.1 EW=  0.1 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t= 3690s] J3 NS_green   green=15s | queue NS= 0 EW= 0 | pred NS=  0.1 EW=  0.0 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3690s] J4 NS_green   green=15s | queue NS= 0 EW= 0 | pred NS=  0.1 EW=  0.2 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3720s] J1 EW_green   green= 5s | queue NS= 0 EW= 0 | pred NS=  0.3 EW=  0.0 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3720s] J2 NS_green   green=25s | queue NS= 0 EW= 0 | pred NS=  0.1 EW=  0.0 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3720s] J3 EW_green   green=10s | queue NS= 0 EW= 0 | pred NS=  0.0 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3720s] J4 EW_green   green=10s | queue NS= 0 EW= 0 | pred NS=  0.0 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3750s] J1 all_red_2  green= -- | queue NS= 0 EW= 0 | pred NS=  0.0 EW=  0.3 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 3750s] J2 EW_green   green=20s | queue NS= 0 EW= 0 | pred NS=  0.0 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3750s] J3 NS_green   green= 5s | queue NS= 0 EW= 0 | pred NS=  0.0 EW=  0.3 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3750s] J4 NS_green   green= 5s | queue NS= 0 EW= 0 | pred NS=  0.0 EW=  0.3 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3780s] J1 NS_green   green=30s | queue NS= 0 EW= 0 | pred NS=  0.1 EW=  0.0 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3780s] J2 NS_green   green=15s | queue NS= 0 EW= 0 | pred NS=  0.1 EW=  0.0 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3780s] J3 all_red_1  green= -- | queue NS= 0 EW= 0 | pred NS=  0.3 EW=  0.0 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 3780s] J4 all_red_1  green= -- | queue NS= 0 EW= 0 | pred NS=  0.3 EW=  0.0 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 3810s] J1 EW_green   green=25s | queue NS= 0 EW= 0 | pred NS=  0.0 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3810s] J2 EW_green   green=10s | queue NS= 0 EW= 0 | pred NS=  0.0 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3810s] J3 EW_green   green=30s | queue NS= 0 EW= 0 | pred NS=  0.0 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3810s] J4 EW_green   green=30s | queue NS= 0 EW= 0 | pred NS=  0.0 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3840s] J1 NS_green   green=20s | queue NS= 0 EW= 0 | pred NS=  0.1 EW=  0.0 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3840s] J2 NS_green   green= 5s | queue NS= 0 EW= 0 | pred NS=  0.0 EW=  0.3 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3840s] J3 NS_green   green=25s | queue NS= 0 EW= 0 | pred NS=  0.1 EW=  0.0 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3840s] J4 NS_green   green=25s | queue NS= 0 EW= 0 | pred NS=  0.1 EW=  0.0 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3870s] J1 EW_green   green=15s | queue NS= 0 EW= 0 | pred NS=  0.0 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3870s] J2 all_red_1  green= -- | queue NS= 0 EW= 0 | pred NS=  0.2 EW=  0.0 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 3870s] J3 EW_green   green=20s | queue NS= 0 EW= 0 | pred NS=  0.0 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3870s] J4 EW_green   green=20s | queue NS= 0 EW= 0 | pred NS=  0.0 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3900s] J1 NS_green   green=10s | queue NS= 0 EW= 0 | pred NS=  0.1 EW=  0.0 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3900s] J2 EW_green   green=30s | queue NS= 0 EW= 0 | pred NS=  0.0 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3900s] J3 NS_green   green=15s | queue NS= 0 EW= 0 | pred NS=  0.1 EW=  0.0 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3900s] J4 NS_green   green=15s | queue NS= 0 EW= 0 | pred NS=  0.1 EW=  0.0 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3930s] J1 EW_green   green= 5s | queue NS= 0 EW= 0 | pred NS=  0.3 EW=  0.0 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3930s] J2 NS_green   green=25s | queue NS= 0 EW= 0 | pred NS=  0.1 EW=  0.0 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3930s] J3 EW_green   green=10s | queue NS= 0 EW= 0 | pred NS=  0.0 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3930s] J4 EW_green   green=10s | queue NS= 0 EW= 0 | pred NS=  0.0 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3960s] J1 all_red_2  green= -- | queue NS= 0 EW= 0 | pred NS=  0.0 EW=  0.2 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 3960s] J2 EW_green   green=20s | queue NS= 0 EW= 0 | pred NS=  0.0 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3960s] J3 NS_green   green= 5s | queue NS= 0 EW= 0 | pred NS=  0.0 EW=  0.3 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3960s] J4 NS_green   green= 5s | queue NS= 0 EW= 0 | pred NS=  0.0 EW=  0.3 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3990s] J1 NS_green   green=30s | queue NS= 0 EW= 0 | pred NS=  0.1 EW=  0.0 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3990s] J2 NS_green   green=15s | queue NS= 0 EW= 0 | pred NS=  0.1 EW=  0.0 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 3990s] J3 all_red_1  green= -- | queue NS= 0 EW= 0 | pred NS=  0.2 EW=  0.0 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 3990s] J4 all_red_1  green= -- | queue NS= 0 EW= 0 | pred NS=  0.2 EW=  0.0 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 4020s] J1 EW_green   green=25s | queue NS= 0 EW= 0 | pred NS=  0.0 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 4020s] J2 EW_green   green=10s | queue NS= 0 EW= 0 | pred NS=  0.0 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 4020s] J3 EW_green   green=30s | queue NS= 0 EW= 0 | pred NS=  0.0 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 4020s] J4 EW_green   green=30s | queue NS= 0 EW= 0 | pred NS=  0.0 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 4050s] J1 NS_green   green=20s | queue NS= 0 EW= 0 | pred NS=  0.1 EW=  0.0 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 4050s] J2 NS_green   green= 5s | queue NS= 0 EW= 0 | pred NS=  0.0 EW=  0.3 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 4050s] J3 NS_green   green=25s | queue NS= 0 EW= 0 | pred NS=  0.1 EW=  0.0 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 4050s] J4 NS_green   green=25s | queue NS= 0 EW= 0 | pred NS=  0.1 EW=  0.0 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 4080s] J1 EW_green   green=15s | queue NS= 0 EW= 0 | pred NS=  0.0 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 4080s] J2 all_red_1  green= -- | queue NS= 0 EW= 0 | pred NS=  0.2 EW=  0.0 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 4080s] J3 EW_green   green=20s | queue NS= 0 EW= 0 | pred NS=  0.0 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 4080s] J4 EW_green   green=20s | queue NS= 0 EW= 0 | pred NS=  0.0 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 4110s] J1 NS_green   green=10s | queue NS= 0 EW= 0 | pred NS=  0.1 EW=  0.0 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 4110s] J2 EW_green   green=30s | queue NS= 0 EW= 0 | pred NS=  0.0 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 4110s] J3 NS_green   green=15s | queue NS= 0 EW= 0 | pred NS=  0.1 EW=  0.0 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 4110s] J4 NS_green   green=15s | queue NS= 0 EW= 0 | pred NS=  0.1 EW=  0.0 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 4140s] J1 EW_green   green= 5s | queue NS= 0 EW= 0 | pred NS=  0.3 EW=  0.0 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 4140s] J2 NS_green   green=25s | queue NS= 0 EW= 0 | pred NS=  0.1 EW=  0.0 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 4140s] J3 EW_green   green=10s | queue NS= 0 EW= 0 | pred NS=  0.0 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 4140s] J4 EW_green   green=10s | queue NS= 0 EW= 0 | pred NS=  0.0 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 4170s] J1 all_red_2  green= -- | queue NS= 0 EW= 0 | pred NS=  0.0 EW=  0.2 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 4170s] J2 EW_green   green=20s | queue NS= 0 EW= 0 | pred NS=  0.0 EW=  0.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 4170s] J3 NS_green   green= 5s | queue NS= 0 EW= 0 | pred NS=  0.0 EW=  0.3 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 4170s] J4 NS_green   green= 5s | queue NS= 0 EW= 0 | pred NS=  0.0 EW=  0.3 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 4200s] J1 NS_green   green=30s | queue NS= 0 EW= 0 | pred NS=  0.1 EW=  0.0 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 4200s] J2 NS_green   green=15s | queue NS= 0 EW= 0 | pred NS=  0.1 EW=  0.0 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 4200s] J3 all_red_1  green= -- | queue NS= 0 EW= 0 | pred NS=  0.2 EW=  0.0 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 4200s] J4 all_red_1  green= -- | queue NS= 0 EW= 0 | pred NS=  0.2 EW=  0.0 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+summary: trips_completed=1237, mean_waiting_time_s=23.9062, mean_time_loss_s=39.529, mean_lane_queue_veh=0.4186, max_lane_queue_veh=8, teleports=0, collisions=0, switches_applied=86, forecast_valid_pct_after_warmup=100.0, reactive_fallback_pct=2.62, wall_clock_s=165.0

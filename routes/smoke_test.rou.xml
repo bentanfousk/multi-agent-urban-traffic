@@ -1,0 +1,149 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<routes>
+    <!-- UT-01 Step 2.5 smoke test only. 24 routes x 5 waves, wave period 60 s. Vehicle type uses SUMO passenger defaults. -->
+    <vType id="smoke_passenger" vClass="passenger" />
+    <route id="r00" edges="E1_to_J2 J2_to_J1 J1_to_J3 J3_to_J4 J4_to_E2" />
+    <route id="r01" edges="E1_to_J2 J2_to_J4 J4_to_J3 J3_to_J1 J1_to_N1" />
+    <route id="r02" edges="E1_to_J2 J2_to_N2" />
+    <route id="r03" edges="E2_to_J4 J4_to_J2 J2_to_E1" />
+    <route id="r04" edges="E2_to_J4 J4_to_J3 J3_to_S1" />
+    <route id="r05" edges="E2_to_J4 J4_to_S2" />
+    <route id="r06" edges="N1_to_J1 J1_to_J2 J2_to_E1" />
+    <route id="r07" edges="N1_to_J1 J1_to_J3 J3_to_S1" />
+    <route id="r08" edges="N1_to_J1 J1_to_W1" />
+    <route id="r09" edges="N2_to_J2 J2_to_E1" />
+    <route id="r10" edges="N2_to_J2 J2_to_J1 J1_to_W1" />
+    <route id="r11" edges="N2_to_J2 J2_to_J4 J4_to_S2" />
+    <route id="r12" edges="S1_to_J3 J3_to_J1 J1_to_J2 J2_to_J4 J4_to_E2" />
+    <route id="r13" edges="S1_to_J3 J3_to_J4 J4_to_J2 J2_to_J1 J1_to_N1" />
+    <route id="r14" edges="S1_to_J3 J3_to_W2" />
+    <route id="r15" edges="S2_to_J4 J4_to_E2" />
+    <route id="r16" edges="S2_to_J4 J4_to_J2 J2_to_N2" />
+    <route id="r17" edges="S2_to_J4 J4_to_J3 J3_to_W2" />
+    <route id="r18" edges="W1_to_J1 J1_to_J2 J2_to_N2" />
+    <route id="r19" edges="W1_to_J1 J1_to_J3 J3_to_W2" />
+    <route id="r20" edges="W1_to_J1 J1_to_N1" />
+    <route id="r21" edges="W2_to_J3 J3_to_J1 J1_to_W1" />
+    <route id="r22" edges="W2_to_J3 J3_to_J4 J4_to_S2" />
+    <route id="r23" edges="W2_to_J3 J3_to_S1" />
+    <vehicle id="smoke_r00_0" type="smoke_passenger" route="r00" depart="0.00" />
+    <vehicle id="smoke_r01_0" type="smoke_passenger" route="r01" depart="2.00" />
+    <vehicle id="smoke_r02_0" type="smoke_passenger" route="r02" depart="5.00" />
+    <vehicle id="smoke_r03_0" type="smoke_passenger" route="r03" depart="7.00" />
+    <vehicle id="smoke_r04_0" type="smoke_passenger" route="r04" depart="10.00" />
+    <vehicle id="smoke_r05_0" type="smoke_passenger" route="r05" depart="12.00" />
+    <vehicle id="smoke_r06_0" type="smoke_passenger" route="r06" depart="15.00" />
+    <vehicle id="smoke_r07_0" type="smoke_passenger" route="r07" depart="17.00" />
+    <vehicle id="smoke_r08_0" type="smoke_passenger" route="r08" depart="20.00" />
+    <vehicle id="smoke_r09_0" type="smoke_passenger" route="r09" depart="22.00" />
+    <vehicle id="smoke_r10_0" type="smoke_passenger" route="r10" depart="25.00" />
+    <vehicle id="smoke_r11_0" type="smoke_passenger" route="r11" depart="27.00" />
+    <vehicle id="smoke_r12_0" type="smoke_passenger" route="r12" depart="30.00" />
+    <vehicle id="smoke_r13_0" type="smoke_passenger" route="r13" depart="32.00" />
+    <vehicle id="smoke_r14_0" type="smoke_passenger" route="r14" depart="35.00" />
+    <vehicle id="smoke_r15_0" type="smoke_passenger" route="r15" depart="37.00" />
+    <vehicle id="smoke_r16_0" type="smoke_passenger" route="r16" depart="40.00" />
+    <vehicle id="smoke_r17_0" type="smoke_passenger" route="r17" depart="42.00" />
+    <vehicle id="smoke_r18_0" type="smoke_passenger" route="r18" depart="45.00" />
+    <vehicle id="smoke_r19_0" type="smoke_passenger" route="r19" depart="47.00" />
+    <vehicle id="smoke_r20_0" type="smoke_passenger" route="r20" depart="50.00" />
+    <vehicle id="smoke_r21_0" type="smoke_passenger" route="r21" depart="52.00" />
+    <vehicle id="smoke_r22_0" type="smoke_passenger" route="r22" depart="55.00" />
+    <vehicle id="smoke_r23_0" type="smoke_passenger" route="r23" depart="57.00" />
+    <vehicle id="smoke_r00_1" type="smoke_passenger" route="r00" depart="60.00" />
+    <vehicle id="smoke_r01_1" type="smoke_passenger" route="r01" depart="62.00" />
+    <vehicle id="smoke_r02_1" type="smoke_passenger" route="r02" depart="65.00" />
+    <vehicle id="smoke_r03_1" type="smoke_passenger" route="r03" depart="67.00" />
+    <vehicle id="smoke_r04_1" type="smoke_passenger" route="r04" depart="70.00" />
+    <vehicle id="smoke_r05_1" type="smoke_passenger" route="r05" depart="72.00" />
+    <vehicle id="smoke_r06_1" type="smoke_passenger" route="r06" depart="75.00" />
+    <vehicle id="smoke_r07_1" type="smoke_passenger" route="r07" depart="77.00" />
+    <vehicle id="smoke_r08_1" type="smoke_passenger" route="r08" depart="80.00" />
+    <vehicle id="smoke_r09_1" type="smoke_passenger" route="r09" depart="82.00" />
+    <vehicle id="smoke_r10_1" type="smoke_passenger" route="r10" depart="85.00" />
+    <vehicle id="smoke_r11_1" type="smoke_passenger" route="r11" depart="87.00" />
+    <vehicle id="smoke_r12_1" type="smoke_passenger" route="r12" depart="90.00" />
+    <vehicle id="smoke_r13_1" type="smoke_passenger" route="r13" depart="92.00" />
+    <vehicle id="smoke_r14_1" type="smoke_passenger" route="r14" depart="95.00" />
+    <vehicle id="smoke_r15_1" type="smoke_passenger" route="r15" depart="97.00" />
+    <vehicle id="smoke_r16_1" type="smoke_passenger" route="r16" depart="100.00" />
+    <vehicle id="smoke_r17_1" type="smoke_passenger" route="r17" depart="102.00" />
+    <vehicle id="smoke_r18_1" type="smoke_passenger" route="r18" depart="105.00" />
+    <vehicle id="smoke_r19_1" type="smoke_passenger" route="r19" depart="107.00" />
+    <vehicle id="smoke_r20_1" type="smoke_passenger" route="r20" depart="110.00" />
+    <vehicle id="smoke_r21_1" type="smoke_passenger" route="r21" depart="112.00" />
+    <vehicle id="smoke_r22_1" type="smoke_passenger" route="r22" depart="115.00" />
+    <vehicle id="smoke_r23_1" type="smoke_passenger" route="r23" depart="117.00" />
+    <vehicle id="smoke_r00_2" type="smoke_passenger" route="r00" depart="120.00" />
+    <vehicle id="smoke_r01_2" type="smoke_passenger" route="r01" depart="122.00" />
+    <vehicle id="smoke_r02_2" type="smoke_passenger" route="r02" depart="125.00" />
+    <vehicle id="smoke_r03_2" type="smoke_passenger" route="r03" depart="127.00" />
+    <vehicle id="smoke_r04_2" type="smoke_passenger" route="r04" depart="130.00" />
+    <vehicle id="smoke_r05_2" type="smoke_passenger" route="r05" depart="132.00" />
+    <vehicle id="smoke_r06_2" type="smoke_passenger" route="r06" depart="135.00" />
+    <vehicle id="smoke_r07_2" type="smoke_passenger" route="r07" depart="137.00" />
+    <vehicle id="smoke_r08_2" type="smoke_passenger" route="r08" depart="140.00" />
+    <vehicle id="smoke_r09_2" type="smoke_passenger" route="r09" depart="142.00" />
+    <vehicle id="smoke_r10_2" type="smoke_passenger" route="r10" depart="145.00" />
+    <vehicle id="smoke_r11_2" type="smoke_passenger" route="r11" depart="147.00" />
+    <vehicle id="smoke_r12_2" type="smoke_passenger" route="r12" depart="150.00" />
+    <vehicle id="smoke_r13_2" type="smoke_passenger" route="r13" depart="152.00" />
+    <vehicle id="smoke_r14_2" type="smoke_passenger" route="r14" depart="155.00" />
+    <vehicle id="smoke_r15_2" type="smoke_passenger" route="r15" depart="157.00" />
+    <vehicle id="smoke_r16_2" type="smoke_passenger" route="r16" depart="160.00" />
+    <vehicle id="smoke_r17_2" type="smoke_passenger" route="r17" depart="162.00" />
+    <vehicle id="smoke_r18_2" type="smoke_passenger" route="r18" depart="165.00" />
+    <vehicle id="smoke_r19_2" type="smoke_passenger" route="r19" depart="167.00" />
+    <vehicle id="smoke_r20_2" type="smoke_passenger" route="r20" depart="170.00" />
+    <vehicle id="smoke_r21_2" type="smoke_passenger" route="r21" depart="172.00" />
+    <vehicle id="smoke_r22_2" type="smoke_passenger" route="r22" depart="175.00" />
+    <vehicle id="smoke_r23_2" type="smoke_passenger" route="r23" depart="177.00" />
+    <vehicle id="smoke_r00_3" type="smoke_passenger" route="r00" depart="180.00" />
+    <vehicle id="smoke_r01_3" type="smoke_passenger" route="r01" depart="182.00" />
+    <vehicle id="smoke_r02_3" type="smoke_passenger" route="r02" depart="185.00" />
+    <vehicle id="smoke_r03_3" type="smoke_passenger" route="r03" depart="187.00" />
+    <vehicle id="smoke_r04_3" type="smoke_passenger" route="r04" depart="190.00" />
+    <vehicle id="smoke_r05_3" type="smoke_passenger" route="r05" depart="192.00" />
+    <vehicle id="smoke_r06_3" type="smoke_passenger" route="r06" depart="195.00" />
+    <vehicle id="smoke_r07_3" type="smoke_passenger" route="r07" depart="197.00" />
+    <vehicle id="smoke_r08_3" type="smoke_passenger" route="r08" depart="200.00" />
+    <vehicle id="smoke_r09_3" type="smoke_passenger" route="r09" depart="202.00" />
+    <vehicle id="smoke_r10_3" type="smoke_passenger" route="r10" depart="205.00" />
+    <vehicle id="smoke_r11_3" type="smoke_passenger" route="r11" depart="207.00" />
+    <vehicle id="smoke_r12_3" type="smoke_passenger" route="r12" depart="210.00" />
+    <vehicle id="smoke_r13_3" type="smoke_passenger" route="r13" depart="212.00" />
+    <vehicle id="smoke_r14_3" type="smoke_passenger" route="r14" depart="215.00" />
+    <vehicle id="smoke_r15_3" type="smoke_passenger" route="r15" depart="217.00" />
+    <vehicle id="smoke_r16_3" type="smoke_passenger" route="r16" depart="220.00" />
+    <vehicle id="smoke_r17_3" type="smoke_passenger" route="r17" depart="222.00" />
+    <vehicle id="smoke_r18_3" type="smoke_passenger" route="r18" depart="225.00" />
+    <vehicle id="smoke_r19_3" type="smoke_passenger" route="r19" depart="227.00" />
+    <vehicle id="smoke_r20_3" type="smoke_passenger" route="r20" depart="230.00" />
+    <vehicle id="smoke_r21_3" type="smoke_passenger" route="r21" depart="232.00" />
+    <vehicle id="smoke_r22_3" type="smoke_passenger" route="r22" depart="235.00" />
+    <vehicle id="smoke_r23_3" type="smoke_passenger" route="r23" depart="237.00" />
+    <vehicle id="smoke_r00_4" type="smoke_passenger" route="r00" depart="240.00" />
+    <vehicle id="smoke_r01_4" type="smoke_passenger" route="r01" depart="242.00" />
+    <vehicle id="smoke_r02_4" type="smoke_passenger" route="r02" depart="245.00" />
+    <vehicle id="smoke_r03_4" type="smoke_passenger" route="r03" depart="247.00" />
+    <vehicle id="smoke_r04_4" type="smoke_passenger" route="r04" depart="250.00" />
+    <vehicle id="smoke_r05_4" type="smoke_passenger" route="r05" depart="252.00" />
+    <vehicle id="smoke_r06_4" type="smoke_passenger" route="r06" depart="255.00" />
+    <vehicle id="smoke_r07_4" type="smoke_passenger" route="r07" depart="257.00" />
+    <vehicle id="smoke_r08_4" type="smoke_passenger" route="r08" depart="260.00" />
+    <vehicle id="smoke_r09_4" type="smoke_passenger" route="r09" depart="262.00" />
+    <vehicle id="smoke_r10_4" type="smoke_passenger" route="r10" depart="265.00" />
+    <vehicle id="smoke_r11_4" type="smoke_passenger" route="r11" depart="267.00" />
+    <vehicle id="smoke_r12_4" type="smoke_passenger" route="r12" depart="270.00" />
+    <vehicle id="smoke_r13_4" type="smoke_passenger" route="r13" depart="272.00" />
+    <vehicle id="smoke_r14_4" type="smoke_passenger" route="r14" depart="275.00" />
+    <vehicle id="smoke_r15_4" type="smoke_passenger" route="r15" depart="277.00" />
+    <vehicle id="smoke_r16_4" type="smoke_passenger" route="r16" depart="280.00" />
+    <vehicle id="smoke_r17_4" type="smoke_passenger" route="r17" depart="282.00" />
+    <vehicle id="smoke_r18_4" type="smoke_passenger" route="r18" depart="285.00" />
+    <vehicle id="smoke_r19_4" type="smoke_passenger" route="r19" depart="287.00" />
+    <vehicle id="smoke_r20_4" type="smoke_passenger" route="r20" depart="290.00" />
+    <vehicle id="smoke_r21_4" type="smoke_passenger" route="r21" depart="292.00" />
+    <vehicle id="smoke_r22_4" type="smoke_passenger" route="r22" depart="295.00" />
+    <vehicle id="smoke_r23_4" type="smoke_passenger" route="r23" depart="297.00" />
+</routes>

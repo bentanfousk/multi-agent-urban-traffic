@@ -1,0 +1,30 @@
+{
+  "tag": "smoke",
+  "modes": [
+    "fixed",
+    "reactive",
+    "predictive",
+    "cooperative",
+    "predictive_raw"
+  ],
+  "scenarios": [
+    "low",
+    "medium"
+  ],
+  "seeds": [
+    47
+  ],
+  "end_s": 900,
+  "routes": {
+    "low_seed47": {
+      "file": "results\\ut04\\routes\\low_seed47.rou.xml",
+      "sha256": "1ea62aad5f5a662890182c6e953c3046f68669a6e1382650df7af9c6ddb02262"
+    },
+    "medium_seed47": {
+      "file": "results\\ut04\\routes\\medium_seed47.rou.xml",
+      "sha256": "9f697c8d1ed8896cee49cdde379722bfc3ca016a0e9389d64ccaab7f0fc652cf"
+    }
+  },
+  "completed_runs": 10,
+  "failures": []
+}

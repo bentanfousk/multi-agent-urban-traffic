@@ -1,0 +1,4 @@
+split,all,clean,flagged,collision_affected,teleport_affected,post_demand,demand_period,peak_ge_12,peak_ge_5,saturated_ge_38
+train,77760,77408,352,196,156,11136,66624,4106,8183,188
+validation,25920,25920,0,0,0,3712,22208,1107,2544,0
+test,25920,24688,1232,0,1232,3712,22208,2980,4289,419

@@ -1,0 +1,82 @@
+{
+  "command": [
+    "C:\\Program Files (x86)\\SUMO\\bin\\sumo.exe",
+    "-c",
+    "C:\\Users\\LENOVO\\Documents\\Personal\\Projects\\urban-traffic\\config\\simulation.sumocfg",
+    "-r",
+    "C:\\Users\\LENOVO\\Documents\\Personal\\Projects\\urban-traffic\\routes\\low.rou.xml",
+    "--seed",
+    "42",
+    "--begin",
+    "0",
+    "--end",
+    "4200",
+    "--step-length",
+    "1",
+    "--tripinfo-output",
+    "C:\\Users\\LENOVO\\Documents\\Personal\\Projects\\urban-traffic\\results\\scenarios\\low\\seed_42_repeat\\tripinfo.xml",
+    "--summary-output",
+    "C:\\Users\\LENOVO\\Documents\\Personal\\Projects\\urban-traffic\\results\\scenarios\\low\\seed_42_repeat\\summary.xml",
+    "--statistic-output",
+    "C:\\Users\\LENOVO\\Documents\\Personal\\Projects\\urban-traffic\\results\\scenarios\\low\\seed_42_repeat\\statistics.xml",
+    "--collision-output",
+    "C:\\Users\\LENOVO\\Documents\\Personal\\Projects\\urban-traffic\\results\\scenarios\\low\\seed_42_repeat\\collisions.xml",
+    "--log",
+    "C:\\Users\\LENOVO\\Documents\\Personal\\Projects\\urban-traffic\\results\\scenarios\\low\\seed_42_repeat\\sumo.log",
+    "--remote-port",
+    "65118"
+  ],
+  "input_sha256": {
+    "config/simulation.sumocfg": "1d3ca1a200926d357688f56c5f5128911ff8b33c2fbd328227651aaaa956d232",
+    "config/traffic_lights.add.xml": "fe915d4257ec03904b6ed6eedcc893621d715f75b74995f2fc4745d9d054d033",
+    "demand/scenarios/low.json": "ab90be816a30f41a0da83393ab7165245e52dc4f66d59d4dd5e940c3d29a28fc",
+    "network/urban.net.xml": "d2ca91959adfebc712c13dab42ca605ce65bc18429756b71512dfbebd9591f06",
+    "routes/low.rou.xml": "7d112e0bfc122bb278fef3c0b98e635c8cb81af765420db1ecdb00c233006962"
+  },
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.12",
+  "returncode": 0,
+  "route_file": "routes/low.rou.xml",
+  "run_id": "repeat",
+  "scenario": "low",
+  "scenario_config": {
+    "arrival_process": "poisson",
+    "demand_begin_s": 0,
+    "demand_period_s": 3600,
+    "description": "Balanced low demand; expected relatively uncongested.",
+    "destination_policy": "uniform_over_other_boundary_exits",
+    "entry_weights": {
+      "E1": 1,
+      "E2": 1,
+      "N1": 1,
+      "N2": 1,
+      "S1": 1,
+      "S2": 1,
+      "W1": 1,
+      "W2": 1
+    },
+    "name": "low",
+    "route_policy": "min_hop_simple_paths_random_tiebreak",
+    "seed": 42,
+    "simulation": {
+      "begin_s": 0,
+      "end_s": 4200,
+      "step_length_s": 1
+    },
+    "total_rate_veh_per_hour": 400,
+    "vehicle_depart": {
+      "departLane": "best",
+      "departSpeed": "max"
+    },
+    "vehicle_type": {
+      "id": "passenger",
+      "vClass": "passenger"
+    }
+  },
+  "seed": 42,
+  "started_unix": 1793320012.637,
+  "status": "success",
+  "sumo_home": "C:\\Program Files (x86)\\SUMO\\",
+  "sumo_version": "SUMO 1.28.0",
+  "wall_time_s": 9.94
+}

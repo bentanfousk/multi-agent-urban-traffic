@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-10-30T15:22:15.680761+01:00 by Eclipse SUMO sumo 1.28.0
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\config\../network/urban.net.xml"/>
+        <route-files value="C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\results\ut04\routes\high_seed52.rou.xml"/>
+        <additional-files value="C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\config\traffic_lights.add.xml"/>
+    </input>
+
+    <output>
+        <summary-output value="C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\results\ut04\experiments\full\high\seed_52\fixed\summary.xml"/>
+        <tripinfo-output value="C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\results\ut04\experiments\full\high\seed_52\fixed\tripinfo.xml"/>
+        <collision-output value="C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\results\ut04\experiments\full\high\seed_52\fixed\collisions.xml"/>
+        <statistic-output value="C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\results\ut04\experiments\full\high\seed_52\fixed\statistics.xml"/>
+    </output>
+
+    <time>
+        <begin value="0"/>
+        <end value="4200"/>
+        <step-length value="1"/>
+    </time>
+
+    <processing>
+        <collision.action value="warn"/>
+        <collision.check-junctions value="true"/>
+    </processing>
+
+    <report>
+        <log value="C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\results\ut04\experiments\full\high\seed_52\fixed\sumo.log"/>
+        <duration-log.statistics value="true"/>
+        <no-step-log value="true"/>
+    </report>
+
+    <traci_server>
+        <remote-port value="56658"/>
+    </traci_server>
+
+    <random_number>
+        <seed value="52"/>
+    </random_number>
+
+</sumoConfiguration>
+-->
+
+<collisions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/collision_file.xsd">
+    <collision time="2743.00" type="junction" lane=":J2_13_0" pos="6.72" collider="high_01368" victim="high_01498" colliderType="passenger" victimType="passenger" colliderSpeed="4.54" victimSpeed="3.24" colliderFront="298.88,296.18" colliderBack="301.73,300.08" victimFront="297.91,300.30" victimBack="301.06,296.60"/>
+    <collision time="3514.00" type="junction" lane=":J3_2_0" pos="3.97" collider="high_02086" victim="high_02062" colliderType="passenger" victimType="passenger" colliderSpeed="0.00" victimSpeed="3.88" colliderFront="-1.01,3.29" colliderBack="-1.60,8.23" victimFront="1.50,6.51" victimBack="0.12,1.80"/>
+</collisions>

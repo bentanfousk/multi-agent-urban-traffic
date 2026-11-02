@@ -1,0 +1,122 @@
+
+=== Smoke-test demand ===
+Route file: routes\smoke_test.rou.xml
+24 routes (selected from 104 loop-free entry->exit paths), 5 waves every 60 s, 120 vehicles
+  r00 [slls] E1_to_J2 J2_to_J1 J1_to_J3 J3_to_J4 J4_to_E2  depart=[0, 60, 120, 180, 240]
+  r01 [lrrs] E1_to_J2 J2_to_J4 J4_to_J3 J3_to_J1 J1_to_N1  depart=[2, 62, 122, 182, 242]
+  r02 [r] E1_to_J2 J2_to_N2  depart=[5, 65, 125, 185, 245]
+  r03 [rr] E2_to_J4 J4_to_J2 J2_to_E1  depart=[7, 67, 127, 187, 247]
+  r04 [sl] E2_to_J4 J4_to_J3 J3_to_S1  depart=[10, 70, 130, 190, 250]
+  r05 [l] E2_to_J4 J4_to_S2  depart=[12, 72, 132, 192, 252]
+  r06 [ls] N1_to_J1 J1_to_J2 J2_to_E1  depart=[15, 75, 135, 195, 255]
+  r07 [ss] N1_to_J1 J1_to_J3 J3_to_S1  depart=[17, 77, 137, 197, 257]
+  r08 [r] N1_to_J1 J1_to_W1  depart=[20, 80, 140, 200, 260]
+  r09 [l] N2_to_J2 J2_to_E1  depart=[22, 82, 142, 202, 262]
+  r10 [rs] N2_to_J2 J2_to_J1 J1_to_W1  depart=[25, 85, 145, 205, 265]
+  r11 [ss] N2_to_J2 J2_to_J4 J4_to_S2  depart=[27, 87, 147, 207, 267]
+  r12 [srrl] S1_to_J3 J3_to_J1 J1_to_J2 J2_to_J4 J4_to_E2  depart=[30, 90, 150, 210, 270]
+  r13 [rllr] S1_to_J3 J3_to_J4 J4_to_J2 J2_to_J1 J1_to_N1  depart=[32, 92, 152, 212, 272]
+  r14 [l] S1_to_J3 J3_to_W2  depart=[35, 95, 155, 215, 275]
+  r15 [r] S2_to_J4 J4_to_E2  depart=[37, 97, 157, 217, 277]
+  r16 [ss] S2_to_J4 J4_to_J2 J2_to_N2  depart=[40, 100, 160, 220, 280]
+  r17 [ls] S2_to_J4 J4_to_J3 J3_to_W2  depart=[42, 102, 162, 222, 282]
+  r18 [sl] W1_to_J1 J1_to_J2 J2_to_N2  depart=[45, 105, 165, 225, 285]
+  r19 [rr] W1_to_J1 J1_to_J3 J3_to_W2  depart=[47, 107, 167, 227, 287]
+  r20 [l] W1_to_J1 J1_to_N1  depart=[50, 110, 170, 230, 290]
+  r21 [ll] W2_to_J3 J3_to_J1 J1_to_W1  depart=[52, 112, 172, 232, 292]
+  r22 [sr] W2_to_J3 J3_to_J4 J4_to_S2  depart=[55, 115, 175, 235, 295]
+  r23 [r] W2_to_J3 J3_to_S1  depart=[57, 117, 177, 237, 297]
+
+=== Route validity ===
+[PASS] Routes are connected boundary->boundary paths without U-turns
+[PASS] Routes cover all 48 controlled movements -> missing []
+[PASS] Vehicles enter from all 8 boundary entries (all four directions)
+
+=== SUMO configuration ===
+Command: sumo.exe -n C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\network\urban.net.xml -a C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\config\traffic_lights.add.xml -r C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\routes\smoke_test.rou.xml --seed 42 --step-length 1 --begin 0 --end 600 --collision.action warn --collision.check-junctions true --tripinfo-output C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\results\smoke_test\run1\tripinfo.xml --summary-output C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\results\smoke_test\run1\summary.xml --statistic-output C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\results\smoke_test\run1\statistics.xml --collision-output C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\results\smoke_test\run1\collisions.xml --duration-log.statistics true --log C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\results\smoke_test\run1\sumo.log --no-step-log true
+Collision settings: collision.action=warn, collision.check-junctions=true, collision.check-junctions.mingap=0 (default), collision.mingap-factor=-1 (default: car-following model value), emergencydecel.warning-threshold=1 (default), time-to-teleport=300 (default), ignore-junction-blocker=-1 (default)
+Vehicle type 'smoke_passenger' (SUMO passenger defaults, read back via TraCI): accel=2.6, decel=4.5, emergencyDecel=9.0, apparentDecel=4.5, sigma=0.5, tau=1.0, length=5.0, minGap=2.5, maxSpeed=55.55555555555556, speedFactor=1.0, speedDev=0.1, carFollowModel=
+
+=== Metrics (run1, from SUMO statistic/tripinfo output) ===
+  scheduled: 120
+  loaded: 120
+  inserted: 120
+  arrived: 120
+  running_at_end: 0
+  waiting_insertion_at_end: 0
+  avg_trip_duration_s: 105.458
+  avg_trip_waiting_s: 23.867
+  avg_time_loss_s: 39.232
+  max_trip_duration_s: 255.0
+  collisions_stats: 0
+  emergency_braking_stats: 0
+  emergency_stops_stats: 0
+  teleports_stats: 0
+  unexpected_removals: 0
+  turns_completed: {'l': 80, 'r': 80, 's': 80}
+  movements_used: 48
+  entries_by_state: {'G': 160, 'g': 75, 'y': 5}
+  entries_by_junction: {'J1': 60, 'J2': 60, 'J3': 60, 'J4': 60}
+
+=== Signal, yielding and timing observations (run1, read-only TraCI) ===
+  vehicles_seeing_green: 114
+  vehicles_seeing_yellow: 47
+  vehicles_stopped_at_red: 53
+  red_light_entries: 0
+  yield_observations: 26
+  vehicles_yielding: 4
+  yielding_left_turners: 4
+  permissive_waits_without_reported_foe: 120
+  vehicles_waiting_without_reported_foe: 15
+  max_wait_without_reported_foe_s: 23
+  yellow_entries: 5
+  max_yellow_elapsed_at_entry_s: 0.0
+  min_clearance_margin_s: 2.0
+  yellow_onset_vehicles: 44
+  max_required_decel_at_yellow: 138.59
+  comfortable_decel_exceeded_at_yellow: 10
+  exceeded_outcomes: {'G': 5, 'y': 5}
+  dilemma_zone_vehicles: 0
+  vehicles_inside_junction_at_yellow: 9
+  vehicles_stopped_inside_junction_on_red: 0
+  clearance_events: 0
+  brake_samples: 4078
+  hard_brake_samples: 0
+  emergency_brake_samples: 0
+  max_decel: 4.5
+  yield example: t=146 smoke_r13_0 at J2 link 8 (l) on :J2_8_0 yields to ['smoke_r10_1', 'smoke_r10_2', 'smoke_r11_1'] on [':J2_0_0', ':J2_1_0']
+  yield example: t=147 smoke_r13_0 at J2 link 8 (l) on :J2_8_0 yields to ['smoke_r10_1', 'smoke_r10_2', 'smoke_r11_1'] on [':J2_0_0', ':J2_1_0']
+  yield example: t=148 smoke_r13_0 at J2 link 8 (l) on :J2_8_0 yields to ['smoke_r10_2', 'smoke_r11_1', 'smoke_r11_2'] on [':J2_0_0', ':J2_1_0']
+  yield example: t=149 smoke_r13_0 at J2 link 8 (l) on :J2_8_0 yields to ['smoke_r10_2', 'smoke_r11_1', 'smoke_r11_2'] on [':J2_0_0', ':J2_1_0']
+  yield example: t=150 smoke_r13_0 at J2 link 8 (l) on :J2_8_0 yields to ['smoke_r10_2', 'smoke_r11_1', 'smoke_r11_2'] on [':J2_0_0', ':J2_1_0']
+
+=== Checks ===
+[PASS] 1. SUMO ran to the end (600 s) without errors and exited with code 0 -> errors=0, end=600.0, returncode=0
+[PASS] 2. Routes valid (script check and SUMO load)
+[PASS] 3. All scheduled vehicles were inserted -> scheduled=120, loaded=120, inserted=120
+[PASS] 4. Vehicles crossed all four controlled intersections -> {'J1': 60, 'J2': 60, 'J3': 60, 'J4': 60}
+[PASS] 5. Every inserted vehicle arrived on its route's boundary exit edge -> arrived=120/120, running=0, wrong destination=[]
+[PASS] 6. Left, straight and right movements completed -> {'l': 80, 'r': 80, 's': 80}
+[PASS] 6b. All 48 controlled movements were driven -> 48
+[PASS] 7a. Vehicles stopped at the stop line on red -> 53
+[PASS] 7b. No vehicle entered an intersection on red -> 0
+[PASS] 7c. Vehicles were exposed to green and yellow signals
+[PASS] 8. Permissive left turners observed stopped on 'g' while SUMO reported a priority foe (getJunctionFoes egoResponse) -> 4 vehicles, 26 observations
+[UNVERIFIED] 8b. Some vehicles waited on 'g' with no foe reported by getJunctionFoes; cause not established automatically (likely yielding to a distant approaching foe) -> 15 vehicles, longest 23 s; see permissive_waits_without_foe.json
+[PASS] 9. No collisions (statistics, collision-output, TraCI) -> 0/0/0
+[PASS] 10. No emergency braking (statistics, log warnings, observed decel) -> stats=0, log=0, samples=0
+[PASS] 11. No teleports -> 0/0
+[PASS] 12. No unexpected vehicle removals -> removed=[], vaporized=[]
+[PASS] 13. J1-J4 accessible through TraCI at every step
+[PASS] 14. Active program stayed baseline_fixed at every step
+[PASS] 15. Second run with seed 42 reproduced every metric and tripinfo exactly
+
+=== Timing safety investigation (3 s yellow, 2 s all-red) ===
+[PASS] No vehicle of the previous group was inside a junction when the conflicting group got green
+[PASS] Yellow-entering vehicles cleared the junction before all-red ended -> min margin 2.0 s over 5 entries
+[PASS] No approaching vehicle was in the dilemma zone at yellow onset -> 44 vehicles examined
+[INFO] 10 approaching vehicles would have needed > 4.5 m/s^2 (continuous estimate v^2/2d) to stop; their next entry state: {'G': 5, 'y': 5}; observed max decel 4.5 m/s^2
+[UNVERIFIED] General adequacy of 3 s yellow / 2 s all-red: one small deterministic sample, default driver model only
+
+=== Summary ===
+PASS: 24, FAIL: 0, UNVERIFIED: 2, CONCERN: 0

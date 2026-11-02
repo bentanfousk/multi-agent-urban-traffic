@@ -1,0 +1,239 @@
+{
+  "actual_end_time_s": 4200.0,
+  "collision_detected": false,
+  "collision_events": [],
+  "collision_information": "verified (TraCI and collision-output agree)",
+  "collision_output_events": [],
+  "collision_policy": {
+    "post_event_s": 140,
+    "pre_event_s": 70,
+    "rationale": "ANALYSIS ASSUMPTION, not a measured fact: one 70 s signal cycle before the first observed collision (the UT-01 victim was already stalled 35 s before impact) and two cycles after it (collision.action=warn lets vehicles continue). Observations of the collision junction's incoming lanes within the interval are flagged.",
+    "scope": "junction"
+  },
+  "completion_status": "completed",
+  "emergency_stopping_vehicle_steps": 0,
+  "error": null,
+  "expected_end_time_s": 4200,
+  "expected_observation_count": 6720,
+  "input_file_hashes": {
+    "config/intersection_lanes.json": "99a5771f66c8cbbb3fa407e7b03725d78ed6c410ff01793a2ce85ba965c4ca73",
+    "config/simulation.sumocfg": "1d3ca1a200926d357688f56c5f5128911ff8b33c2fbd328227651aaaa956d232",
+    "config/traffic_lights.add.xml": "fe915d4257ec03904b6ed6eedcc893621d715f75b74995f2fc4745d9d054d033",
+    "data/routes/high_seed46.rou.xml": "482aad49dbb74e0a0417d6eb4dcd134d27aaa6091010fe0dafd0735286840e09",
+    "demand/scenarios/high.json": "478c0928bd07d63b945ef79e891b31b3ae6f0d75c481f6df67da97567702dac2",
+    "network/urban.net.xml": "d2ca91959adfebc712c13dab42ca605ce65bc18429756b71512dfbebd9591f06"
+  },
+  "observation_count": 6720,
+  "output_file_hashes": {
+    "data/raw/high_seed46_lane_observations.csv": "a1e6362f5d898a614fb903c113993aea2d7ed8f508589f2a1cda803051bfd2bc",
+    "data/raw/runs/high_seed46/collisions.xml (normalized)": "9928c3f4d102cf3fe08610a2de0576b2ee139290181de29780d1ac981dbe3f8b",
+    "data/raw/runs/high_seed46/statistics.xml (normalized)": "1050250635989f0ad4b0fabfb4cb0c289fbddb984eaddffb935889d8a5f3e97a",
+    "data/raw/runs/high_seed46/summary.xml (normalized)": "b0332152dc66b865ed0f88bd0aa590a51fac63047b902be6307b6da8b617256f",
+    "data/raw/runs/high_seed46/tripinfo.xml (normalized)": "88e35c50e27c7e49b30027c8652e7fb8c7fd53f98ac71d29b82f874940ae9284"
+  },
+  "phase_spent_duration_mismatch_steps": {},
+  "quality_status_counts": {
+    "clean": 5728,
+    "teleport_affected": 992
+  },
+  "raw_file": "data/raw/high_seed46_lane_observations.csv",
+  "returncode": 0,
+  "route_file": "data/routes/high_seed46.rou.xml",
+  "route_seed": 46,
+  "run_id": "high_seed46",
+  "sampling_interval_s": 10,
+  "scenario_id": "high",
+  "seed": 46,
+  "simulation_config": "config/simulation.sumocfg",
+  "simulation_start_s": 0,
+  "step_length_s": 1,
+  "steps_executed": 4200,
+  "sumo_command_args": [
+    "-c",
+    "config/simulation.sumocfg",
+    "-r",
+    "data/routes/high_seed46.rou.xml",
+    "--seed",
+    "46",
+    "--begin",
+    "0",
+    "--end",
+    "4200",
+    "--step-length",
+    "1",
+    "--tripinfo-output",
+    "data/raw/runs/high_seed46/tripinfo.xml",
+    "--summary-output",
+    "data/raw/runs/high_seed46/summary.xml",
+    "--statistic-output",
+    "data/raw/runs/high_seed46/statistics.xml",
+    "--collision-output",
+    "data/raw/runs/high_seed46/collisions.xml",
+    "--log",
+    "data/raw/runs/high_seed46/sumo.log",
+    "--remote-port",
+    "50568"
+  ],
+  "sumo_errors": [],
+  "sumo_seed": 46,
+  "sumo_statistics": {
+    "safety": {
+      "collisions": 0,
+      "emergencyBraking": 0,
+      "emergencyStops": 0
+    },
+    "teleports": {
+      "jam": 3,
+      "total": 10,
+      "wrongLane": 0,
+      "yield": 7
+    },
+    "vehicles": {
+      "inserted": 2362,
+      "loaded": 2500,
+      "running": 363,
+      "waiting": 138
+    }
+  },
+  "sumo_version": "SUMO 1.28.0",
+  "sumo_warnings": [
+    "Warning: Teleporting vehicle 'high_01252'; waited too long (jam), lane=':J1_4_0', time=3094.00.",
+    "Warning: Vehicle 'high_01252' ends teleporting on edge 'J1_to_W1', time=3094.00.",
+    "Warning: Teleporting vehicle 'high_01313'; waited too long (yield), lane=':J1_8_0', time=3103.00.",
+    "Warning: Vehicle 'high_01313' ends teleporting on edge 'J1_to_W1', time=3103.00.",
+    "Warning: Teleporting vehicle 'high_01321'; waited too long (yield), lane='E1_to_J2_0', time=3155.00.",
+    "Warning: Vehicle 'high_01321' ends teleporting on edge 'J2_to_J1', time=3235.00.",
+    "Warning: Teleporting vehicle 'high_01687'; waited too long (yield), lane='E2_to_J4_0', time=3239.00.",
+    "Warning: Vehicle 'high_01687' ends teleporting on edge 'J4_to_J2', time=3277.00.",
+    "Warning: Teleporting vehicle 'high_01636'; waited too long (jam), lane=':J2_7_0', time=4041.00.",
+    "Warning: Vehicle 'high_01636' ends teleporting on edge 'J2_to_N2', time=4041.00.",
+    "Warning: Teleporting vehicle 'high_01854'; waited too long (yield), lane='E2_to_J4_0', time=4081.00.",
+    "Warning: Teleporting vehicle 'high_02263'; waited too long (jam), lane='S2_to_J4_0', time=4087.00.",
+    "Warning: Teleporting vehicle 'high_02024'; waited too long (yield), lane='J3_to_J4_0', time=4120.00.",
+    "Warning: Vehicle 'high_01854' ends teleporting on edge 'J4_to_J2', time=4136.00.",
+    "Warning: Teleporting vehicle 'high_02229'; waited too long (yield), lane='W2_to_J3_0', time=4149.00.",
+    "Warning: Teleporting vehicle 'high_02325'; waited too long (yield), lane='S1_to_J3_0', time=4175.00."
+  ],
+  "teleport_events": [
+    {
+      "event_id": "high_seed46#t1",
+      "junction": null,
+      "kind": "teleport_start",
+      "time_s": 3095,
+      "vehicle": "high_01252"
+    },
+    {
+      "event_id": "high_seed46#t2",
+      "junction": null,
+      "kind": "teleport_end",
+      "lane": null,
+      "time_s": 3095,
+      "vehicle": "high_01252"
+    },
+    {
+      "event_id": "high_seed46#t3",
+      "junction": null,
+      "kind": "teleport_start",
+      "time_s": 3104,
+      "vehicle": "high_01313"
+    },
+    {
+      "event_id": "high_seed46#t4",
+      "junction": null,
+      "kind": "teleport_end",
+      "lane": null,
+      "time_s": 3104,
+      "vehicle": "high_01313"
+    },
+    {
+      "event_id": "high_seed46#t5",
+      "junction": null,
+      "kind": "teleport_start",
+      "time_s": 3156,
+      "vehicle": "high_01321"
+    },
+    {
+      "event_id": "high_seed46#t6",
+      "junction": null,
+      "kind": "teleport_end",
+      "lane": "J2_to_J1_0",
+      "time_s": 3236,
+      "vehicle": "high_01321"
+    },
+    {
+      "event_id": "high_seed46#t7",
+      "junction": null,
+      "kind": "teleport_start",
+      "time_s": 3240,
+      "vehicle": "high_01687"
+    },
+    {
+      "event_id": "high_seed46#t8",
+      "junction": null,
+      "kind": "teleport_end",
+      "lane": "J4_to_J2_0",
+      "time_s": 3278,
+      "vehicle": "high_01687"
+    },
+    {
+      "event_id": "high_seed46#t9",
+      "junction": null,
+      "kind": "teleport_start",
+      "time_s": 4042,
+      "vehicle": "high_01636"
+    },
+    {
+      "event_id": "high_seed46#t10",
+      "junction": null,
+      "kind": "teleport_end",
+      "lane": null,
+      "time_s": 4042,
+      "vehicle": "high_01636"
+    },
+    {
+      "event_id": "high_seed46#t11",
+      "junction": null,
+      "kind": "teleport_start",
+      "time_s": 4082,
+      "vehicle": "high_01854"
+    },
+    {
+      "event_id": "high_seed46#t12",
+      "junction": null,
+      "kind": "teleport_start",
+      "time_s": 4088,
+      "vehicle": "high_02263"
+    },
+    {
+      "event_id": "high_seed46#t13",
+      "junction": null,
+      "kind": "teleport_start",
+      "time_s": 4121,
+      "vehicle": "high_02024"
+    },
+    {
+      "event_id": "high_seed46#t14",
+      "junction": null,
+      "kind": "teleport_end",
+      "lane": "J4_to_J2_0",
+      "time_s": 4137,
+      "vehicle": "high_01854"
+    },
+    {
+      "event_id": "high_seed46#t15",
+      "junction": null,
+      "kind": "teleport_start",
+      "time_s": 4150,
+      "vehicle": "high_02229"
+    },
+    {
+      "event_id": "high_seed46#t16",
+      "junction": null,
+      "kind": "teleport_start",
+      "time_s": 4176,
+      "vehicle": "high_02325"
+    }
+  ],
+  "traci_api_version": 22,
+  "traci_module": "traci bundled with SUMO (no separate package version); path C:\\Program Files (x86)\\SUMO\\tools\\traci\\__init__.py"
+}

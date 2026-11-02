@@ -1,0 +1,118 @@
+  File "C:\Users\LENOVO\anaconda3\Lib\site-packages\joblib\externals\loky\backend\context.py", line 257, in _count_physical_cores
+    cpu_info = subprocess.run(
+               ^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\anaconda3\Lib\site-packages\joblib\externals\loky\backend\context.py", line 257, in _count_physical_cores
+    cpu_info = subprocess.run(
+               ^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\anaconda3\Lib\site-packages\joblib\externals\loky\backend\context.py", line 257, in _count_physical_cores
+    cpu_info = subprocess.run(
+               ^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\LENOVO\anaconda3\Lib\site-packages\joblib\externals\loky\backend\context.py", line 257, in _count_physical_cores
+    cpu_info = subprocess.run(
+               ^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\LENOVO\anaconda3\Lib\site-packages\joblib\externals\loky\backend\context.py", line 257, in _count_physical_cores
+    cpu_info = subprocess.run(
+               ^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+60 runs to execute (full), 5 parallel
+  low        seed 50 predictive_raw ok wait=15.8707 loss=27.2997 switches=110 (194.43 s)
+  low        seed 50 fixed       ok wait=15.9854 loss=27.4558 switches=0 (195.93 s)
+  low        seed 50 predictive  ok wait=15.8707 loss=27.2997 switches=110 (196.06 s)
+  low        seed 50 reactive    ok wait=15.8707 loss=27.2997 switches=110 (196.07 s)
+  low        seed 50 cooperative ok wait=15.8707 loss=27.2997 switches=110 (196.59 s)
+  low        seed 51 fixed       ok wait=15.4536 loss=26.601 switches=0 (179.1 s)
+  low        seed 51 predictive  ok wait=12.5119 loss=23.2688 switches=106 (178.89 s)
+  low        seed 51 reactive    ok wait=12.5119 loss=23.2688 switches=106 (179.43 s)
+  low        seed 51 cooperative ok wait=12.5119 loss=23.2688 switches=106 (179.48 s)
+  low        seed 51 predictive_raw ok wait=12.5119 loss=23.2688 switches=106 (179.04 s)
+  low        seed 52 fixed       ok wait=18.5633 loss=30.5443 switches=0 (158.29 s)
+  low        seed 52 predictive_raw ok wait=15.3307 loss=26.8237 switches=117 (157.96 s)
+  low        seed 52 reactive    ok wait=15.3307 loss=26.8237 switches=117 (158.76 s)
+  low        seed 52 cooperative ok wait=15.3307 loss=26.8237 switches=117 (158.2 s)
+  low        seed 52 predictive  ok wait=15.3307 loss=26.8237 switches=117 (158.48 s)
+  medium     seed 50 fixed       ok wait=23.6815 loss=38.8029 switches=0 (165.46 s)
+  medium     seed 50 reactive    ok wait=22.2541 loss=36.7428 switches=93 (164.92 s)
+  medium     seed 50 predictive_raw ok wait=25.1445 loss=39.9801 switches=69 (165.01 s)
+  medium     seed 50 predictive  ok wait=22.6571 loss=37.1537 switches=94 (165.3 s)
+  medium     seed 50 cooperative ok wait=22.6571 loss=37.1537 switches=94 (165.93 s)
+  medium     seed 51 fixed       ok wait=24.9556 loss=40.4747 switches=0 (130.58 s)
+  medium     seed 51 reactive    ok wait=23.0536 loss=37.893 switches=69 (130.03 s)
+  medium     seed 51 predictive  ok wait=25.6471 loss=41.0539 switches=84 (129.72 s)
+  medium     seed 51 predictive_raw ok wait=25.114 loss=40.5522 switches=67 (129.24 s)
+  medium     seed 51 cooperative ok wait=24.7619 loss=39.9708 switches=78 (129.89 s)
+  medium     seed 52 fixed       ok wait=24.9102 loss=40.541 switches=0 (119.61 s)
+  medium     seed 52 reactive    ok wait=23.241 loss=38.4672 switches=93 (121.88 s)
+  medium     seed 52 predictive  ok wait=22.8749 loss=37.9967 switches=93 (122.51 s)
+  medium     seed 52 predictive_raw ok wait=24.0831 loss=39.2833 switches=68 (123.15 s)
+  medium     seed 52 cooperative ok wait=22.8749 loss=37.9967 switches=93 (123.58 s)
+  high       seed 50 fixed       ok wait=133.6 loss=205.4707 switches=0 (116.29 s)
+  high       seed 50 predictive  ok wait=106.5126 loss=166.1201 switches=143 (113.37 s)
+  high       seed 50 reactive    ok wait=101.7458 loss=156.8276 switches=104 (114.28 s)
+  high       seed 50 cooperative ok wait=104.3929 loss=161.4283 switches=173 (113.67 s)
+  high       seed 50 predictive_raw ok wait=115.9231 loss=178.4434 switches=69 (113.26 s)
+  high       seed 51 predictive  ok wait=110.7693 loss=171.8766 switches=151 (104.99 s)
+  high       seed 51 fixed       ok wait=133.302 loss=204.2221 switches=0 (105.93 s)
+  high       seed 51 predictive_raw ok wait=111.1156 loss=172.4407 switches=78 (104.36 s)
+  high       seed 51 cooperative ok wait=96.4531 loss=150.4212 switches=158 (104.44 s)
+  high       seed 51 reactive    ok wait=131.1677 loss=205.8453 switches=104 (106.11 s)
+  high       seed 52 reactive    ok wait=119.3016 loss=186.969 switches=101 (67.15 s)
+  high       seed 52 predictive  ok wait=109.3745 loss=170.1518 switches=115 (66.87 s)
+  high       seed 52 predictive_raw ok wait=97.3454 loss=149.3931 switches=78 (66.77 s)
+  high       seed 52 cooperative ok wait=111.2763 loss=173.9791 switches=127 (67.31 s)
+  high       seed 52 fixed       ok wait=185.154 loss=267.1888 switches=0 (68.65 s)
+  asymmetric seed 50 reactive    ok wait=21.0601 loss=36.1257 switches=110 (49.78 s)
+  asymmetric seed 50 fixed       ok wait=25.255 loss=41.0428 switches=0 (49.97 s)
+  asymmetric seed 50 predictive  ok wait=20.792 loss=35.6766 switches=110 (50.09 s)
+  asymmetric seed 50 cooperative ok wait=21.0052 loss=36.1357 switches=116 (50.28 s)
+  asymmetric seed 50 predictive_raw ok wait=22.3821 loss=37.7079 switches=92 (50.15 s)
+  asymmetric seed 51 fixed       ok wait=27.6303 loss=43.8967 switches=0 (103.84 s)
+  asymmetric seed 51 reactive    ok wait=24.0352 loss=39.4777 switches=98 (103.87 s)
+  asymmetric seed 51 predictive  ok wait=21.5088 loss=36.5126 switches=99 (105.94 s)
+  asymmetric seed 51 cooperative ok wait=23.1182 loss=38.5866 switches=94 (106.28 s)
+  asymmetric seed 51 predictive_raw ok wait=24.5046 loss=39.7102 switches=80 (107.47 s)
+  asymmetric seed 52 fixed       ok wait=30.5768 loss=47.9784 switches=0 (62.96 s)
+  asymmetric seed 52 reactive    ok wait=21.5315 loss=36.7886 switches=111 (62.9 s)
+  asymmetric seed 52 predictive  ok wait=21.9748 loss=37.037 switches=110 (61.37 s)
+  asymmetric seed 52 cooperative ok wait=22.6062 loss=38.2914 switches=111 (60.87 s)
+  asymmetric seed 52 predictive_raw ok wait=21.8606 loss=37.0515 switches=94 (59.21 s)
+60 completed runs summarised in C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\results\ut04\experiments\full; failures: 0
+exit 0

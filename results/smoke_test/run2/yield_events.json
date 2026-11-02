@@ -1,0 +1,401 @@
+[
+ {
+  "dir": "l",
+  "foe_lanes": [
+   ":J2_0_0",
+   ":J2_1_0"
+  ],
+  "foes": [
+   "smoke_r10_1",
+   "smoke_r10_2",
+   "smoke_r11_1"
+  ],
+  "index": 8,
+  "junction": "J2",
+  "lane": ":J2_8_0",
+  "t": 146.0,
+  "veh": "smoke_r13_0"
+ },
+ {
+  "dir": "l",
+  "foe_lanes": [
+   ":J2_0_0",
+   ":J2_1_0"
+  ],
+  "foes": [
+   "smoke_r10_1",
+   "smoke_r10_2",
+   "smoke_r11_1"
+  ],
+  "index": 8,
+  "junction": "J2",
+  "lane": ":J2_8_0",
+  "t": 147.0,
+  "veh": "smoke_r13_0"
+ },
+ {
+  "dir": "l",
+  "foe_lanes": [
+   ":J2_0_0",
+   ":J2_1_0"
+  ],
+  "foes": [
+   "smoke_r10_2",
+   "smoke_r11_1",
+   "smoke_r11_2"
+  ],
+  "index": 8,
+  "junction": "J2",
+  "lane": ":J2_8_0",
+  "t": 148.0,
+  "veh": "smoke_r13_0"
+ },
+ {
+  "dir": "l",
+  "foe_lanes": [
+   ":J2_0_0",
+   ":J2_1_0"
+  ],
+  "foes": [
+   "smoke_r10_2",
+   "smoke_r11_1",
+   "smoke_r11_2"
+  ],
+  "index": 8,
+  "junction": "J2",
+  "lane": ":J2_8_0",
+  "t": 149.0,
+  "veh": "smoke_r13_0"
+ },
+ {
+  "dir": "l",
+  "foe_lanes": [
+   ":J2_0_0",
+   ":J2_1_0"
+  ],
+  "foes": [
+   "smoke_r10_2",
+   "smoke_r11_1",
+   "smoke_r11_2"
+  ],
+  "index": 8,
+  "junction": "J2",
+  "lane": ":J2_8_0",
+  "t": 150.0,
+  "veh": "smoke_r13_0"
+ },
+ {
+  "dir": "l",
+  "foe_lanes": [
+   ":J2_0_0",
+   ":J2_1_0"
+  ],
+  "foes": [
+   "smoke_r10_2",
+   "smoke_r11_2"
+  ],
+  "index": 8,
+  "junction": "J2",
+  "lane": ":J2_8_0",
+  "t": 151.0,
+  "veh": "smoke_r13_0"
+ },
+ {
+  "dir": "l",
+  "foe_lanes": [
+   ":J2_0_0",
+   ":J2_1_0"
+  ],
+  "foes": [
+   "smoke_r10_2",
+   "smoke_r11_2"
+  ],
+  "index": 8,
+  "junction": "J2",
+  "lane": ":J2_8_0",
+  "t": 152.0,
+  "veh": "smoke_r13_0"
+ },
+ {
+  "dir": "l",
+  "foe_lanes": [
+   ":J2_0_0",
+   ":J2_1_0"
+  ],
+  "foes": [
+   "smoke_r10_2",
+   "smoke_r11_2"
+  ],
+  "index": 8,
+  "junction": "J2",
+  "lane": ":J2_8_0",
+  "t": 153.0,
+  "veh": "smoke_r13_0"
+ },
+ {
+  "dir": "l",
+  "foe_lanes": [
+   ":J2_0_0",
+   ":J2_1_0"
+  ],
+  "foes": [
+   "smoke_r10_2",
+   "smoke_r11_2"
+  ],
+  "index": 8,
+  "junction": "J2",
+  "lane": ":J2_8_0",
+  "t": 154.0,
+  "veh": "smoke_r13_0"
+ },
+ {
+  "dir": "l",
+  "foe_lanes": [
+   ":J2_0_0",
+   ":J2_1_0"
+  ],
+  "foes": [
+   "smoke_r10_2",
+   "smoke_r11_2"
+  ],
+  "index": 8,
+  "junction": "J2",
+  "lane": ":J2_8_0",
+  "t": 155.0,
+  "veh": "smoke_r13_0"
+ },
+ {
+  "dir": "l",
+  "foe_lanes": [
+   ":J1_0_0",
+   ":J1_1_0"
+  ],
+  "foes": [
+   "smoke_r07_3",
+   "smoke_r08_3"
+  ],
+  "index": 8,
+  "junction": "J1",
+  "lane": ":J1_8_0",
+  "t": 224.0,
+  "veh": "smoke_r21_2"
+ },
+ {
+  "dir": "l",
+  "foe_lanes": [
+   ":J1_0_0"
+  ],
+  "foes": [
+   "smoke_r08_3"
+  ],
+  "index": 8,
+  "junction": "J1",
+  "lane": ":J1_8_0",
+  "t": 225.0,
+  "veh": "smoke_r21_2"
+ },
+ {
+  "dir": "l",
+  "foe_lanes": [
+   ":J1_0_0"
+  ],
+  "foes": [
+   "smoke_r08_3"
+  ],
+  "index": 8,
+  "junction": "J1",
+  "lane": ":J1_8_0",
+  "t": 226.0,
+  "veh": "smoke_r21_2"
+ },
+ {
+  "dir": "l",
+  "foe_lanes": [
+   ":J1_0_0"
+  ],
+  "foes": [
+   "smoke_r08_3"
+  ],
+  "index": 8,
+  "junction": "J1",
+  "lane": ":J1_8_0",
+  "t": 227.0,
+  "veh": "smoke_r21_2"
+ },
+ {
+  "dir": "l",
+  "foe_lanes": [
+   ":J1_0_0"
+  ],
+  "foes": [
+   "smoke_r08_3"
+  ],
+  "index": 8,
+  "junction": "J1",
+  "lane": ":J1_8_0",
+  "t": 228.0,
+  "veh": "smoke_r21_2"
+ },
+ {
+  "dir": "l",
+  "foe_lanes": [
+   ":J1_0_0"
+  ],
+  "foes": [
+   "smoke_r08_3"
+  ],
+  "index": 8,
+  "junction": "J1",
+  "lane": ":J1_8_0",
+  "t": 229.0,
+  "veh": "smoke_r21_2"
+ },
+ {
+  "dir": "l",
+  "foe_lanes": [
+   ":J1_0_0"
+  ],
+  "foes": [
+   "smoke_r08_3"
+  ],
+  "index": 8,
+  "junction": "J1",
+  "lane": ":J1_8_0",
+  "t": 230.0,
+  "veh": "smoke_r21_2"
+ },
+ {
+  "dir": "l",
+  "foe_lanes": [
+   ":J1_0_0"
+  ],
+  "foes": [
+   "smoke_r08_3"
+  ],
+  "index": 8,
+  "junction": "J1",
+  "lane": ":J1_8_0",
+  "t": 231.0,
+  "veh": "smoke_r21_2"
+ },
+ {
+  "dir": "l",
+  "foe_lanes": [
+   ":J1_0_0",
+   ":J1_1_0"
+  ],
+  "foes": [
+   "smoke_r07_4",
+   "smoke_r08_4"
+  ],
+  "index": 8,
+  "junction": "J1",
+  "lane": ":J1_8_0",
+  "t": 286.0,
+  "veh": "smoke_r21_3"
+ },
+ {
+  "dir": "l",
+  "foe_lanes": [
+   ":J1_0_0",
+   ":J1_1_0"
+  ],
+  "foes": [
+   "smoke_r07_4",
+   "smoke_r08_4"
+  ],
+  "index": 8,
+  "junction": "J1",
+  "lane": ":J1_8_0",
+  "t": 287.0,
+  "veh": "smoke_r21_3"
+ },
+ {
+  "dir": "l",
+  "foe_lanes": [
+   ":J1_0_0"
+  ],
+  "foes": [
+   "smoke_r08_4"
+  ],
+  "index": 8,
+  "junction": "J1",
+  "lane": ":J1_8_0",
+  "t": 288.0,
+  "veh": "smoke_r21_3"
+ },
+ {
+  "dir": "l",
+  "foe_lanes": [
+   ":J2_0_0",
+   ":J2_1_0"
+  ],
+  "foes": [
+   "smoke_r10_4",
+   "smoke_r11_4"
+  ],
+  "index": 8,
+  "junction": "J2",
+  "lane": ":J2_8_0",
+  "t": 289.0,
+  "veh": "smoke_r13_3"
+ },
+ {
+  "dir": "l",
+  "foe_lanes": [
+   ":J2_0_0",
+   ":J2_1_0"
+  ],
+  "foes": [
+   "smoke_r10_4",
+   "smoke_r11_4"
+  ],
+  "index": 8,
+  "junction": "J2",
+  "lane": ":J2_8_0",
+  "t": 290.0,
+  "veh": "smoke_r13_3"
+ },
+ {
+  "dir": "l",
+  "foe_lanes": [
+   ":J2_1_0"
+  ],
+  "foes": [
+   "smoke_r11_4"
+  ],
+  "index": 8,
+  "junction": "J2",
+  "lane": ":J2_8_0",
+  "t": 291.0,
+  "veh": "smoke_r13_3"
+ },
+ {
+  "dir": "l",
+  "foe_lanes": [
+   ":J2_1_0"
+  ],
+  "foes": [
+   "smoke_r11_4"
+  ],
+  "index": 8,
+  "junction": "J2",
+  "lane": ":J2_8_0",
+  "t": 292.0,
+  "veh": "smoke_r13_3"
+ },
+ {
+  "dir": "l",
+  "foe_lanes": [
+   ":J2_1_0"
+  ],
+  "foes": [
+   "smoke_r11_4"
+  ],
+  "index": 8,
+  "junction": "J2",
+  "lane": ":J2_8_0",
+  "t": 293.0,
+  "veh": "smoke_r13_3"
+ }
+]

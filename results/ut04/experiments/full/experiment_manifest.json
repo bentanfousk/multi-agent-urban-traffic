@@ -1,0 +1,74 @@
+{
+  "tag": "full",
+  "modes": [
+    "fixed",
+    "reactive",
+    "predictive",
+    "cooperative",
+    "predictive_raw"
+  ],
+  "scenarios": [
+    "low",
+    "medium",
+    "high",
+    "asymmetric"
+  ],
+  "seeds": [
+    50,
+    51,
+    52
+  ],
+  "end_s": "scenario",
+  "routes": {
+    "low_seed50": {
+      "file": "results\\ut04\\routes\\low_seed50.rou.xml",
+      "sha256": "4d71d03741b4c1ddb12586bd74bc238ea7d8812e547ff97f8e317b9902bfe083"
+    },
+    "low_seed51": {
+      "file": "results\\ut04\\routes\\low_seed51.rou.xml",
+      "sha256": "7d8de70a145f1fb05fe923b147de7f89913c4c234c62657f164f05043da5689a"
+    },
+    "low_seed52": {
+      "file": "results\\ut04\\routes\\low_seed52.rou.xml",
+      "sha256": "1dfa315d92c78bbcadcbde9442598df1b8b0bbb7d65e1836c02da21f972481ff"
+    },
+    "medium_seed50": {
+      "file": "results\\ut04\\routes\\medium_seed50.rou.xml",
+      "sha256": "b093ef664ba715e11465e5d7bf6cac171f8b3334e6ca63b58e6c6258113ea355"
+    },
+    "medium_seed51": {
+      "file": "results\\ut04\\routes\\medium_seed51.rou.xml",
+      "sha256": "2a3cf16a8cfb831539fd09bcf2417857e7ffda84df8b0a44aaab870b07e5ae3e"
+    },
+    "medium_seed52": {
+      "file": "results\\ut04\\routes\\medium_seed52.rou.xml",
+      "sha256": "052a8dc6723f55194a2a8e6643261305612cfc2b801921552077a9908bb6c2e2"
+    },
+    "high_seed50": {
+      "file": "results\\ut04\\routes\\high_seed50.rou.xml",
+      "sha256": "571bb4e2b712ef53f292ea97a069b920d385b8d801e4862cfe8674310ef037cc"
+    },
+    "high_seed51": {
+      "file": "results\\ut04\\routes\\high_seed51.rou.xml",
+      "sha256": "f8452f5d16ef1486172f6ea0dd0f0ebe7e03e5d4b99ba6021e4f54896a430d21"
+    },
+    "high_seed52": {
+      "file": "results\\ut04\\routes\\high_seed52.rou.xml",
+      "sha256": "c54110f4ce0f956f333408ba2c1be75c5d576819863b920cf4b59c6ecc318578"
+    },
+    "asymmetric_seed50": {
+      "file": "results\\ut04\\routes\\asymmetric_seed50.rou.xml",
+      "sha256": "b25af5994d92fff1d728e82b30681bbb9b745cfefae6cc688a06950c2771a0d2"
+    },
+    "asymmetric_seed51": {
+      "file": "results\\ut04\\routes\\asymmetric_seed51.rou.xml",
+      "sha256": "f6e018b40f0ab5d36a27509bc8fdcfc8c5c83069135a84e4c6cfe5658a9a87c1"
+    },
+    "asymmetric_seed52": {
+      "file": "results\\ut04\\routes\\asymmetric_seed52.rou.xml",
+      "sha256": "2758ee212251317677916dcb56f01ceb5e7e5aece2e942c6b2cbdb8a3fdcfac0"
+    }
+  },
+  "completed_runs": 60,
+  "failures": []
+}

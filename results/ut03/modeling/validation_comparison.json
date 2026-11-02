@@ -1,0 +1,62 @@
+{
+  "hgb_no_signal": {
+    "delta_mae_vs_cycle_lag": -0.23474710438725288,
+    "delta_mae_vs_persistence": -0.7506421661156478,
+    "relative_mae_improvement_vs_cycle_lag": 0.27578502224165324,
+    "relative_mae_improvement_vs_persistence": 0.5490798630088216,
+    "run_bootstrap_mae_difference_vs_persistence": {
+      "ci_high": -0.1334713357794822,
+      "ci_low": -1.7696755266948392,
+      "cluster": "run_id",
+      "n_boot": 2000,
+      "n_clusters": 4,
+      "point": -0.7506421661156478,
+      "seed": 0
+    }
+  },
+  "hgb_primary": {
+    "delta_mae_vs_cycle_lag": -0.3102313479046348,
+    "delta_mae_vs_persistence": -0.8261264096330297,
+    "relative_mae_improvement_vs_cycle_lag": 0.36446523762353866,
+    "relative_mae_improvement_vs_persistence": 0.6042950906642622,
+    "run_bootstrap_mae_difference_vs_persistence": {
+      "ci_high": -0.18048162734556977,
+      "ci_low": -1.886508454875827,
+      "cluster": "run_id",
+      "n_boot": 2000,
+      "n_clusters": 4,
+      "point": -0.8261264096330297,
+      "seed": 0
+    }
+  },
+  "rf_no_signal": {
+    "delta_mae_vs_cycle_lag": -0.2654646174327321,
+    "delta_mae_vs_persistence": -0.781359679161127,
+    "relative_mae_improvement_vs_cycle_lag": 0.31187249620887525,
+    "relative_mae_improvement_vs_persistence": 0.5715491148259182,
+    "run_bootstrap_mae_difference_vs_persistence": {
+      "ci_high": -0.1647121116932317,
+      "ci_low": -1.7914186229604752,
+      "cluster": "run_id",
+      "n_boot": 2000,
+      "n_clusters": 4,
+      "point": -0.781359679161127,
+      "seed": 0
+    }
+  },
+  "rf_primary": {
+    "delta_mae_vs_cycle_lag": -0.3180578202295835,
+    "delta_mae_vs_persistence": -0.8339528819579785,
+    "relative_mae_improvement_vs_cycle_lag": 0.37365991480536664,
+    "relative_mae_improvement_vs_persistence": 0.6100200000098999,
+    "run_bootstrap_mae_difference_vs_persistence": {
+      "ci_high": -0.20385450737092264,
+      "ci_low": -1.8650592637997223,
+      "cluster": "run_id",
+      "n_boot": 2000,
+      "n_clusters": 4,
+      "point": -0.8339528819579785,
+      "seed": 0
+    }
+  }
+}
