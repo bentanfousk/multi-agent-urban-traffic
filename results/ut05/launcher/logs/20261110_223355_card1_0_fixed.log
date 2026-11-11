@@ -1,0 +1,29 @@
+  File "C:\Users\LENOVO\anaconda3\Lib\site-packages\joblib\externals\loky\backend\context.py", line 257, in _count_physical_cores
+    cpu_info = subprocess.run(
+               ^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Rush hour demo: fixed | high demand seed 50 | fast-forward to 1200 s
+[t=  300s] J1 NS_green   green=20s | queue NS= 0 EW= 3 | pred NS=  8.5 EW=  1.1 | req=HOLD   applied=HOLD   (fixed_time_program) | VALID
+[t=  300s] J2 NS_green   green=20s | queue NS= 0 EW=10 | pred NS=  3.3 EW=  3.1 | req=HOLD   applied=HOLD   (fixed_time_program) | VALID
+[t=  300s] J3 NS_green   green=20s | queue NS= 3 EW= 6 | pred NS=  9.0 EW=  1.9 | req=HOLD   applied=HOLD   (fixed_time_program) | VALID
+[t=  300s] J4 NS_green   green=20s | queue NS= 0 EW= 6 | pred NS=  2.3 EW=  3.3 | req=HOLD   applied=HOLD   (fixed_time_program) | VALID
+[t=  600s] J1 EW_green   green= 5s | queue NS= 4 EW= 9 | pred NS= 12.9 EW=  8.4 | req=HOLD   applied=HOLD   (fixed_time_program) | VALID
+[t=  600s] J2 EW_green   green= 5s | queue NS= 9 EW= 9 | pred NS= 18.9 EW=  5.8 | req=HOLD   applied=HOLD   (fixed_time_program) | VALID
+[t=  600s] J3 EW_green   green= 5s | queue NS=10 EW= 7 | pred NS= 19.8 EW=  4.7 | req=HOLD   applied=HOLD   (fixed_time_program) | VALID
+[t=  600s] J4 EW_green   green= 5s | queue NS=10 EW= 1 | pred NS= 18.6 EW=  2.3 | req=HOLD   applied=HOLD   (fixed_time_program) | VALID
+[t=  900s] J1 EW_green   green=25s | queue NS= 6 EW= 3 | pred NS=  2.0 EW=  6.7 | req=HOLD   applied=HOLD   (fixed_time_program) | VALID
+[t=  900s] J2 EW_green   green=25s | queue NS=11 EW= 3 | pred NS=  4.7 EW= 11.1 | req=HOLD   applied=HOLD   (fixed_time_program) | VALID
+[t=  900s] J3 EW_green   green=25s | queue NS=22 EW= 0 | pred NS= 16.0 EW=  1.8 | req=HOLD   applied=HOLD   (fixed_time_program) | VALID
+[t=  900s] J4 EW_green   green=25s | queue NS=18 EW= 6 | pred NS= 10.5 EW= 10.7 | req=HOLD   applied=HOLD   (fixed_time_program) | VALID
+[t= 1200s] J1 NS_green   green=10s | queue NS= 0 EW= 4 | pred NS=  0.4 EW=  1.8 | req=HOLD   applied=HOLD   (fixed_time_program) | VALID
+[t= 1200s] J2 NS_green   green=10s | queue NS= 7 EW=23 | pred NS=  9.8 EW= 27.6 | req=HOLD   applied=HOLD   (fixed_time_program) | VALID
+[t= 1200s] J3 NS_green   green=10s | queue NS= 1 EW= 4 | pred NS=  5.7 EW=  0.7 | req=HOLD   applied=HOLD   (fixed_time_program) | VALID
+[t= 1200s] J4 NS_green   green=10s | queue NS=18 EW=10 | pred NS=  9.4 EW=  8.7 | req=HOLD   applied=HOLD   (fixed_time_program) | VALID
+{'completed': True, 'error': None, 'switches_applied': 0, 'mean_waiting_time_s': 81.8114}

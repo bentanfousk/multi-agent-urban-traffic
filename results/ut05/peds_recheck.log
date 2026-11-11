@@ -1,0 +1,87 @@
+30 runs to execute (recheck), 5 parallel
+  File "C:\Users\LENOVO\anaconda3\Lib\site-packages\joblib\externals\loky\backend\context.py", line 257, in _count_physical_cores
+    cpu_info = subprocess.run(
+               ^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\anaconda3\Lib\site-packages\joblib\externals\loky\backend\context.py", line 257, in _count_physical_cores
+    cpu_info = subprocess.run(
+               ^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\anaconda3\Lib\site-packages\joblib\externals\loky\backend\context.py", line 257, in _count_physical_cores
+    cpu_info = subprocess.run(
+               ^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\anaconda3\Lib\site-packages\joblib\externals\loky\backend\context.py", line 257, in _count_physical_cores
+    cpu_info = subprocess.run(
+               ^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\anaconda3\Lib\site-packages\joblib\externals\loky\backend\context.py", line 257, in _count_physical_cores
+    cpu_info = subprocess.run(
+               ^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  low   seed 50 fixed                ok (85.5 s)
+  low   seed 51 fixed                ok (85.71 s)
+  low   seed 50 cooperative          ok (85.97 s)
+  low   seed 50 ped_coop             ok (86.03 s)
+  low   seed 51 cooperative          ok (86.07 s)
+  low   seed 52 fixed                ok (47.65 s)
+  low   seed 51 ped_coop             ok (48.01 s)
+  low   seed 52 ped_coop             ok (47.73 s)
+  low   seed 52 cooperative          ok (47.8 s)
+  low   seed 53 fixed                ok (47.96 s)
+  low   seed 53 ped_coop             ok (42.65 s)
+  low   seed 54 fixed                ok (42.44 s)
+  low   seed 53 cooperative          ok (42.86 s)
+  low   seed 54 cooperative          ok (42.52 s)
+  low   seed 54 ped_coop             ok (42.01 s)
+  high  seed 50 fixed                ok (42.74 s)
+  high  seed 51 fixed                ok (42.61 s)
+  high  seed 50 ped_coop             ok (42.82 s)
+  high  seed 50 cooperative          ok (43.34 s)
+  high  seed 51 cooperative          ok (43.26 s)
+  high  seed 52 cooperative          ok (44.88 s)
+  high  seed 51 ped_coop             ok (45.32 s)
+  high  seed 52 fixed                ok (45.35 s)
+  high  seed 53 fixed                ok (44.94 s)
+  high  seed 52 ped_coop             ok (45.28 s)
+  high  seed 53 cooperative          ok (41.57 s)
+  high  seed 54 fixed                ok (41.4 s)
+  high  seed 54 cooperative          ok (41.7 s)
+  high  seed 53 ped_coop             ok (41.99 s)
+  high  seed 54 ped_coop             ok (41.64 s)
+done; failures: 0

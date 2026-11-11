@@ -1,0 +1,12 @@
+sim_time_s,agent,vehicle,source,lane,group,dist_m,speed_mps,eta_s,green_group,green_elapsed_s,remaining_green_s,requested,policy_reason,approved,veto,applied,forecast_status,fallback_reason
+610,J1,ambulance_00,local,W1_to_J1_0,EW,166.8,12.82,13.0,NS,15,15.0,SWITCH,always_switch,SWITCH,,SWITCH,DISABLED,
+620,J1,ambulance_00,local,W1_to_J1_0,EW,36.5,13.24,2.8,EW,5,25.0,SWITCH,always_switch,HOLD,min_green,HOLD,DISABLED,
+630,J2,ambulance_00,local,J1_to_J2_0,EW,201.3,13.36,15.1,EW,15,15.0,SWITCH,always_switch,SWITCH,,SWITCH,DISABLED,
+640,J2,ambulance_00,local,J1_to_J2_0,EW,67.3,13.09,5.1,NS,5,25.0,SWITCH,always_switch,HOLD,min_green,HOLD,DISABLED,
+650,J2,ambulance_00,local,J1_to_J2_0,EW,1.0,0.01,0.5,NS,15,15.0,SWITCH,always_switch,SWITCH,,SWITCH,DISABLED,
+910,J1,ambulance_01,local,N1_to_J1_0,NS,167.9,12.67,13.3,EW,15,15.0,SWITCH,always_switch,SWITCH,,SWITCH,DISABLED,
+920,J1,ambulance_01,local,N1_to_J1_0,NS,52.6,11.31,4.7,NS,5,25.0,SWITCH,always_switch,HOLD,min_green,HOLD,DISABLED,
+930,J3,ambulance_01,local,J1_to_J3_0,NS,241.3,11.37,21.2,NS,15,15.0,SWITCH,always_switch,SWITCH,,SWITCH,DISABLED,
+940,J3,ambulance_01,local,J1_to_J3_0,NS,132.1,11.01,12.0,EW,5,25.0,SWITCH,always_switch,HOLD,min_green,HOLD,DISABLED,
+950,J3,ambulance_01,local,J1_to_J3_0,NS,22.7,7.82,2.9,EW,15,15.0,SWITCH,always_switch,SWITCH,,SWITCH,DISABLED,
+960,J3,ambulance_01,local,J1_to_J3_0,NS,6.5,4.92,1.3,NS,5,25.0,SWITCH,always_switch,HOLD,min_green,HOLD,DISABLED,

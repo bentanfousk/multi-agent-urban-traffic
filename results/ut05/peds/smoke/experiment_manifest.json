@@ -1,0 +1,16 @@
+{
+  "levels": [
+    "high"
+  ],
+  "seeds": [
+    47
+  ],
+  "variants": [
+    "fixed",
+    "cooperative",
+    "ped_coop"
+  ],
+  "routes": {},
+  "completed_runs": 3,
+  "failures": []
+}

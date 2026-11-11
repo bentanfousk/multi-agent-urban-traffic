@@ -1,0 +1,27 @@
+***Starting server on port 53747 ***
+Loading net-file from 'C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\config\../network/urban.net.xml' ... done (6ms).
+Loading additional-files from 'C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\config\traffic_lights.add.xml' ... done (53ms).
+Loading route-files incrementally from 'C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\results\ut05\routes\emergency\high_seed50_amb.rou.xml'
+Loading done.
+Simulation version 1.28.0 started with time: 0.00.
+Warning: Vehicle 'high_01897'; junction collision with vehicle 'high_01664', lane=':J2_8_0', gap=-1.00, time=3302.00, stage=move.
+Warning: Vehicle 'high_01794'; junction collision with vehicle 'high_02185', lane=':J2_13_0', gap=-1.00, time=3977.00, stage=move.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 59.77s
+ TraCI-Duration: 53.76s
+ Real time factor: 70.2752
+ UPS: 13290.688530
+Vehicles:
+ Inserted: 2377 (Loaded: 2388)
+ Running: 83
+ Waiting: 11
+ Teleports: 0 (Collisions: 2)
+Statistics (avg of 2294):
+ RouteLength: 935.74
+ Speed: 4.77
+ Duration: 323.88
+ WaitingTime: 173.66
+ TimeLoss: 254.43
+ DepartDelay: 9.55

@@ -1,0 +1,46 @@
+  File "C:\Users\LENOVO\anaconda3\Lib\site-packages\joblib\externals\loky\backend\context.py", line 257, in _count_physical_cores
+    cpu_info = subprocess.run(
+               ^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UT-05 demo: priority | medium seed 50 | medium_seed50_amb.rou.xml. Ambulances are RED (departures 600, 900, ..., 2700 s).
+[t=   50s] J1 EW_green   green=15s | queue NS= 1 EW= 0 | pred     n/a           | req=SWITCH applied=SWITCH (served_group_empty) | COLD_START -> fallback(forecast_COLD_START)
+[t=  130s] J3 EW_green   green=25s | queue NS= 2 EW= 0 | pred NS=  0.2 EW=  0.2 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t=  140s] J1 NS_green   green=15s | queue NS= 0 EW= 5 | pred NS=  0.3 EW=  0.6 | req=SWITCH applied=SWITCH (opposing_demand_exceeds_threshold) | VALID
+[t=  150s] J2 NS_green   green=10s | queue NS= 0 EW= 1 | pred NS=  0.1 EW=  0.3 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t=  190s] J3 EW_green   green=20s | queue NS= 3 EW= 0 | pred NS=  0.3 EW=  0.1 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t=  200s] J4 EW_green   green=25s | queue NS= 4 EW= 0 | pred NS=  0.3 EW=  0.2 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t=  220s] J3 NS_green   green=25s | queue NS= 0 EW= 1 | pred NS=  0.2 EW=  0.1 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t=  230s] J1 EW_green   green=15s | queue NS= 1 EW= 0 | pred NS=  0.6 EW=  0.1 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t=  240s] J2 EW_green   green=15s | queue NS= 5 EW= 0 | pred NS=  0.8 EW=  0.6 | req=SWITCH applied=SWITCH (opposing_demand_exceeds_threshold) | VALID
+[t=  260s] J4 EW_green   green=20s | queue NS= 4 EW= 0 | pred NS=  0.5 EW=  0.1 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t=  300s] J1 EW_green   green=30s | queue NS= 2 EW= 0 | pred NS=  0.2 EW=  1.6 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  300s] J2 EW_green   green=20s | queue NS= 6 EW= 0 | pred NS=  1.1 EW=  0.2 | req=SWITCH applied=SWITCH (opposing_demand_exceeds_threshold) | VALID
+[t=  300s] J3 EW_green   green= 5s | queue NS= 1 EW= 0 | pred NS=  4.2 EW=  0.3 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  300s] J4 all_red_1  green= -- | queue NS= 0 EW= 3 | pred NS=  4.7 EW=  0.5 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t=  330s] J2 NS_green   green=25s | queue NS= 0 EW= 1 | pred NS=  0.3 EW=  0.3 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t=  350s] J4 NS_green   green=15s | queue NS= 0 EW= 1 | pred NS=  0.2 EW=  0.2 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t=  360s] J1 EW_green   green=20s | queue NS= 2 EW= 0 | pred NS=  0.2 EW=  0.2 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t=  390s] J3 EW_green   green=25s | queue NS= 6 EW= 0 | pred NS=  0.3 EW=  0.2 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t=  410s] J1 EW_green   green=10s | queue NS= 5 EW= 0 | pred NS=  1.6 EW=  0.2 | req=SWITCH applied=SWITCH (opposing_demand_exceeds_threshold) | VALID
+[t=  460s] J1 EW_green   green=10s | queue NS= 1 EW= 0 | pred NS=  0.0 EW=  0.1 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t=  460s] J2 NS_green   green=20s | queue NS= 0 EW= 2 | pred NS=  0.2 EW=  0.5 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t=  470s] J4 NS_green   green=10s | queue NS= 0 EW= 1 | pred NS=  0.1 EW=  0.2 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t=  560s] J3 NS_green   green=25s | queue NS= 0 EW= 2 | pred NS=  0.2 EW=  0.3 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t=  600s] J1 EW_green   green=30s | queue NS= 4 EW= 0 | pred NS=  0.9 EW=  0.6 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  600s] J2 NS_green   green=30s | queue NS= 0 EW= 1 | pred NS=  1.4 EW=  0.3 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  600s] J3 all_red_2  green= -- | queue NS= 1 EW= 0 | pred NS=  0.1 EW=  3.4 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t=  600s] J4 NS_green   green=20s | queue NS= 0 EW= 3 | pred NS=  0.7 EW=  0.2 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  610s] J1 NS_green   green= 5s | queue NS= 0 EW= 1 | pred NS=  0.6 EW=  3.6 | req=SWITCH applied=HOLD   (min_green) | VALID
+[t=  620s] J1 NS_green   green=15s | queue NS= 0 EW= 1 | pred NS=  1.5 EW=  0.1 | req=SWITCH applied=SWITCH (emergency_preempt_local) | VALID
+[t=  620s] J2 EW_green   green=15s | queue NS= 2 EW= 0 | pred NS=  0.1 EW=  1.7 | req=HOLD   applied=HOLD   (emergency_hold_eta) | VALID
+[t=  630s] J2 EW_green   green=25s | queue NS= 2 EW= 2 | pred NS=  0.2 EW=  4.1 | req=EXTEND applied=HOLD   (no_confirmed_emergency) | VALID
+[t=  640s] J1 EW_green   green=15s | queue NS= 5 EW= 0 | pred NS=  1.7 EW=  0.1 | req=SWITCH applied=SWITCH (served_group_empty) | VALID
+[t=  640s] J2 all_red_2  green= -- | queue NS= 2 EW= 2 | pred NS=  0.1 EW=  6.3 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+{'completed': True, 'emergency_extensions_sent': 0, 'supervisor_vetoes': {'natural_end_of_green': 1, 'min_green': 2, 'no_confirmed_emergency': 1}}

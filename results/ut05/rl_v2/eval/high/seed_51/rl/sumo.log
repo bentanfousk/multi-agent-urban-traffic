@@ -1,0 +1,61 @@
+***Starting server on port 62854 ***
+Loading net-file from 'C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\network\ut05_peds\urban_peds.net.xml' ... done (10ms).
+Loading additional-files from 'C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\network\ut05_peds\traffic_lights_peds.add.xml' ... done (1ms).
+Loading route-files incrementally from 'C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\results\ut05\routes\emergency\high_seed51_amb.rou.xml'
+Loading route-files incrementally from 'C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\results\ut05\routes\peds\peds_high_seed51.rou.xml'
+Loading done.
+Simulation version 1.28.0 started with time: 0.00.
+Warning: Vehicle 'high_00592'; junction collision with vehicle 'high_00675', lane=':J4_2_0', gap=-1.00, time=1126.00, stage=move.
+Warning: Vehicle 'high_01114'; junction collision with vehicle 'high_01204', lane=':J4_2_0', gap=-1.00, time=2167.00, stage=move.
+Warning: Vehicle 'high_01234'; junction collision with vehicle 'high_01154', lane=':J4_11_0', gap=-1.00, time=2324.00, stage=move.
+Warning: Vehicle 'high_01480'; junction collision with vehicle 'high_01411', lane=':J4_11_0', gap=-1.00, time=2646.00, stage=move.
+Warning: Vehicle 'high_01733' collision with person 'ped768', lane=':J2_12_0', time=2790.00, stage=events.
+Warning: Vehicle 'high_01733' collision with person 'ped749', lane=':J2_12_0', time=2790.00, stage=events.
+Warning: Vehicle 'high_01428'; junction collision with vehicle 'high_01683', lane=':J2_16_0', gap=-1.00, time=2940.00, stage=move.
+Warning: Vehicle 'high_01920'; junction collision with vehicle 'high_01976', lane=':J1_18_0', gap=-1.00, time=3030.00, stage=move.
+Warning: Vehicle 'high_01885'; junction collision with vehicle 'high_01597', lane=':J2_11_0', gap=-1.00, time=3364.00, stage=move.
+Warning: Vehicle 'high_02078'; junction collision with vehicle 'high_01658', lane=':J4_11_0', gap=-1.00, time=3403.00, stage=move.
+Warning: Vehicle 'high_02091'; junction collision with vehicle 'high_01675', lane=':J4_11_0', gap=-1.00, time=3466.00, stage=move.
+Warning: Vehicle 'high_01549'; junction collision with vehicle 'high_02091', lane=':J4_13_0', gap=-1.00, time=3533.00, stage=move.
+Warning: Teleporting vehicle 'high_01880'; waited too long (yield), lane='N2_to_J2_1', time=3622.00.
+Warning: Person 'ped1086' is jammed on edge ':J4_w3', time=3772.00.
+Warning: Teleporting vehicle 'high_01684'; waited too long (jam), lane=':J4_7_0', time=3837.00.
+Warning: Teleporting vehicle 'high_02108'; waited too long (yield), lane=':J4_11_0', time=3837.00.
+Warning: Vehicle 'high_01684' ends teleporting on edge 'J4_to_J2', time=3837.00.
+Warning: Vehicle 'high_02108' ends teleporting on edge 'J4_to_J2', time=3837.00.
+Warning: Vehicle 'high_01880' ends teleporting on edge 'J2_to_J4', time=3900.00.
+Warning: Teleporting vehicle 'high_02286'; waited too long (yield), lane='W1_to_J1_1', time=3944.00.
+Warning: Vehicle 'high_02286' ends teleporting on edge 'J1_to_J2', time=3955.00.
+Warning: Person 'ped1168' is jammed on edge ':J3_w3', time=4025.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 123.06s
+ TraCI-Duration: 109.70s
+ Real time factor: 34.1289
+ UPS: 9125.813608
+ UPS-Persons: 5701.770638
+Vehicles:
+ Inserted: 2244 (Loaded: 2405)
+ Running: 315
+ Waiting: 161
+ Teleports: 4 (Collisions: 12, Jam: 1, Yield: 3)
+Persons:
+ Inserted: 1200
+ Running: 32
+ Jammed: 2
+Statistics (avg of 1929):
+ RouteLength: 920.72
+ Speed: 3.82
+ Duration: 421.62
+ WaitingTime: 223.40
+ TimeLoss: 353.05
+ DepartDelay: 7.29
+Pedestrian Statistics (avg of 1168 walks):
+ RouteLength: 692.32
+ Duration: 580.22
+ TimeLoss: 77.75
+DijkstraRouter answered 27214 queries and explored 20.76 edges on average.
+DijkstraRouter spent 0.17s answering queries (0.01ms on average).
+DijkstraRouter answered 1200 queries and explored 86.61 edges on average.
+DijkstraRouter spent 0.02s answering queries (0.02ms on average).

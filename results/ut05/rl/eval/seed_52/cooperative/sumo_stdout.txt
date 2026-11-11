@@ -1,0 +1,24 @@
+***Starting server on port 53726 ***
+Loading net-file from 'C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\config\../network/urban.net.xml' ... done (6ms).
+Loading additional-files from 'C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\config\traffic_lights.add.xml' ... done (42ms).
+Loading route-files incrementally from 'C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\results\ut05\routes\emergency\medium_seed52_amb.rou.xml'
+Loading done.
+Simulation version 1.28.0 started with time: 0.00.
+Simulation ended at time: 1200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 19.31s
+ TraCI-Duration: 18.59s
+ Real time factor: 62.1601
+ UPS: 2044.237244
+Vehicles:
+ Inserted: 389 (Loaded: 407)
+ Running: 39
+ Waiting: 0
+Statistics (avg of 350):
+ RouteLength: 941.78
+ Speed: 9.33
+ Duration: 106.69
+ WaitingTime: 21.71
+ TimeLoss: 37.03
+ DepartDelay: 0.51

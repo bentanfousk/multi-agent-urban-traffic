@@ -1,0 +1,3 @@
+# UT-05: raw SUMO outputs are not versioned (CSV/JSON summaries are). Route/person input files are kept.
+results/ut05/**/*.xml
+!results/ut05/routes/**/*.xml

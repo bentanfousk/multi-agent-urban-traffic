@@ -1,0 +1,8 @@
+Warning: Vehicle 'high_01376'; junction collision with vehicle 'high_01514', lane=':J1_8_0', gap=-1.00, time=2586.00, stage=move.
+Warning: Vehicle 'high_01005'; junction collision with vehicle 'high_01499', lane=':J3_15_0', gap=-1.00, time=2708.00, stage=move.
+Warning: Vehicle 'high_01639'; junction collision with vehicle 'high_01551', lane=':J4_17_0', gap=-1.00, time=2727.00, stage=move.
+Warning: Person 'ped827' is jammed on edge ':J4_c3', time=2746.00.
+Warning: Vehicle 'high_01559'; junction collision with vehicle 'high_01671', lane=':J4_11_0', gap=-1.00, time=2762.00, stage=move.
+Warning: Vehicle 'high_01559'; junction collision with vehicle 'high_01166', lane=':J4_11_0', gap=-1.00, time=2771.00, stage=move.
+Warning: Vehicle 'high_01780'; junction collision with vehicle 'high_01187', lane=':J1_8_0', gap=-1.00, time=3156.00, stage=move.
+Warning: Vehicle 'high_01949'; junction collision with vehicle 'high_01856', lane=':J4_11_0', gap=-1.00, time=3275.00, stage=move.

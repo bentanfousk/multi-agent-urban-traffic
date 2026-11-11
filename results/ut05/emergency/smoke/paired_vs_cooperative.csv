@@ -1,0 +1,2 @@
+scenario,seed,mode,baseline,delta_amb_travel_time_s,delta_amb_stops,delta_amb_time_stopped_s,delta_amb_time_loss_s,delta_others_mean_time_loss_s,delta_others_mean_waiting_s,delta_emergency_holds,delta_switches_applied,delta_event_forecast_fallback_pct,delta_event_unsupported_pct,delta_teleports,delta_collisions
+medium,47,priority,cooperative,-54.5,-2.0,-45.0,-54.835,-1.643,-0.98,3,-1,2.59,2.59,0,0

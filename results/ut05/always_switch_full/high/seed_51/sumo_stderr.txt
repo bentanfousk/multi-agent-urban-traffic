@@ -1,0 +1,6 @@
+Warning: Vehicle 'high_01693'; junction collision with vehicle 'high_01561', lane=':J4_15_0', gap=-1.00, time=2666.00, stage=move.
+Warning: Vehicle 'high_01713'; junction collision with vehicle 'high_01759', lane=':J3_2_0', gap=-1.00, time=2676.00, stage=move.
+Warning: Vehicle 'high_01599'; junction collision with vehicle 'high_01843', lane=':J4_2_0', gap=-1.00, time=2937.00, stage=move.
+Warning: Vehicle 'high_01938'; junction collision with vehicle 'high_01966', lane=':J4_14_0', gap=-1.00, time=3165.00, stage=move.
+Warning: Vehicle 'high_02368'; junction collision with vehicle 'high_02308', lane=':J3_15_0', gap=-1.00, time=3607.00, stage=move.
+Warning: Vehicle 'high_02316'; junction collision with vehicle 'high_02245', lane=':J4_11_0', gap=-1.00, time=3719.00, stage=move.

@@ -1,0 +1,3 @@
+Warning: Vehicle 'high_00932'; junction collision with vehicle 'high_01062', lane=':J4_2_0', gap=-1.00, time=1807.00, stage=move.
+Warning: Vehicle 'high_01066' collision with person 'ped451', lane=':J4_10_0', time=1826.00, stage=move.
+Warning: Vehicle 'high_01038'; junction collision with vehicle 'high_00999', lane=':J2_8_0', gap=-1.00, time=2119.00, stage=move.

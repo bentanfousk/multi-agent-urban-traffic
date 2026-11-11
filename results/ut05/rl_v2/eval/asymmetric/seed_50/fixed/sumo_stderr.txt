@@ -1,0 +1,1 @@
+Warning: Vehicle 'asymmetric_00834' collision with person 'ped775', lane=':J1_18_0', time=2578.00, stage=events.

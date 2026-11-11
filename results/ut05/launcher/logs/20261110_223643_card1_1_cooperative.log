@@ -1,0 +1,29 @@
+  File "C:\Users\LENOVO\anaconda3\Lib\site-packages\joblib\externals\loky\backend\context.py", line 257, in _count_physical_cores
+    cpu_info = subprocess.run(
+               ^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Rush hour demo: cooperative | high demand seed 50 | fast-forward to 1200 s
+[t=  300s] J1 EW_green   green=10s | queue NS= 8 EW= 3 | pred NS=  8.7 EW=  2.6 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  300s] J2 EW_green   green=15s | queue NS= 3 EW= 5 | pred NS=  2.0 EW=  6.6 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  300s] J3 EW_green   green=15s | queue NS= 6 EW= 1 | pred NS=  1.7 EW=  2.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  300s] J4 EW_green   green= 5s | queue NS= 1 EW= 0 | pred NS=  4.4 EW=  0.6 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  600s] J1 NS_green   green=15s | queue NS= 2 EW= 8 | pred NS=  6.8 EW=  3.0 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  600s] J2 NS_green   green=30s | queue NS=10 EW=19 | pred NS= 18.0 EW=  8.8 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  600s] J3 NS_green   green=15s | queue NS= 3 EW= 6 | pred NS=  8.2 EW=  2.4 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  600s] J4 all_red_1  green= -- | queue NS= 1 EW=14 | pred NS= 11.2 EW=  1.9 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t=  900s] J1 NS_green   green=15s | queue NS= 5 EW= 2 | pred NS=  5.7 EW=  1.1 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  900s] J2 EW_green   green=25s | queue NS=19 EW= 1 | pred NS=  6.2 EW= 14.6 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  900s] J3 NS_green   green=15s | queue NS= 6 EW=14 | pred NS=  9.4 EW=  9.3 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t=  900s] J4 EW_green   green= 5s | queue NS= 6 EW= 1 | pred NS= 14.8 EW=  2.7 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1200s] J1 NS_green   green=10s | queue NS= 0 EW= 3 | pred NS=  1.9 EW=  5.2 | req=SWITCH applied=SWITCH (opposing_demand_exceeds_threshold) | VALID
+[t= 1200s] J2 EW_green   green=15s | queue NS=18 EW= 9 | pred NS= 15.3 EW= 14.2 | req=HOLD   applied=HOLD   (served_demand_sufficient) | VALID
+[t= 1200s] J3 all_red_2  green= -- | queue NS= 4 EW= 0 | pred NS=  0.5 EW=  4.0 | req=HOLD   applied=HOLD   (transition_in_progress) | VALID
+[t= 1200s] J4 EW_green   green=15s | queue NS=11 EW= 0 | pred NS= 10.1 EW=  5.9 | req=SWITCH applied=SWITCH (opposing_demand_exceeds_threshold) | VALID
+{'completed': True, 'error': None, 'switches_applied': 48, 'mean_waiting_time_s': 76.2602}

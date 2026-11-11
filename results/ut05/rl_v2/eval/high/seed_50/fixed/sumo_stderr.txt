@@ -1,0 +1,78 @@
+Warning: Vehicle 'high_00634'; junction collision with vehicle 'high_00609', lane=':J2_8_0', gap=-1.00, time=1411.00, stage=move.
+Warning: Vehicle 'high_00738'; junction collision with vehicle 'high_01064', lane=':J4_2_0', gap=-1.00, time=2107.00, stage=move.
+Warning: Vehicle 'high_00918'; junction collision with vehicle 'high_00944', lane=':J2_15_0', gap=-1.00, time=2567.00, stage=move.
+Warning: Teleporting vehicle 'high_01300'; waited too long (jam), lane='S2_to_J4_1', time=2619.00.
+Warning: Vehicle 'high_01300' ends teleporting on edge 'J4_to_J2', time=2659.00.
+Warning: Teleporting vehicle 'high_01305'; waited too long (yield), lane='J3_to_J4_1', time=2679.00.
+Warning: Vehicle 'high_01657' collision with person 'ped741', lane=':J1_18_0', time=2824.00, stage=events.
+Warning: Vehicle 'high_01657' collision with person 'ped865', lane=':J1_18_0', time=2835.00, stage=events.
+Warning: Teleporting vehicle 'high_01505'; waited too long (yield), lane='N1_to_J1_1', time=2835.00.
+Warning: Teleporting vehicle 'high_00950'; waited too long (yield), lane='E1_to_J2_1', time=2878.00.
+Warning: Vehicle 'high_01657' collision with person 'ped815', lane=':J1_18_0', time=2906.00, stage=events.
+Warning: Vehicle 'high_01657' collision with person 'ped896', lane=':J1_18_0', time=2908.00, stage=events.
+Warning: Teleporting vehicle 'high_01475'; waited too long (yield), lane='N2_to_J2_1', time=2913.00.
+Warning: Vehicle 'high_01305' ends teleporting on edge 'J4_to_J2', time=2920.00.
+Warning: Vehicle 'high_01657' collision with person 'ped837', lane=':J1_18_0', time=2941.00, stage=events.
+Warning: Teleporting vehicle 'high_01329'; waited too long (jam), lane='S2_to_J4_1', time=2969.00.
+Warning: Vehicle 'high_01657' collision with person 'ped820', lane=':J1_18_0', time=3014.00, stage=events.
+Warning: Vehicle 'high_01657' collision with person 'ped823', lane=':J1_18_0', time=3018.00, stage=events.
+Warning: Vehicle 'high_01657' collision with person 'ped851', lane=':J1_18_0', time=3045.00, stage=events.
+Warning: Teleporting vehicle 'high_01143'; waited too long (yield), lane='J2_to_J1_1', time=3096.00.
+Warning: Vehicle 'high_00950' ends teleporting on edge 'J2_to_J1', time=3096.00.
+Warning: Teleporting vehicle 'high_01144'; waited too long (yield), lane='J2_to_J1_1', time=3115.00.
+Warning: Vehicle 'high_01144' ends teleporting on edge 'J1_to_N1', time=3115.00.
+Warning: Vehicle 'high_01475' ends teleporting on edge 'J2_to_J1', time=3117.00.
+Warning: Vehicle 'high_01505' ends teleporting on edge 'J3_to_S1', time=3122.00.
+Warning: Teleporting vehicle 'high_01663'; waited too long (yield), lane='W1_to_J1_1', time=3123.00.
+Warning: Teleporting vehicle 'high_00954'; waited too long (jam), lane='E1_to_J2_1', time=3213.00.
+Warning: Vehicle 'high_01356' collision with person 'ped906', lane=':J4_10_0', time=3227.00, stage=events.
+Warning: Person 'ped987' is jammed on edge ':J2_c0', time=3280.00.
+Warning: Person 'ped945' is jammed on edge ':J3_c0', time=3290.00.
+Warning: Teleporting vehicle 'high_01697'; waited too long (yield), lane='W2_to_J3_1', time=3297.00.
+Warning: Teleporting vehicle 'high_01376'; waited too long (yield), lane='J1_to_J3_1', time=3348.00.
+Warning: Vehicle 'high_01143' ends teleporting on edge 'J1_to_J3', time=3348.00.
+Warning: Teleporting vehicle 'high_01379'; waited too long (yield), lane='J1_to_J3_1', time=3360.00.
+Warning: Teleporting vehicle 'high_01541'; waited too long (jam), lane='N1_to_J1_1', time=3384.00.
+Warning: Vehicle 'high_01541' ends teleporting on edge 'J1_to_J3', time=3409.00.
+Warning: Vehicle 'high_01663' ends teleporting on edge 'J3_to_S1', time=3410.00.
+Warning: Vehicle 'high_00954' ends teleporting on edge 'J1_to_W1', time=3500.00.
+Warning: Teleporting vehicle 'high_00956'; waited too long (yield), lane='E1_to_J2_1', time=3518.00.
+Warning: Vehicle 'high_00956' ends teleporting on edge 'J2_to_J1', time=3518.00.
+Warning: Vehicle 'high_01329' ends teleporting on edge 'J2_to_J1', time=3529.00.
+Warning: Person 'ped991' is jammed on edge ':J3_w2', time=3570.00.
+Warning: Teleporting vehicle 'high_01281'; waited too long (yield), lane='E2_to_J4_1', time=3578.00.
+Warning: Teleporting vehicle 'high_01404'; waited too long (yield), lane='J3_to_J4_1', time=3580.00.
+Warning: Vehicle 'high_01376' ends teleporting on edge 'J3_to_J4', time=3580.00.
+Warning: Vehicle 'high_01697' ends teleporting on edge 'J4_to_E2', time=3584.00.
+Warning: Teleporting vehicle 'high_01424'; waited too long (yield), lane='J3_to_J4_1', time=3605.00.
+Warning: Person 'ped945' is jammed on edge ':J3_w1', time=3622.00.
+Warning: Person 'ped1025' is jammed on edge ':J3_w2', time=3630.00.
+Warning: Teleporting vehicle 'high_01770'; waited too long (yield), lane=':J3_16_0', time=3634.00.
+Warning: Person 'ped1045' is jammed on edge ':J2_c2', time=3636.00.
+Warning: Teleporting vehicle 'high_01738'; waited too long (yield), lane='W2_to_J3_1', time=3638.00.
+Warning: Vehicle 'high_01379' ends teleporting on edge 'J4_to_E2', time=3647.00.
+Warning: Vehicle 'high_01738' ends teleporting on edge 'J3_to_J4', time=3654.00.
+Warning: Vehicle 'high_01770' ends teleporting on edge 'J3_to_J4', time=3657.00.
+Warning: Vehicle 'high_01374'; junction collision with vehicle 'high_01389', lane=':J3_5_0', gap=-1.00, time=3682.00, stage=move.
+Warning: Teleporting vehicle 'high_01779'; waited too long (yield), lane='W1_to_J1_1', time=3774.00.
+Warning: Teleporting vehicle 'high_00743'; waited too long (yield), lane='J2_to_J1_1', time=3781.00.
+Warning: Vehicle 'high_01404' ends teleporting on edge 'J2_to_E1', time=3867.00.
+Warning: Vehicle 'high_01424' ends teleporting on edge 'J2_to_N2', time=3892.00.
+Warning: Teleporting vehicle 'high_01123'; waited too long (yield), lane='J4_to_J2_1', time=3901.00.
+Warning: Teleporting vehicle 'high_01446'; waited too long (yield), lane='J3_to_J4_1', time=3927.00.
+Warning: Teleporting vehicle 'high_01292'; waited too long (yield), lane='E2_to_J4_1', time=3934.00.
+Warning: Person 'ped1147' is jammed on edge ':J3_w3', time=3977.00.
+Warning: Teleporting vehicle 'high_01401'; waited too long (yield), lane='J1_to_J3_1', time=3978.00.
+Warning: Vehicle 'high_00743' ends teleporting on edge 'J1_to_J3', time=3978.00.
+Warning: Teleporting vehicle 'high_01374'; waited too long (yield), lane=':J3_5_0', time=3982.00.
+Warning: Vehicle 'high_01374' ends teleporting on edge 'J3_to_S1', time=3982.00.
+Warning: Person 'ped1144' is jammed on edge ':J3_w2', time=3988.00.
+Warning: Teleporting vehicle 'high_01416'; waited too long (yield), lane='J1_to_J3_1', time=3990.00.
+Warning: Vehicle 'high_01779' ends teleporting on edge 'J1_to_J3', time=3991.00.
+Warning: Teleporting vehicle 'high_01558'; waited too long (yield), lane='N1_to_J1_1', time=4029.00.
+Warning: Vehicle 'high_01401' ends teleporting on edge 'J3_to_J4', time=4081.00.
+Warning: Vehicle 'high_01123' ends teleporting on edge 'J2_to_J1', time=4101.00.
+Warning: Vehicle 'high_00771'; junction collision with vehicle 'high_01451', lane=':J1_15_0', gap=-1.00, time=4113.00, stage=move.
+Warning: Vehicle 'high_01281' ends teleporting on edge 'J1_to_W1', time=4151.00.
+Warning: Vehicle 'high_01125'; junction collision with vehicle 'high_00981', lane=':J2_8_0', gap=-1.00, time=4157.00, stage=move.
+Warning: Vehicle 'high_01416' ends teleporting on edge 'J4_to_S2', time=4193.00.

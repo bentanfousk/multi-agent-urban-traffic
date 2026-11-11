@@ -1,0 +1,16 @@
+sim_time_s,agent,vehicle,source,lane,group,dist_m,speed_mps,eta_s,green_group,green_elapsed_s,remaining_green_s,requested,policy_reason,approved,veto,applied,forecast_status,fallback_reason
+610,J1,ambulance_00,local,W1_to_J1_0,EW,169.0,13.72,12.3,,,0.0,HOLD,transition_in_progress,HOLD,,HOLD,VALID,
+620,J1,ambulance_00,local,W1_to_J1_0,EW,37.2,13.34,2.8,NS,10,20.0,SWITCH,emergency_preempt_local,SWITCH,,SWITCH,VALID,
+620,J2,ambulance_00,eta_msg,J1_to_J2_0,EW,,,22.9,NS,20,10.0,SWITCH,emergency_preempt_eta,SWITCH,,SWITCH,VALID,
+630,J2,ambulance_00,local,J1_to_J2_0,EW,271.8,10.13,26.8,EW,5,25.0,HOLD,emergency_hold_local,HOLD,,HOLD,VALID,
+630,J2,ambulance_00,eta_msg,J1_to_J2_0,EW,,,13.4,EW,5,25.0,HOLD,emergency_hold_local,HOLD,,HOLD,VALID,
+640,J2,ambulance_00,local,J1_to_J2_0,EW,140.5,13.52,10.4,EW,15,15.0,HOLD,emergency_hold_local,HOLD,,HOLD,VALID,
+650,J2,ambulance_00,local,J1_to_J2_0,EW,9.2,12.97,0.7,EW,25,5.0,EXTEND,emergency_extend_local,EXTEND,,EXTEND,VALID,
+910,J1,ambulance_01,local,N1_to_J1_0,NS,169.1,12.33,13.7,EW,10,20.0,SWITCH,emergency_preempt_local,SWITCH,,SWITCH,VALID,
+920,J1,ambulance_01,local,N1_to_J1_0,NS,43.2,11.71,3.7,NS,5,25.0,HOLD,emergency_hold_local,HOLD,,HOLD,VALID,
+920,J3,ambulance_01,eta_msg,J1_to_J3_0,NS,,,24.3,EW,30,0.0,SWITCH,emergency_preempt_eta,HOLD,natural_end_of_green,HOLD,VALID,
+930,J3,ambulance_01,local,J1_to_J3_0,NS,213.8,13.73,15.6,NS,5,25.0,HOLD,emergency_hold_local,HOLD,,HOLD,VALID,
+930,J3,ambulance_01,eta_msg,J1_to_J3_0,NS,,,14.3,NS,5,25.0,HOLD,emergency_hold_local,HOLD,,HOLD,VALID,
+940,J3,ambulance_01,local,J1_to_J3_0,NS,86.4,13.38,6.5,NS,15,15.0,HOLD,emergency_hold_local,HOLD,,HOLD,VALID,
+950,J3,ambulance_01,local,J1_to_J3_0,NS,33.5,0.0,16.8,NS,25,5.0,EXTEND,emergency_extend_local,EXTEND,,EXTEND,VALID,
+960,J3,ambulance_01,local,J1_to_J3_0,NS,18.6,4.09,4.5,NS,35,0.0,EXTEND,emergency_extend_local,EXTEND,,EXTEND,UNSUPPORTED_SIGNAL_STATE,forecast_UNSUPPORTED_SIGNAL_STATE

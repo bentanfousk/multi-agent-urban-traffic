@@ -1,0 +1,21 @@
+{
+  "scenarios": [
+    "medium"
+  ],
+  "seeds": [
+    47
+  ],
+  "modes": [
+    "cooperative",
+    "priority"
+  ],
+  "routes": {
+    "medium_seed47": {
+      "file": "results\\ut05\\routes\\emergency\\medium_seed47_amb.rou.xml",
+      "sha256": "f773853112c318ee57e6e922c57bf0117311dd6237b936c517806b4da9846a3a"
+    }
+  },
+  "completed_runs": 2,
+  "failures": [],
+  "event_window": "[ambulance depart, arrival + 60 s], all 4 agents"
+}

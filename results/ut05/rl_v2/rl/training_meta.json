@@ -1,0 +1,58 @@
+{
+  "variant": "rl",
+  "budget_episodes": 640,
+  "episodes_trained": 480,
+  "stop_reason": "early stop: no validation improvement for 4 checkpoints",
+  "best_val_reward": -0.8164583333333335,
+  "best_episode": 160,
+  "train_minutes": 34.5,
+  "workers": 10,
+  "episode_s": 1800,
+  "grad_steps_per_round": 500,
+  "validation": [
+    [
+      "medium",
+      70
+    ],
+    [
+      "high",
+      70
+    ],
+    [
+      "medium",
+      71
+    ],
+    [
+      "high",
+      71
+    ],
+    [
+      "medium",
+      72
+    ],
+    [
+      "high",
+      72
+    ],
+    [
+      "medium",
+      73
+    ],
+    [
+      "high",
+      73
+    ]
+  ],
+  "train_seeds": [
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69
+  ]
+}

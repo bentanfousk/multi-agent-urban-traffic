@@ -1,0 +1,1 @@
+Warning: Vehicle 'high_01042'; junction collision with vehicle 'high_01212', lane=':J2_7_0', gap=-1.00, time=1850.00, stage=move.

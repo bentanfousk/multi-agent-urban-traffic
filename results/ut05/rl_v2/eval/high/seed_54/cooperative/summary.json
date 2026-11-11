@@ -1,0 +1,416 @@
+{
+  "mode": "cooperative",
+  "scenario": "high",
+  "seed": 54,
+  "network": "ut05_peds",
+  "end_s": 4200,
+  "end_time_reached_s": 4200,
+  "completed": true,
+  "error": null,
+  "route_files": [
+    "results\\ut05\\routes\\emergency\\high_seed54_amb.rou.xml",
+    "results\\ut05\\routes\\peds\\peds_high_seed54.rou.xml"
+  ],
+  "route_sha256": "083d7963d55fdc5746ef6c6bc322e70bf50407ae22d65eefb09af97eaa6e53c9+4d941afa8c53fa0c71905d8b4591f405cd81c6312fcdeb5e4594883edf7d17af",
+  "phase_commands_sent": 174,
+  "emergency_extensions_sent": 0,
+  "ambulance_agent_epochs": 585,
+  "supervisor_vetoes": {
+    "min_green": 13,
+    "natural_end_of_green": 33,
+    "incident_lock": 47
+  },
+  "supervisor_verification_failures": [],
+  "agents_in_fallback_at_end": [],
+  "messages": {
+    "delivered": 3352,
+    "published": 3360
+  },
+  "eta_messages": {},
+  "fallback_pct_all_modes": 2.62,
+  "wall_clock_s": 116.88,
+  "sumo_version": "SUMO 1.28.0",
+  "pedestrian_monitor": {
+    "epochs": 420,
+    "max_wait_seen_s": 314.0,
+    "waiting_person_epochs": 2617
+  },
+  "cuts_with_peds_on_crossing": 35,
+  "trips_completed": 1769,
+  "vehicles_loaded": 2348,
+  "vehicles_inserted": 2121,
+  "vehicles_running_at_end": 352,
+  "vehicles_waiting_insertion_at_end": 227,
+  "mean_waiting_time_s": 376.4997,
+  "mean_time_loss_s": 519.9191,
+  "total_time_loss_s": 919736.8,
+  "mean_travel_time_s": 588.8084,
+  "mean_lane_queue_veh": 13.0308,
+  "max_lane_queue_veh": 39,
+  "mean_network_queue_veh": 208.4929,
+  "queue_samples": 420,
+  "teleports": 16,
+  "teleports_by_reason": {
+    "total": 16,
+    "jam": 4,
+    "yield": 12,
+    "wrongLane": 0
+  },
+  "collisions": 16,
+  "emergency_stops": 0,
+  "agent_epochs": 1680,
+  "agent_epochs_after_warmup": 1632,
+  "switch_requests": 267,
+  "switches_applied": 174,
+  "green_terminations": {
+    "PROGRAM": 374,
+    "AGENT": 174
+  },
+  "forecast_computed": true,
+  "forecast_valid_pct": 97.14,
+  "forecast_valid_pct_after_warmup": 100.0,
+  "forecast_status_counts": {
+    "COLD_START": 48,
+    "VALID": 1632
+  },
+  "decisions_using_forecast_pct": 82.92,
+  "reactive_fallback_pct": 2.62,
+  "reactive_fallback_pct_after_warmup": 0.0,
+  "epochs_with_neighbor_messages_pct": 85.3,
+  "incidents": [
+    {
+      "kind": "collision",
+      "time_s": 1891,
+      "detail": {
+        "lane": ":J1_7_0",
+        "junction": "J1",
+        "collider": "high_00852",
+        "victim": "ped436"
+      }
+    },
+    {
+      "kind": "collision",
+      "time_s": 1965,
+      "detail": {
+        "lane": ":J2_7_0",
+        "junction": "J2",
+        "collider": "high_00913",
+        "victim": "ped453"
+      }
+    },
+    {
+      "kind": "collision",
+      "time_s": 2059,
+      "detail": {
+        "lane": ":J1_4_0",
+        "junction": "J1",
+        "collider": "high_00684",
+        "victim": "ped417"
+      }
+    },
+    {
+      "kind": "teleport_start",
+      "time_s": 2178,
+      "detail": {
+        "vehicle": "high_00993"
+      }
+    },
+    {
+      "kind": "teleport_start",
+      "time_s": 2200,
+      "detail": {
+        "vehicle": "high_00913"
+      }
+    },
+    {
+      "kind": "collision",
+      "time_s": 2202,
+      "detail": {
+        "lane": ":J2_13_0",
+        "junction": "J2",
+        "collider": "high_01149",
+        "victim": "high_01118"
+      }
+    },
+    {
+      "kind": "teleport_start",
+      "time_s": 2213,
+      "detail": {
+        "vehicle": "high_00917"
+      }
+    },
+    {
+      "kind": "collision",
+      "time_s": 2221,
+      "detail": {
+        "lane": ":J2_0_0",
+        "junction": "J2",
+        "collider": "high_01155",
+        "victim": "ped562"
+      }
+    },
+    {
+      "kind": "collision",
+      "time_s": 2248,
+      "detail": {
+        "lane": ":J1_15_0",
+        "junction": "J1",
+        "collider": "high_00815",
+        "victim": "high_01072"
+      }
+    },
+    {
+      "kind": "teleport_start",
+      "time_s": 2259,
+      "detail": {
+        "vehicle": "high_01109"
+      }
+    },
+    {
+      "kind": "teleport_start",
+      "time_s": 2320,
+      "detail": {
+        "vehicle": "high_01197"
+      }
+    },
+    {
+      "kind": "teleport_start",
+      "time_s": 2649,
+      "detail": {
+        "vehicle": "high_01251"
+      }
+    },
+    {
+      "kind": "collision",
+      "time_s": 2712,
+      "detail": {
+        "lane": ":J3_5_0",
+        "junction": "J3",
+        "collider": "high_01005",
+        "victim": "high_01268"
+      }
+    },
+    {
+      "kind": "collision",
+      "time_s": 3117,
+      "detail": {
+        "lane": ":J4_19_0",
+        "junction": "J4",
+        "collider": "high_01510",
+        "victim": "ped962"
+      }
+    },
+    {
+      "kind": "teleport_start",
+      "time_s": 3296,
+      "detail": {
+        "vehicle": "high_01088"
+      }
+    },
+    {
+      "kind": "teleport_start",
+      "time_s": 3304,
+      "detail": {
+        "vehicle": "high_01015"
+      }
+    },
+    {
+      "kind": "teleport_start",
+      "time_s": 3305,
+      "detail": {
+        "vehicle": "high_01629"
+      }
+    },
+    {
+      "kind": "collision",
+      "time_s": 3306,
+      "detail": {
+        "lane": ":J1_5_0",
+        "junction": "J1",
+        "collider": "high_01184",
+        "victim": "high_01367"
+      }
+    },
+    {
+      "kind": "teleport_start",
+      "time_s": 3328,
+      "detail": {
+        "vehicle": "high_01800"
+      }
+    },
+    {
+      "kind": "teleport_start",
+      "time_s": 3341,
+      "detail": {
+        "vehicle": "high_01609"
+      }
+    },
+    {
+      "kind": "teleport_start",
+      "time_s": 3344,
+      "detail": {
+        "vehicle": "high_01392"
+      }
+    },
+    {
+      "kind": "collision",
+      "time_s": 3363,
+      "detail": {
+        "lane": ":J2_11_0",
+        "junction": "J2",
+        "collider": "high_01367",
+        "victim": "high_01210"
+      }
+    },
+    {
+      "kind": "teleport_start",
+      "time_s": 3413,
+      "detail": {
+        "vehicle": "high_01897"
+      }
+    },
+    {
+      "kind": "teleport_start",
+      "time_s": 3416,
+      "detail": {
+        "vehicle": "high_01520"
+      }
+    },
+    {
+      "kind": "collision",
+      "time_s": 3433,
+      "detail": {
+        "lane": ":J2_15_0",
+        "junction": "J2",
+        "collider": "high_01112",
+        "victim": "ped1069"
+      }
+    },
+    {
+      "kind": "collision",
+      "time_s": 3434,
+      "detail": {
+        "lane": ":J2_15_0",
+        "junction": "J2",
+        "collider": "high_01112",
+        "victim": "ped985"
+      }
+    },
+    {
+      "kind": "teleport_start",
+      "time_s": 3443,
+      "detail": {
+        "vehicle": "high_01489"
+      }
+    },
+    {
+      "kind": "collision",
+      "time_s": 3780,
+      "detail": {
+        "lane": ":J2_17_0",
+        "junction": "J2",
+        "collider": "high_01437",
+        "victim": "high_01689"
+      }
+    },
+    {
+      "kind": "teleport_start",
+      "time_s": 3820,
+      "detail": {
+        "vehicle": "high_01490"
+      }
+    },
+    {
+      "kind": "collision",
+      "time_s": 4043,
+      "detail": {
+        "lane": ":J2_19_0",
+        "junction": "J2",
+        "collider": "high_02275",
+        "victim": "high_01540"
+      }
+    },
+    {
+      "kind": "collision",
+      "time_s": 4117,
+      "detail": {
+        "lane": ":J2_11_0",
+        "junction": "J2",
+        "collider": "high_02086",
+        "victim": "high_01530"
+      }
+    },
+    {
+      "kind": "collision",
+      "time_s": 4136,
+      "detail": {
+        "lane": ":J4_4_0",
+        "junction": "J4",
+        "collider": "high_01771",
+        "victim": "ped1185"
+      }
+    }
+  ],
+  "definitions": {
+    "trip metrics": "completed trips only (tripinfo); denominator trips_completed",
+    "mean_lane_queue_veh": "mean halting count over 16 incoming lanes x all 10 s samples",
+    "max_lane_queue_veh": "maximum halting count on any incoming lane at any 10 s sample",
+    "forecast_valid_pct": "agent-epochs with status VALID / all agent-epochs",
+    "forecast_valid_pct_after_warmup": "same, restricted to t >= 130 s (first possible forecast)",
+    "reactive_fallback_pct": "agent-epochs decided without a usable forecast (or, cooperative, without neighbour messages) / all agent-epochs",
+    "switches_applied": "approved SWITCH requests sent to SUMO as setPhase(yellow)",
+    "green_terminations": "observed green->yellow transitions, by cause (AGENT or PROGRAM timeout)"
+  },
+  "config": {
+    "mode": "cooperative",
+    "min_green_s": 10,
+    "max_green_s": 30,
+    "decision_interval_s": 10,
+    "switch_threshold_veh": 4.0,
+    "forecast_weight": 0.5,
+    "forecast_floor_observed": true,
+    "saturation_queue_veh": 38,
+    "coop_spill_ratio": 0.8,
+    "coop_block_weight": 6.0,
+    "coop_release_weight": 1.0,
+    "incident_lock_s": 140,
+    "shadow_forecast": true,
+    "max_emergency_green_s": 60,
+    "eta_horizon_s": 40,
+    "ped_weight": 1.0,
+    "ped_max_wait_s": 30,
+    "ped_speed_mps": 1.2,
+    "ped_rules": true
+  },
+  "sumo_command": [
+    "C:\\Program Files (x86)\\SUMO\\bin\\sumo.exe",
+    "-c",
+    "C:\\Users\\LENOVO\\Documents\\Personal\\Projects\\urban-traffic\\config\\simulation.sumocfg",
+    "-r",
+    "C:\\Users\\LENOVO\\Documents\\Personal\\Projects\\urban-traffic\\results\\ut05\\routes\\emergency\\high_seed54_amb.rou.xml,C:\\Users\\LENOVO\\Documents\\Personal\\Projects\\urban-traffic\\results\\ut05\\routes\\peds\\peds_high_seed54.rou.xml",
+    "--seed",
+    "54",
+    "--begin",
+    "0",
+    "--end",
+    "4200",
+    "--step-length",
+    "1",
+    "--tripinfo-output",
+    "C:\\Users\\LENOVO\\Documents\\Personal\\Projects\\urban-traffic\\results\\ut05\\rl_v2\\eval\\high\\seed_54\\cooperative\\tripinfo.xml",
+    "--summary-output",
+    "C:\\Users\\LENOVO\\Documents\\Personal\\Projects\\urban-traffic\\results\\ut05\\rl_v2\\eval\\high\\seed_54\\cooperative\\summary.xml",
+    "--statistic-output",
+    "C:\\Users\\LENOVO\\Documents\\Personal\\Projects\\urban-traffic\\results\\ut05\\rl_v2\\eval\\high\\seed_54\\cooperative\\statistics.xml",
+    "--collision-output",
+    "C:\\Users\\LENOVO\\Documents\\Personal\\Projects\\urban-traffic\\results\\ut05\\rl_v2\\eval\\high\\seed_54\\cooperative\\collisions.xml",
+    "--log",
+    "C:\\Users\\LENOVO\\Documents\\Personal\\Projects\\urban-traffic\\results\\ut05\\rl_v2\\eval\\high\\seed_54\\cooperative\\sumo.log",
+    "--remote-port",
+    "62845",
+    "-n",
+    "C:\\Users\\LENOVO\\Documents\\Personal\\Projects\\urban-traffic\\network\\ut05_peds\\urban_peds.net.xml",
+    "-a",
+    "C:\\Users\\LENOVO\\Documents\\Personal\\Projects\\urban-traffic\\network\\ut05_peds\\traffic_lights_peds.add.xml"
+  ]
+}

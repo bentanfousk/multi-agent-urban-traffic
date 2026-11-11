@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<additional>
+    <tlLogic id="J1" type="static" programID="baseline_fixed" offset="0">
+        <phase duration="30" state="gGgrrrgGgrrrrGrG" name="NS_green" />
+        <phase duration="3" state="yyyrrryyyrrrrrrr" name="NS_yellow" />
+        <phase duration="2" state="rrrrrrrrrrrrrrrr" name="all_red_1" />
+        <phase duration="30" state="rrrgGgrrrgGgGrGr" name="EW_green" />
+        <phase duration="3" state="rrryyyrrryyyrrrr" name="EW_yellow" />
+        <phase duration="2" state="rrrrrrrrrrrrrrrr" name="all_red_2" />
+    </tlLogic>
+    <tlLogic id="J2" type="static" programID="baseline_fixed" offset="0">
+        <phase duration="30" state="gGgrrrgGgrrrrGrG" name="NS_green" />
+        <phase duration="3" state="yyyrrryyyrrrrrrr" name="NS_yellow" />
+        <phase duration="2" state="rrrrrrrrrrrrrrrr" name="all_red_1" />
+        <phase duration="30" state="rrrgGgrrrgGgGrGr" name="EW_green" />
+        <phase duration="3" state="rrryyyrrryyyrrrr" name="EW_yellow" />
+        <phase duration="2" state="rrrrrrrrrrrrrrrr" name="all_red_2" />
+    </tlLogic>
+    <tlLogic id="J3" type="static" programID="baseline_fixed" offset="0">
+        <phase duration="30" state="gGgrrrgGgrrrrGrG" name="NS_green" />
+        <phase duration="3" state="yyyrrryyyrrrrrrr" name="NS_yellow" />
+        <phase duration="2" state="rrrrrrrrrrrrrrrr" name="all_red_1" />
+        <phase duration="30" state="rrrgGgrrrgGgGrGr" name="EW_green" />
+        <phase duration="3" state="rrryyyrrryyyrrrr" name="EW_yellow" />
+        <phase duration="2" state="rrrrrrrrrrrrrrrr" name="all_red_2" />
+    </tlLogic>
+    <tlLogic id="J4" type="static" programID="baseline_fixed" offset="0">
+        <phase duration="30" state="gGgrrrgGgrrrrGrG" name="NS_green" />
+        <phase duration="3" state="yyyrrryyyrrrrrrr" name="NS_yellow" />
+        <phase duration="2" state="rrrrrrrrrrrrrrrr" name="all_red_1" />
+        <phase duration="30" state="rrrgGgrrrgGgGrGr" name="EW_green" />
+        <phase duration="3" state="rrryyyrrryyyrrrr" name="EW_yellow" />
+        <phase duration="2" state="rrrrrrrrrrrrrrrr" name="all_red_2" />
+    </tlLogic>
+</additional>

@@ -1,0 +1,26 @@
+seed,mode,completed,mean_network_queue_veh,mean_waiting_time_s,mean_time_loss_s,trips_completed,switches_applied,switch_requests,shield_vetoes,amb_travel_time_s,amb_stops,route_sha256
+50,reactive,True,7.5917,23.2414,38.2744,377,35,41,"{""min_green"": 1, ""natural_end_of_green"": 5}",127.5,3.5,e97f4d3a7209f093a5f1c430715eb8d04a184b9ad8b44e2a7edf6711f583ab84
+50,cooperative,True,7.5917,23.2414,38.2744,377,35,40,"{""min_green"": 2, ""natural_end_of_green"": 3}",127.5,3.5,e97f4d3a7209f093a5f1c430715eb8d04a184b9ad8b44e2a7edf6711f583ab84
+50,priority,True,7.75,23.8828,38.9811,384,33,40,"{""min_green"": 4, ""natural_end_of_green"": 3, ""no_confirmed_emergency"": 1}",85.0,1.5,e97f4d3a7209f093a5f1c430715eb8d04a184b9ad8b44e2a7edf6711f583ab84
+50,rl,True,5.3917,18.0779,32.9348,385,240,479,"{""min_green"": 239}",86.0,1.5,e97f4d3a7209f093a5f1c430715eb8d04a184b9ad8b44e2a7edf6711f583ab84
+50,always_switch,True,5.4,18.3876,33.3744,387,240,480,"{""min_green"": 240}",102.0,1.5,e97f4d3a7209f093a5f1c430715eb8d04a184b9ad8b44e2a7edf6711f583ab84
+51,reactive,True,6.475,21.9183,36.6889,355,29,36,"{""min_green"": 1, ""natural_end_of_green"": 6}",92.0,0.5,07fe0048e50f49888bab218ff56fd336f4c4f6609f834e7dd0a0ce1f83bd4b2c
+51,cooperative,True,6.8083,23.0852,37.674,352,29,43,"{""min_green"": 3, ""natural_end_of_green"": 11}",72.5,0.0,07fe0048e50f49888bab218ff56fd336f4c4f6609f834e7dd0a0ce1f83bd4b2c
+51,priority,True,6.7583,22.9129,37.6129,356,28,40,"{""min_green"": 2, ""natural_end_of_green"": 10}",72.5,0.0,07fe0048e50f49888bab218ff56fd336f4c4f6609f834e7dd0a0ce1f83bd4b2c
+51,rl,True,4.3083,16.0955,29.7524,356,240,479,"{""min_green"": 239}",88.0,1.0,07fe0048e50f49888bab218ff56fd336f4c4f6609f834e7dd0a0ce1f83bd4b2c
+51,always_switch,True,4.4,16.3118,29.8209,356,240,480,"{""min_green"": 240}",83.0,1.0,07fe0048e50f49888bab218ff56fd336f4c4f6609f834e7dd0a0ce1f83bd4b2c
+52,reactive,True,6.5,21.7086,37.0335,350,32,46,"{""min_green"": 2, ""natural_end_of_green"": 12}",80.5,1.0,394147d35eac72dbf4bcab6d6318155808093dc24d37d15d9ea130a9313978d1
+52,cooperative,True,6.5,21.7086,37.0335,350,32,45,"{""min_green"": 2, ""natural_end_of_green"": 11}",80.5,1.0,394147d35eac72dbf4bcab6d6318155808093dc24d37d15d9ea130a9313978d1
+52,priority,True,6.5083,21.4845,36.6931,355,30,40,"{""min_green"": 1, ""natural_end_of_green"": 9}",70.5,0.0,394147d35eac72dbf4bcab6d6318155808093dc24d37d15d9ea130a9313978d1
+52,rl,True,4.5917,17.1577,32.3521,355,240,478,"{""min_green"": 238}",88.0,1.0,394147d35eac72dbf4bcab6d6318155808093dc24d37d15d9ea130a9313978d1
+52,always_switch,True,4.5083,16.4958,31.1196,353,240,480,"{""min_green"": 240}",84.5,1.0,394147d35eac72dbf4bcab6d6318155808093dc24d37d15d9ea130a9313978d1
+53,reactive,True,8.9083,25.7005,41.1574,384,28,38,"{""min_green"": 2, ""natural_end_of_green"": 8}",113.5,1.5,e2d9bd9dbb4b36a2b2cb0577dc8fdc2b83fa4550ba74dda919801bc9e58b26a8
+53,cooperative,True,8.6833,25.1224,40.2553,392,30,41,"{""min_green"": 2, ""natural_end_of_green"": 9}",108.5,1.5,e2d9bd9dbb4b36a2b2cb0577dc8fdc2b83fa4550ba74dda919801bc9e58b26a8
+53,priority,True,8.8833,26.2642,41.742,386,34,44,"{""min_green"": 3, ""natural_end_of_green"": 7}",70.5,0.0,e2d9bd9dbb4b36a2b2cb0577dc8fdc2b83fa4550ba74dda919801bc9e58b26a8
+53,rl,True,4.65,15.455,29.9554,389,236,470,"{""min_green"": 234}",74.5,0.5,e2d9bd9dbb4b36a2b2cb0577dc8fdc2b83fa4550ba74dda919801bc9e58b26a8
+53,always_switch,True,5.1917,16.9409,31.9922,389,240,480,"{""min_green"": 240}",80.5,1.0,e2d9bd9dbb4b36a2b2cb0577dc8fdc2b83fa4550ba74dda919801bc9e58b26a8
+54,reactive,True,6.4667,22.128,36.8342,336,32,41,"{""min_green"": 2, ""natural_end_of_green"": 7}",93.5,1.5,4acb04fcef9ac3134ab38df9ec88f590ac1ba819445c44de2c851ed77ecbad23
+54,cooperative,True,6.4667,22.128,36.8342,336,32,42,"{""min_green"": 3, ""natural_end_of_green"": 7}",93.5,1.5,4acb04fcef9ac3134ab38df9ec88f590ac1ba819445c44de2c851ed77ecbad23
+54,priority,True,6.3083,21.2047,35.4153,337,31,42,"{""min_green"": 4, ""natural_end_of_green"": 7}",68.0,0.0,4acb04fcef9ac3134ab38df9ec88f590ac1ba819445c44de2c851ed77ecbad23
+54,rl,True,4.9083,18.7033,33.4164,337,237,472,"{""min_green"": 235}",95.5,2.0,4acb04fcef9ac3134ab38df9ec88f590ac1ba819445c44de2c851ed77ecbad23
+54,always_switch,True,4.275,16.3876,30.152,338,240,480,"{""min_green"": 240}",81.5,1.0,4acb04fcef9ac3134ab38df9ec88f590ac1ba819445c44de2c851ed77ecbad23

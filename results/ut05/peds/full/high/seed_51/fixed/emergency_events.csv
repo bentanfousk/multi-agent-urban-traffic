@@ -1,0 +1,1 @@
+sim_time_s,agent,vehicle,source,lane,group,dist_m,speed_mps,eta_s,green_group,green_elapsed_s,remaining_green_s,requested,policy_reason,approved,veto,applied,forecast_status,fallback_reason

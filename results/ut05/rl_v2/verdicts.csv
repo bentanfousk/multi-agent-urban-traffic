@@ -1,0 +1,161 @@
+demand,metric,mode,vs,n_seeds,mean_delta,delta_min,delta_max,baseline_seed_spread,seeds_improved,direction,verdict,comparison
+asymmetric,veh_wait_mean_s,rl,full_rules,5,-5.16,-7.06,-2.83,1.87,5/5,better,CLEAR,main
+high,veh_wait_mean_s,rl,full_rules,5,-133.06,-198.61,-54.58,187.23,5/5,better,CONSISTENT,main
+low,veh_wait_mean_s,rl,full_rules,5,-2.1,-4.09,-0.26,4.87,5/5,better,CONSISTENT,main
+medium,veh_wait_mean_s,rl,full_rules,5,-5.36,-6.99,-4.13,3.61,5/5,better,CLEAR,main
+asymmetric,veh_time_loss_mean_s,rl,full_rules,5,-6.19,-8.95,-2.85,2.84,5/5,better,CLEAR,main
+high,veh_time_loss_mean_s,rl,full_rules,5,-148.15,-234.6,-56.63,215.73,5/5,better,CONSISTENT,main
+low,veh_time_loss_mean_s,rl,full_rules,5,-2.45,-4.74,-0.66,5.71,5/5,better,CONSISTENT,main
+medium,veh_time_loss_mean_s,rl,full_rules,5,-6.29,-8.54,-4.58,4.99,5/5,better,CLEAR,main
+asymmetric,veh_wait_p95_s,rl,full_rules,5,-12.51,-19.4,-5.6,8.0,5/5,better,CLEAR,main
+high,veh_wait_p95_s,rl,full_rules,5,-339.81,-753.95,-134.15,705.15,5/5,better,CONSISTENT,main
+low,veh_wait_p95_s,rl,full_rules,5,-5.33,-10.45,-1.75,8.0,5/5,better,CONSISTENT,main
+medium,veh_wait_p95_s,rl,full_rules,5,-10.83,-13.95,-6.0,13.0,5/5,better,CONSISTENT,main
+asymmetric,insertion_delay_mean_s,rl,full_rules,5,-0.0,-0.0,0.0,0.02,1/5,better,NO CLEAR DIFFERENCE,main
+high,insertion_delay_mean_s,rl,full_rules,5,-7.41,-26.13,12.38,29.24,3/5,better,NO CLEAR DIFFERENCE,main
+low,insertion_delay_mean_s,rl,full_rules,5,0.0,0.0,0.0,0.03,0/5,same,NO CLEAR DIFFERENCE,main
+medium,insertion_delay_mean_s,rl,full_rules,5,0.0,0.0,0.0,0.01,0/5,same,NO CLEAR DIFFERENCE,main
+asymmetric,amb_total_time_s,rl,full_rules,5,12.92,2.38,16.88,9.5,0/5,worse,CLEAR,main
+high,amb_total_time_s,rl,full_rules,5,-56.0,-139.21,169.5,274.23,4/5,better,NO CLEAR DIFFERENCE,main
+low,amb_total_time_s,rl,full_rules,5,9.7,3.5,13.25,7.5,0/5,worse,CLEAR,main
+medium,amb_total_time_s,rl,full_rules,5,12.88,4.5,21.0,13.62,0/5,worse,CONSISTENT,main
+asymmetric,amb_stops,rl,full_rules,5,0.78,0.25,1.25,0.38,0/5,worse,CLEAR,main
+high,amb_stops,rl,full_rules,5,1.08,-5.12,6.62,4.88,1/5,worse,NO CLEAR DIFFERENCE,main
+low,amb_stops,rl,full_rules,5,0.57,0.12,0.88,0.5,0/5,worse,CLEAR,main
+medium,amb_stops,rl,full_rules,5,1.02,0.5,1.5,0.88,0/5,worse,CLEAR,main
+asymmetric,ped_wait_mean_s,rl,full_rules,5,-1.94,-3.06,-1.2,1.69,5/5,better,CLEAR,main
+high,ped_wait_mean_s,rl,full_rules,5,-4.96,-13.82,-1.58,12.09,5/5,better,CONSISTENT,main
+low,ped_wait_mean_s,rl,full_rules,5,-1.23,-2.23,-0.46,0.75,5/5,better,CLEAR,main
+medium,ped_wait_mean_s,rl,full_rules,5,-1.94,-2.89,-1.61,0.87,5/5,better,CLEAR,main
+asymmetric,ped_wait_p95_s,rl,full_rules,5,-7.87,-11.0,-6.0,4.0,5/5,better,CLEAR,main
+high,ped_wait_p95_s,rl,full_rules,5,-27.86,-87.25,-8.75,74.25,5/5,better,CONSISTENT,main
+low,ped_wait_p95_s,rl,full_rules,5,-3.16,-6.45,-0.1,6.45,5/5,better,CONSISTENT,main
+medium,ped_wait_p95_s,rl,full_rules,5,-6.81,-10.15,-5.0,4.25,5/5,better,CLEAR,main
+asymmetric,worst_lane_mean_queue_veh,rl,full_rules,5,-0.1,-0.29,0.16,0.35,3/5,better,NO CLEAR DIFFERENCE,main
+high,worst_lane_mean_queue_veh,rl,full_rules,5,-3.26,-8.64,-1.45,3.76,5/5,better,CONSISTENT,main
+low,worst_lane_mean_queue_veh,rl,full_rules,5,0.01,-0.01,0.02,0.04,1/5,worse,NO CLEAR DIFFERENCE,main
+medium,worst_lane_mean_queue_veh,rl,full_rules,5,-0.06,-0.15,0.06,0.22,4/5,better,NO CLEAR DIFFERENCE,main
+asymmetric,collisions,rl,full_rules,5,0.2,0.0,1.0,0.0,0/5,worse,NO CLEAR DIFFERENCE,main
+high,collisions,rl,full_rules,5,-0.8,-4.0,2.0,6.0,3/5,better,NO CLEAR DIFFERENCE,main
+low,collisions,rl,full_rules,5,0.2,0.0,1.0,0.0,0/5,worse,NO CLEAR DIFFERENCE,main
+medium,collisions,rl,full_rules,5,0.4,0.0,1.0,0.0,0/5,worse,NO CLEAR DIFFERENCE,main
+asymmetric,veh_wait_mean_s,rl,cooperative,5,-3.8,-5.54,-2.19,4.02,5/5,better,CONSISTENT,main
+high,veh_wait_mean_s,rl,cooperative,5,-70.26,-125.56,3.35,198.12,4/5,better,NO CLEAR DIFFERENCE,main
+low,veh_wait_mean_s,rl,cooperative,5,-1.53,-3.79,-0.19,4.33,5/5,better,CONSISTENT,main
+medium,veh_wait_mean_s,rl,cooperative,5,-6.27,-10.04,-3.57,6.02,5/5,better,CLEAR,main
+asymmetric,veh_time_loss_mean_s,rl,cooperative,5,-4.65,-7.23,-2.08,6.14,5/5,better,CONSISTENT,main
+high,veh_time_loss_mean_s,rl,cooperative,5,-77.47,-119.06,-10.67,238.56,5/5,better,CONSISTENT,main
+low,veh_time_loss_mean_s,rl,cooperative,5,-2.03,-4.49,-0.43,4.74,5/5,better,CONSISTENT,main
+medium,veh_time_loss_mean_s,rl,cooperative,5,-7.43,-12.42,-4.2,7.8,5/5,better,CONSISTENT,main
+asymmetric,veh_wait_p95_s,rl,cooperative,5,-8.72,-12.0,-2.6,7.0,5/5,better,CLEAR,main
+high,veh_wait_p95_s,rl,cooperative,5,-137.95,-395.6,326.75,618.35,4/5,better,NO CLEAR DIFFERENCE,main
+low,veh_wait_p95_s,rl,cooperative,5,-3.98,-9.0,-0.75,10.7,5/5,better,CONSISTENT,main
+medium,veh_wait_p95_s,rl,cooperative,5,-13.71,-20.6,-6.0,15.0,5/5,better,CONSISTENT,main
+asymmetric,insertion_delay_mean_s,rl,cooperative,5,-0.0,-0.0,0.0,0.02,2/5,better,NO CLEAR DIFFERENCE,main
+high,insertion_delay_mean_s,rl,cooperative,5,-1.17,-16.73,14.31,15.29,3/5,better,NO CLEAR DIFFERENCE,main
+low,insertion_delay_mean_s,rl,cooperative,5,0.0,0.0,0.0,0.03,0/5,same,NO CLEAR DIFFERENCE,main
+medium,insertion_delay_mean_s,rl,cooperative,5,0.0,0.0,0.0,0.01,0/5,worse,NO CLEAR DIFFERENCE,main
+asymmetric,amb_total_time_s,rl,cooperative,5,-7.82,-16.38,0.25,18.5,4/5,better,NO CLEAR DIFFERENCE,main
+high,amb_total_time_s,rl,cooperative,5,-131.5,-364.52,0.62,465.64,4/5,better,NO CLEAR DIFFERENCE,main
+low,amb_total_time_s,rl,cooperative,5,-10.15,-15.25,-1.75,9.75,5/5,better,CLEAR,main
+medium,amb_total_time_s,rl,cooperative,5,-7.98,-21.62,3.88,29.62,4/5,better,NO CLEAR DIFFERENCE,main
+asymmetric,amb_stops,rl,cooperative,5,-0.15,-0.75,0.75,0.88,3/5,better,NO CLEAR DIFFERENCE,main
+high,amb_stops,rl,cooperative,5,-2.58,-7.7,2.5,10.7,4/5,better,NO CLEAR DIFFERENCE,main
+low,amb_stops,rl,cooperative,5,-0.4,-0.88,0.0,0.5,4/5,better,NO CLEAR DIFFERENCE,main
+medium,amb_stops,rl,cooperative,5,0.1,-0.25,0.38,1.0,1/5,worse,NO CLEAR DIFFERENCE,main
+asymmetric,ped_wait_mean_s,rl,cooperative,5,-2.44,-3.52,-1.66,1.91,5/5,better,CLEAR,main
+high,ped_wait_mean_s,rl,cooperative,5,-2.51,-8.93,2.52,12.08,3/5,better,NO CLEAR DIFFERENCE,main
+low,ped_wait_mean_s,rl,cooperative,5,-1.56,-2.08,-1.06,1.15,5/5,better,CLEAR,main
+medium,ped_wait_mean_s,rl,cooperative,5,-1.89,-2.83,-0.67,1.33,5/5,better,CLEAR,main
+asymmetric,ped_wait_p95_s,rl,cooperative,5,-8.8,-12.0,-6.0,8.0,5/5,better,CLEAR,main
+high,ped_wait_p95_s,rl,cooperative,5,-15.56,-49.2,5.4,59.9,3/5,better,NO CLEAR DIFFERENCE,main
+low,ped_wait_p95_s,rl,cooperative,5,-2.98,-4.8,1.0,4.0,4/5,better,NO CLEAR DIFFERENCE,main
+medium,ped_wait_p95_s,rl,cooperative,5,-6.76,-10.75,-1.0,7.0,5/5,better,CONSISTENT,main
+asymmetric,worst_lane_mean_queue_veh,rl,cooperative,5,-0.03,-0.16,0.16,0.3,4/5,better,NO CLEAR DIFFERENCE,main
+high,worst_lane_mean_queue_veh,rl,cooperative,5,-1.68,-5.29,0.28,4.39,4/5,better,NO CLEAR DIFFERENCE,main
+low,worst_lane_mean_queue_veh,rl,cooperative,5,0.01,-0.01,0.02,0.05,1/5,worse,NO CLEAR DIFFERENCE,main
+medium,worst_lane_mean_queue_veh,rl,cooperative,5,-0.08,-0.21,0.05,0.27,3/5,better,NO CLEAR DIFFERENCE,main
+asymmetric,collisions,rl,cooperative,5,-0.4,-2.0,1.0,2.0,2/5,better,NO CLEAR DIFFERENCE,main
+high,collisions,rl,cooperative,5,-0.8,-7.0,8.0,12.0,3/5,better,NO CLEAR DIFFERENCE,main
+low,collisions,rl,cooperative,5,0.2,0.0,1.0,0.0,0/5,worse,NO CLEAR DIFFERENCE,main
+medium,collisions,rl,cooperative,5,0.2,-1.0,1.0,1.0,1/5,worse,NO CLEAR DIFFERENCE,main
+asymmetric,veh_wait_mean_s,rl,always_switch,5,-5.74,-8.57,-4.48,5.87,5/5,better,CONSISTENT,main
+high,veh_wait_mean_s,rl,always_switch,5,10.26,-42.78,62.18,215.4,2/5,worse,NO CLEAR DIFFERENCE,main
+low,veh_wait_mean_s,rl,always_switch,5,-1.95,-2.44,-0.74,2.72,5/5,better,CONSISTENT,main
+medium,veh_wait_mean_s,rl,always_switch,5,-2.8,-4.67,-1.24,2.84,5/5,better,CONSISTENT,main
+asymmetric,veh_time_loss_mean_s,rl,always_switch,5,-8.23,-11.95,-6.62,8.88,5/5,better,CONSISTENT,main
+high,veh_time_loss_mean_s,rl,always_switch,5,5.58,-56.66,77.16,251.59,2/5,worse,NO CLEAR DIFFERENCE,main
+low,veh_time_loss_mean_s,rl,always_switch,5,-2.89,-4.08,-1.54,3.13,5/5,better,CONSISTENT,main
+medium,veh_time_loss_mean_s,rl,always_switch,5,-4.12,-6.96,-2.28,4.56,5/5,better,CONSISTENT,main
+asymmetric,veh_wait_p95_s,rl,always_switch,5,-17.48,-27.0,-11.0,15.0,5/5,better,CLEAR,main
+high,veh_wait_p95_s,rl,always_switch,5,110.46,-128.6,415.6,643.9,2/5,worse,NO CLEAR DIFFERENCE,main
+low,veh_wait_p95_s,rl,always_switch,5,-2.51,-6.0,0.0,7.75,4/5,better,NO CLEAR DIFFERENCE,main
+medium,veh_wait_p95_s,rl,always_switch,5,-4.79,-7.0,-2.0,8.0,5/5,better,CONSISTENT,main
+asymmetric,insertion_delay_mean_s,rl,always_switch,5,-0.0,-0.0,0.0,0.02,1/5,better,NO CLEAR DIFFERENCE,main
+high,insertion_delay_mean_s,rl,always_switch,5,-0.2,-10.24,11.67,22.4,4/5,better,NO CLEAR DIFFERENCE,main
+low,insertion_delay_mean_s,rl,always_switch,5,0.0,0.0,0.0,0.03,0/5,same,NO CLEAR DIFFERENCE,main
+medium,insertion_delay_mean_s,rl,always_switch,5,0.0,0.0,0.0,0.01,0/5,worse,NO CLEAR DIFFERENCE,main
+asymmetric,amb_total_time_s,rl,always_switch,5,-15.55,-27.12,-5.38,17.12,5/5,better,CONSISTENT,main
+high,amb_total_time_s,rl,always_switch,5,27.2,-73.17,110.12,215.17,2/5,worse,NO CLEAR DIFFERENCE,main
+low,amb_total_time_s,rl,always_switch,5,-12.38,-17.88,-9.25,11.75,5/5,better,CLEAR,main
+medium,amb_total_time_s,rl,always_switch,5,-14.4,-25.38,2.38,23.75,4/5,better,NO CLEAR DIFFERENCE,main
+asymmetric,amb_stops,rl,always_switch,5,-0.62,-1.25,0.25,0.88,4/5,better,NO CLEAR DIFFERENCE,main
+high,amb_stops,rl,always_switch,5,-1.63,-5.5,0.83,4.0,4/5,better,NO CLEAR DIFFERENCE,main
+low,amb_stops,rl,always_switch,5,-0.45,-0.75,-0.12,0.38,5/5,better,CLEAR,main
+medium,amb_stops,rl,always_switch,5,-0.48,-1.0,0.12,1.25,4/5,better,NO CLEAR DIFFERENCE,main
+asymmetric,ped_wait_mean_s,rl,always_switch,5,1.05,0.65,1.65,0.85,0/5,worse,CLEAR,main
+high,ped_wait_mean_s,rl,always_switch,5,2.14,0.47,4.56,5.63,0/5,worse,CONSISTENT,main
+low,ped_wait_mean_s,rl,always_switch,5,1.86,0.93,2.37,0.64,0/5,worse,CLEAR,main
+medium,ped_wait_mean_s,rl,always_switch,5,0.91,0.19,1.45,0.71,0/5,worse,CLEAR,main
+asymmetric,ped_wait_p95_s,rl,always_switch,5,4.0,3.0,5.0,1.0,0/5,worse,CLEAR,main
+high,ped_wait_p95_s,rl,always_switch,5,6.73,3.7,15.4,17.0,0/5,worse,CONSISTENT,main
+low,ped_wait_p95_s,rl,always_switch,5,7.82,4.2,9.0,2.0,0/5,worse,CLEAR,main
+medium,ped_wait_p95_s,rl,always_switch,5,3.44,2.85,5.0,3.0,0/5,worse,CLEAR,main
+asymmetric,worst_lane_mean_queue_veh,rl,always_switch,5,-0.47,-0.81,-0.2,0.85,5/5,better,CONSISTENT,main
+high,worst_lane_mean_queue_veh,rl,always_switch,5,1.02,-0.14,2.46,8.58,1/5,worse,NO CLEAR DIFFERENCE,main
+low,worst_lane_mean_queue_veh,rl,always_switch,5,0.01,-0.01,0.02,0.05,1/5,worse,NO CLEAR DIFFERENCE,main
+medium,worst_lane_mean_queue_veh,rl,always_switch,5,0.01,-0.08,0.2,0.24,3/5,worse,NO CLEAR DIFFERENCE,main
+asymmetric,collisions,rl,always_switch,5,0.2,0.0,1.0,0.0,0/5,worse,NO CLEAR DIFFERENCE,main
+high,collisions,rl,always_switch,5,1.6,-4.0,7.0,13.0,2/5,worse,NO CLEAR DIFFERENCE,main
+low,collisions,rl,always_switch,5,0.0,0.0,0.0,1.0,0/5,same,NO CLEAR DIFFERENCE,main
+medium,collisions,rl,always_switch,5,0.4,0.0,1.0,0.0,0/5,worse,NO CLEAR DIFFERENCE,main
+asymmetric,veh_wait_mean_s,rl,fixed,5,-11.09,-14.39,-9.39,7.63,5/5,better,CLEAR,main
+high,veh_wait_mean_s,rl,fixed,5,-50.13,-125.5,48.15,73.57,4/5,better,NO CLEAR DIFFERENCE,main
+low,veh_wait_mean_s,rl,fixed,5,-3.1,-4.46,-2.02,3.48,5/5,better,CONSISTENT,main
+medium,veh_wait_mean_s,rl,fixed,5,-7.62,-11.3,-5.27,4.26,5/5,better,CLEAR,main
+asymmetric,veh_time_loss_mean_s,rl,fixed,5,-13.61,-17.86,-11.11,11.24,5/5,better,CLEAR,main
+high,veh_time_loss_mean_s,rl,fixed,5,-27.97,-137.34,84.78,115.36,4/5,better,NO CLEAR DIFFERENCE,main
+low,veh_time_loss_mean_s,rl,fixed,5,-3.94,-5.54,-3.0,4.18,5/5,better,CONSISTENT,main
+medium,veh_time_loss_mean_s,rl,fixed,5,-9.24,-14.06,-5.92,5.48,5/5,better,CLEAR,main
+asymmetric,veh_wait_p95_s,rl,fixed,5,-36.98,-61.5,-24.4,40.5,5/5,better,CONSISTENT,main
+high,veh_wait_p95_s,rl,fixed,5,-253.56,-866.0,129.35,644.3,3/5,better,NO CLEAR DIFFERENCE,main
+low,veh_wait_p95_s,rl,fixed,5,-2.55,-4.5,-1.45,7.5,5/5,better,CONSISTENT,main
+medium,veh_wait_p95_s,rl,fixed,5,-19.39,-30.0,-9.95,16.4,5/5,better,CLEAR,main
+asymmetric,insertion_delay_mean_s,rl,fixed,5,-0.0,-0.0,0.0,0.02,1/5,better,NO CLEAR DIFFERENCE,main
+high,insertion_delay_mean_s,rl,fixed,5,3.27,-7.81,13.79,30.5,2/5,worse,NO CLEAR DIFFERENCE,main
+low,insertion_delay_mean_s,rl,fixed,5,0.0,0.0,0.0,0.03,0/5,same,NO CLEAR DIFFERENCE,main
+medium,insertion_delay_mean_s,rl,fixed,5,0.0,0.0,0.0,0.01,0/5,worse,NO CLEAR DIFFERENCE,main
+asymmetric,amb_total_time_s,rl,fixed,5,-23.0,-31.25,-7.0,30.38,5/5,better,CONSISTENT,main
+high,amb_total_time_s,rl,fixed,5,-13.01,-55.55,72.34,144.0,4/5,better,NO CLEAR DIFFERENCE,main
+low,amb_total_time_s,rl,fixed,5,-14.5,-20.38,-4.0,12.62,5/5,better,CLEAR,main
+medium,amb_total_time_s,rl,fixed,5,-23.3,-38.75,-13.12,29.62,5/5,better,CONSISTENT,main
+asymmetric,amb_stops,rl,fixed,5,-0.6,-1.0,0.0,0.88,4/5,better,NO CLEAR DIFFERENCE,main
+high,amb_stops,rl,fixed,5,1.34,-4.12,5.95,4.2,1/5,worse,NO CLEAR DIFFERENCE,main
+low,amb_stops,rl,fixed,5,-0.22,-0.5,0.12,0.25,4/5,better,NO CLEAR DIFFERENCE,main
+medium,amb_stops,rl,fixed,5,-0.42,-1.0,0.12,1.12,4/5,better,NO CLEAR DIFFERENCE,main
+asymmetric,ped_wait_mean_s,rl,fixed,5,-2.15,-2.46,-1.77,1.25,5/5,better,CLEAR,main
+high,ped_wait_mean_s,rl,fixed,5,-5.4,-11.41,-1.01,6.88,5/5,better,CONSISTENT,main
+low,ped_wait_mean_s,rl,fixed,5,-1.42,-2.46,-0.96,0.79,5/5,better,CLEAR,main
+medium,ped_wait_mean_s,rl,fixed,5,-2.14,-4.0,-1.36,1.85,5/5,better,CLEAR,main
+asymmetric,ped_wait_p95_s,rl,fixed,5,-7.71,-12.0,-5.0,6.0,5/5,better,CLEAR,main
+high,ped_wait_p95_s,rl,fixed,5,-30.57,-70.8,-2.3,56.8,5/5,better,CONSISTENT,main
+low,ped_wait_p95_s,rl,fixed,5,-3.12,-7.8,1.55,4.55,4/5,better,NO CLEAR DIFFERENCE,main
+medium,ped_wait_p95_s,rl,fixed,5,-8.21,-10.9,-6.0,3.0,5/5,better,CLEAR,main
+asymmetric,worst_lane_mean_queue_veh,rl,fixed,5,-0.94,-1.72,-0.38,1.58,5/5,better,CONSISTENT,main
+high,worst_lane_mean_queue_veh,rl,fixed,5,-3.97,-6.74,-1.88,6.3,5/5,better,CONSISTENT,main
+low,worst_lane_mean_queue_veh,rl,fixed,5,-0.03,-0.06,-0.0,0.02,5/5,better,CLEAR,main
+medium,worst_lane_mean_queue_veh,rl,fixed,5,-0.22,-0.33,-0.17,0.12,5/5,better,CLEAR,main
+asymmetric,collisions,rl,fixed,5,-0.2,-1.0,0.0,1.0,1/5,better,NO CLEAR DIFFERENCE,main
+high,collisions,rl,fixed,5,1.4,-4.0,11.0,14.0,3/5,worse,NO CLEAR DIFFERENCE,main
+low,collisions,rl,fixed,5,0.2,0.0,1.0,0.0,0/5,worse,NO CLEAR DIFFERENCE,main
+medium,collisions,rl,fixed,5,0.2,0.0,1.0,1.0,0/5,worse,NO CLEAR DIFFERENCE,main

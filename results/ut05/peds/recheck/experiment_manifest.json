@@ -1,0 +1,122 @@
+{
+  "levels": [
+    "low",
+    "high"
+  ],
+  "seeds": [
+    50,
+    51,
+    52,
+    53,
+    54
+  ],
+  "variants": [
+    "fixed",
+    "cooperative",
+    "ped_coop"
+  ],
+  "routes": {
+    "low_seed50": [
+      {
+        "file": "results\\ut04\\routes\\medium_seed50.rou.xml",
+        "sha256": "b093ef664ba715e11465e5d7bf6cac171f8b3334e6ca63b58e6c6258113ea355"
+      },
+      {
+        "file": "results\\ut05\\routes\\peds\\peds_low_seed50.rou.xml",
+        "sha256": "d665125d4ebcd6a4f1559474a189cb8d19941696cdbe132ef909f55b4c3a5505"
+      }
+    ],
+    "low_seed51": [
+      {
+        "file": "results\\ut04\\routes\\medium_seed51.rou.xml",
+        "sha256": "2a3cf16a8cfb831539fd09bcf2417857e7ffda84df8b0a44aaab870b07e5ae3e"
+      },
+      {
+        "file": "results\\ut05\\routes\\peds\\peds_low_seed51.rou.xml",
+        "sha256": "0dd429d1608ffad768b2197fe375d410952b45a9b31fcba4fc30230c137b7e6b"
+      }
+    ],
+    "low_seed52": [
+      {
+        "file": "results\\ut04\\routes\\medium_seed52.rou.xml",
+        "sha256": "052a8dc6723f55194a2a8e6643261305612cfc2b801921552077a9908bb6c2e2"
+      },
+      {
+        "file": "results\\ut05\\routes\\peds\\peds_low_seed52.rou.xml",
+        "sha256": "cda4c811f5647c845c22431f21b85bef6590401198c6beeb5b0f613934767eb3"
+      }
+    ],
+    "low_seed53": [
+      {
+        "file": "results\\ut05\\routes\\base\\medium_seed53.rou.xml",
+        "sha256": "decb70f06edd52e80b0eaf30c75709e3fbb810d1d4ea7added5b131828c5d8ae"
+      },
+      {
+        "file": "results\\ut05\\routes\\peds\\peds_low_seed53.rou.xml",
+        "sha256": "cdb62e361497df8120d851e8f9301a15de931c3acd7e14d1edb56865d5ffb9c4"
+      }
+    ],
+    "low_seed54": [
+      {
+        "file": "results\\ut05\\routes\\base\\medium_seed54.rou.xml",
+        "sha256": "d1443d83936cb5f872ec99d8d9e075c83902e7025abaf61e83ebb9a3f5deafcc"
+      },
+      {
+        "file": "results\\ut05\\routes\\peds\\peds_low_seed54.rou.xml",
+        "sha256": "1ccbed8b24dadc57f9e6c4455b827768e7d06cf7f7aae3b58debc143519a68a1"
+      }
+    ],
+    "high_seed50": [
+      {
+        "file": "results\\ut04\\routes\\medium_seed50.rou.xml",
+        "sha256": "b093ef664ba715e11465e5d7bf6cac171f8b3334e6ca63b58e6c6258113ea355"
+      },
+      {
+        "file": "results\\ut05\\routes\\peds\\peds_high_seed50.rou.xml",
+        "sha256": "210c2a3ea77877324c7064a7c9a4d8ca81c2b2aafac3bda7b147d190df995dc7"
+      }
+    ],
+    "high_seed51": [
+      {
+        "file": "results\\ut04\\routes\\medium_seed51.rou.xml",
+        "sha256": "2a3cf16a8cfb831539fd09bcf2417857e7ffda84df8b0a44aaab870b07e5ae3e"
+      },
+      {
+        "file": "results\\ut05\\routes\\peds\\peds_high_seed51.rou.xml",
+        "sha256": "26ec1a2752ba829e905932c3dccdd845a17608806e13d8688c5944a75cf0202b"
+      }
+    ],
+    "high_seed52": [
+      {
+        "file": "results\\ut04\\routes\\medium_seed52.rou.xml",
+        "sha256": "052a8dc6723f55194a2a8e6643261305612cfc2b801921552077a9908bb6c2e2"
+      },
+      {
+        "file": "results\\ut05\\routes\\peds\\peds_high_seed52.rou.xml",
+        "sha256": "bc5c1e5ec73e37cf20da4f592c90e3e7968a6b707981d424c29b854ab071e259"
+      }
+    ],
+    "high_seed53": [
+      {
+        "file": "results\\ut05\\routes\\base\\medium_seed53.rou.xml",
+        "sha256": "decb70f06edd52e80b0eaf30c75709e3fbb810d1d4ea7added5b131828c5d8ae"
+      },
+      {
+        "file": "results\\ut05\\routes\\peds\\peds_high_seed53.rou.xml",
+        "sha256": "744046391ddadf2b3143b00bb3c9d7ec078d4ee1e297e8d5c4743fc8115c9f73"
+      }
+    ],
+    "high_seed54": [
+      {
+        "file": "results\\ut05\\routes\\base\\medium_seed54.rou.xml",
+        "sha256": "d1443d83936cb5f872ec99d8d9e075c83902e7025abaf61e83ebb9a3f5deafcc"
+      },
+      {
+        "file": "results\\ut05\\routes\\peds\\peds_high_seed54.rou.xml",
+        "sha256": "4d941afa8c53fa0c71905d8b4591f405cd81c6312fcdeb5e4594883edf7d17af"
+      }
+    ]
+  },
+  "completed_runs": 30,
+  "failures": []
+}

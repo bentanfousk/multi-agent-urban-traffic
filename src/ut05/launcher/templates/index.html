@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Urban Traffic Supervisor</title>
+<style>
+  :root { --bg:#0f1720; --panel:#17212b; --line:#2a3644; --text:#e6edf3; --muted:#9fb0c0; --accent:#2ea043;
+          --warn:#d29922; --bad:#f85149; --btn:#238636; --btn2:#30363d; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:15px/1.45 system-ui, Segoe UI, Roboto, sans-serif; background:var(--bg); color:var(--text); }
+  header { padding:18px 24px; border-bottom:1px solid var(--line); display:flex; align-items:center; gap:24px; flex-wrap:wrap; }
+  header h1 { margin:0; font-size:22px; }
+  header .sub { color:var(--muted); font-size:13px; }
+  .speed { margin-left:auto; display:flex; align-items:center; gap:8px; }
+  .seg { display:inline-flex; border:1px solid var(--line); border-radius:6px; overflow:hidden; }
+  .seg label { padding:5px 10px; cursor:pointer; color:var(--muted); font-size:13px; }
+  .seg input { display:none; }
+  .seg input:checked + span { color:var(--text); font-weight:600; }
+  .seg label:has(input:checked) { background:var(--btn2); }
+  #status { position:sticky; top:0; z-index:5; padding:10px 24px; background:var(--panel); border-bottom:1px solid var(--line);
+            display:flex; align-items:center; gap:14px; min-height:48px; }
+  #status .dot { width:10px; height:10px; border-radius:50%; background:var(--muted); }
+  #status.run .dot { background:var(--accent); box-shadow:0 0 8px var(--accent); }
+  #status.err .dot { background:var(--bad); }
+  #stop { display:none; }
+  #status.run #stop { display:inline-block; }
+  #error { display:none; margin:12px 24px 0; padding:12px; border:1px solid var(--bad); border-radius:8px; background:#2d1214;
+           white-space:pre-wrap; font:12px/1.4 Consolas, monospace; color:#ffd7d5; }
+  main { padding:20px 24px 40px; display:grid; grid-template-columns:repeat(auto-fill, minmax(340px, 1fr)); gap:18px; }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:16px; display:flex; flex-direction:column; gap:10px; }
+  .card h2 { margin:0; font-size:17px; }
+  .card .num { color:var(--muted); font-weight:400; margin-right:6px; }
+  .story { color:var(--muted); }
+  .result { border-left:3px solid var(--accent); padding:4px 10px; background:#0d1a12; font-size:14px; }
+  .row { display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-top:auto; }
+  .modes { font-size:12px; color:var(--muted); }
+  button { font:inherit; border:0; border-radius:6px; padding:8px 16px; cursor:pointer; color:#fff; background:var(--btn); }
+  button.secondary { background:var(--btn2); }
+  button.stopbtn { background:var(--bad); }
+  button:disabled { opacity:.45; cursor:not-allowed; }
+  .card img { width:100%; border-radius:6px; border:1px solid var(--line); background:#fff; }
+  .card ul { margin:0; padding-left:18px; color:var(--muted); font-size:13.5px; }
+  footer { color:var(--muted); font-size:12px; padding:0 24px 24px; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Urban Traffic Supervisor</h1>
+    <div class="sub">UT-05 · 2×2 grid J1–J4 · SUMO + TraCI · every launch opens sumo-gui (real-world view)</div>
+  </div>
+  <div class="speed">Speed
+    <span class="seg" id="speed">
+      <label><input type="radio" name="speed" value="real" checked><span>Real time</span></label>
+      <label><input type="radio" name="speed" value="2x"><span>2×</span></label>
+      <label><input type="radio" name="speed" value="5x"><span>5×</span></label>
+    </span>
+  </div>
+</header>
+<div id="status"><span class="dot"></span><span id="statustext">Idle. Choose a scenario.</span>
+  <button id="stop" class="stopbtn" onclick="stopRun()">Stop</button></div>
+<div id="error"></div>
+<main id="cards"></main>
+<footer>Simulation fast-forwards to just before the interesting moment, then plays at the chosen speed. The window stays
+  open at the end so you can look around; close it or press Stop. Commands are logged to results/ut05/launcher/launch_log.txt.</footer>
+<script>
+let running = false;
+function esc(s){ return String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
+function speed(){ return document.querySelector('input[name=speed]:checked').value; }
+
+async function loadCards(){
+  const r = await fetch('/api/cards'); const d = await r.json();
+  const main = document.getElementById('cards');
+  main.innerHTML = d.cards.map(c => {
+    let body = `<h2><span class="num">${c.id}</span>${esc(c.title)}</h2>
+      <div class="story">${esc(c.story)}</div><div class="result">${esc(c.result)}</div>`;
+    if (!c.launchable){
+      body += `<img src="${c.figure}" alt="trade-off figure"><ul>${c.reading.map(x => `<li>${esc(x)}</li>`).join('')}</ul>`;
+    } else {
+      body += `<div class="row">
+        <span class="seg"><label><input type="radio" name="view${c.id}" value="agent" checked><span>Agent only</span></label>
+        <label><input type="radio" name="view${c.id}" value="side"><span>Side by side</span></label></span>
+        <button class="launch" onclick="launchCard(${c.id})">Launch</button></div>
+        <div class="modes">agent: <b>${esc(c.agent)}</b> · side by side: left = ${esc(c.baseline)}, right = ${esc(c.agent)}</div>`;
+    }
+    return `<section class="card">${body}</section>`;
+  }).join('');
+  refresh();
+}
+
+function setRunning(st){
+  running = st.running;
+  const bar = document.getElementById('status');
+  bar.className = st.running ? 'run' : (st.error ? 'err' : '');
+  document.getElementById('statustext').textContent = st.running ? `Running: ${st.title}` :
+     (st.last ? `Finished: ${st.last.title}${st.last.ok ? '' : ' (with an error)'}` : 'Idle. Choose a scenario.');
+  document.querySelectorAll('button.launch').forEach(b => b.disabled = st.running);
+  const e = document.getElementById('error');
+  if (st.error){ e.style.display = 'block'; e.textContent = st.error; } else { e.style.display = 'none'; }
+}
+
+async function refresh(){
+  try { const r = await fetch('/api/status'); setRunning(await r.json()); } catch(err) {}
+}
+
+async function launchCard(id){
+  const view = document.querySelector(`input[name=view${id}]:checked`).value;
+  document.querySelectorAll('button.launch').forEach(b => b.disabled = true);
+  const r = await fetch('/api/launch', {method:'POST', headers:{'Content-Type':'application/json'},
+                                        body: JSON.stringify({card:id, view:view, speed:speed()})});
+  const d = await r.json();
+  if (!d.ok){ const e = document.getElementById('error'); e.style.display='block'; e.textContent = d.error; }
+  refresh();
+}
+
+async function stopRun(){ await fetch('/api/stop', {method:'POST'}); refresh(); }
+
+loadCards();
+setInterval(refresh, 2000);
+</script>
+</body>
+</html>

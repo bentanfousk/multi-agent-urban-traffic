@@ -1,0 +1,74 @@
+  File "C:\Users\LENOVO\anaconda3\Lib\site-packages\joblib\externals\loky\backend\context.py", line 257, in _count_physical_cores
+    cpu_info = subprocess.run(
+               ^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RL v2 demo (rl): best checkpoint, medium demand, seed 50, pedestrian network; fast-forward to 580 s; ambulances red with a ring
+[t=   10s] J1 NS_green   green=10s | queue NS= 0 EW= 0 | pred     n/a           | req=SWITCH applied=SWITCH (rl_greedy) | COLD_START
+[t=   10s] J2 NS_green   green=10s | queue NS= 0 EW= 0 | pred     n/a           | req=SWITCH applied=SWITCH (rl_greedy) | COLD_START
+[t=   10s] J3 NS_green   green=10s | queue NS= 0 EW= 0 | pred     n/a           | req=SWITCH applied=SWITCH (rl_greedy) | COLD_START
+[t=   10s] J4 NS_green   green=10s | queue NS= 0 EW= 0 | pred     n/a           | req=SWITCH applied=SWITCH (rl_greedy) | COLD_START
+[t=   30s] J1 EW_green   green=15s | queue NS= 1 EW= 0 | pred     n/a           | req=SWITCH applied=SWITCH (rl_greedy) | COLD_START
+[t=   30s] J2 EW_green   green=15s | queue NS= 0 EW= 0 | pred     n/a           | req=SWITCH applied=SWITCH (rl_greedy) | COLD_START
+[t=   30s] J3 EW_green   green=15s | queue NS= 0 EW= 0 | pred     n/a           | req=SWITCH applied=SWITCH (rl_greedy) | COLD_START
+[t=   30s] J4 EW_green   green=15s | queue NS= 0 EW= 0 | pred     n/a           | req=SWITCH applied=SWITCH (rl_greedy) | COLD_START
+[t=   50s] J1 NS_green   green=15s | queue NS= 0 EW= 0 | pred     n/a           | req=SWITCH applied=SWITCH (rl_greedy) | COLD_START
+[t=   50s] J2 NS_green   green=15s | queue NS= 0 EW= 0 | pred     n/a           | req=SWITCH applied=SWITCH (rl_greedy) | COLD_START
+[t=   50s] J3 NS_green   green=15s | queue NS= 0 EW= 0 | pred     n/a           | req=SWITCH applied=SWITCH (rl_greedy) | COLD_START
+[t=   50s] J4 NS_green   green=15s | queue NS= 0 EW= 2 | pred     n/a           | req=SWITCH applied=SWITCH (rl_greedy) | COLD_START
+[t=   70s] J1 EW_green   green=15s | queue NS= 1 EW= 0 | pred     n/a           | req=SWITCH applied=SWITCH (rl_greedy) | COLD_START
+[t=   70s] J2 EW_green   green=15s | queue NS= 1 EW= 0 | pred     n/a           | req=SWITCH applied=SWITCH (rl_greedy) | COLD_START
+[t=   70s] J3 EW_green   green=15s | queue NS= 0 EW= 0 | pred     n/a           | req=SWITCH applied=SWITCH (rl_greedy) | COLD_START
+[t=   70s] J4 EW_green   green=15s | queue NS= 0 EW= 0 | pred     n/a           | req=SWITCH applied=SWITCH (rl_greedy) | COLD_START
+[t=   90s] J1 NS_green   green=15s | queue NS= 0 EW= 2 | pred     n/a           | req=SWITCH applied=SWITCH (rl_greedy) | COLD_START
+[t=   90s] J2 NS_green   green=15s | queue NS= 0 EW= 0 | pred     n/a           | req=SWITCH applied=SWITCH (rl_greedy) | COLD_START
+[t=   90s] J3 NS_green   green=15s | queue NS= 0 EW= 1 | pred     n/a           | req=SWITCH applied=SWITCH (rl_greedy) | COLD_START
+[t=   90s] J4 NS_green   green=15s | queue NS= 0 EW= 0 | pred     n/a           | req=SWITCH applied=SWITCH (rl_greedy) | COLD_START
+[t=  110s] J1 EW_green   green=15s | queue NS= 1 EW= 0 | pred     n/a           | req=SWITCH applied=SWITCH (rl_greedy) | COLD_START
+[t=  110s] J2 EW_green   green=15s | queue NS= 3 EW= 0 | pred     n/a           | req=SWITCH applied=SWITCH (rl_greedy) | COLD_START
+[t=  110s] J3 EW_green   green=15s | queue NS= 1 EW= 0 | pred     n/a           | req=SWITCH applied=SWITCH (rl_greedy) | COLD_START
+[t=  110s] J4 EW_green   green=15s | queue NS= 1 EW= 0 | pred     n/a           | req=SWITCH applied=SWITCH (rl_greedy) | COLD_START
+[t=  130s] J1 NS_green   green=15s | queue NS= 0 EW= 4 | pred NS=  0.5 EW=  1.3 | req=SWITCH applied=SWITCH (rl_greedy) | VALID
+[t=  130s] J2 NS_green   green=15s | queue NS= 0 EW= 3 | pred NS=  0.2 EW=  0.2 | req=SWITCH applied=SWITCH (rl_greedy) | VALID
+[t=  130s] J4 NS_green   green=15s | queue NS= 0 EW= 1 | pred NS=  0.2 EW=  0.2 | req=SWITCH applied=SWITCH (rl_greedy) | VALID
+[t=  150s] J4 EW_green   green=15s | queue NS= 1 EW= 0 | pred NS=  0.5 EW=  1.1 | req=SWITCH applied=SWITCH (rl_greedy) | VALID
+[t=  160s] J1 EW_green   green=25s | queue NS= 2 EW= 0 | pred NS=  0.2 EW=  0.8 | req=SWITCH applied=SWITCH (rl_greedy) | VALID
+[t=  160s] J3 EW_green   green=10s | queue NS= 1 EW= 0 | pred NS=  0.3 EW=  0.2 | req=SWITCH applied=SWITCH (rl_greedy) | VALID
+[t=  180s] J1 NS_green   green=15s | queue NS= 0 EW= 2 | pred NS=  0.1 EW=  0.1 | req=SWITCH applied=SWITCH (rl_greedy) | VALID
+[t=  180s] J2 NS_green   green=10s | queue NS= 0 EW= 5 | pred NS=  1.6 EW=  1.4 | req=SWITCH applied=SWITCH (rl_greedy) | VALID
+[t=  200s] J1 EW_green   green=15s | queue NS= 0 EW= 0 | pred NS=  0.5 EW=  0.1 | req=SWITCH applied=SWITCH (rl_greedy) | VALID
+[t=  200s] J2 EW_green   green=15s | queue NS= 2 EW= 0 | pred NS=  0.5 EW=  1.4 | req=SWITCH applied=SWITCH (rl_greedy) | VALID
+[t=  200s] J4 EW_green   green=10s | queue NS= 2 EW= 0 | pred NS=  0.7 EW=  0.4 | req=SWITCH applied=SWITCH (rl_greedy) | VALID
+[t=  220s] J3 EW_green   green=20s | queue NS= 2 EW= 0 | pred NS=  0.5 EW=  1.2 | req=SWITCH applied=SWITCH (rl_greedy) | VALID
+[t=  240s] J3 NS_green   green=15s | queue NS= 0 EW= 3 | pred NS=  0.3 EW=  0.7 | req=SWITCH applied=SWITCH (rl_greedy) | VALID
+[t=  250s] J2 EW_green   green=10s | queue NS= 4 EW= 0 | pred NS=  0.7 EW=  0.6 | req=SWITCH applied=SWITCH (rl_greedy) | VALID
+[t=  250s] J4 EW_green   green=10s | queue NS= 1 EW= 0 | pred NS=  0.5 EW=  0.3 | req=SWITCH applied=SWITCH (rl_greedy) | VALID
+[t=  260s] J1 EW_green   green=20s | queue NS= 3 EW= 0 | pred NS=  0.4 EW=  2.5 | req=SWITCH applied=SWITCH (rl_greedy) | VALID
+[t=  260s] J3 EW_green   green=15s | queue NS= 1 EW= 0 | pred NS=  0.6 EW=  1.6 | req=SWITCH applied=SWITCH (rl_greedy) | VALID
+[t=  280s] J2 NS_green   green=25s | queue NS= 0 EW= 2 | pred NS=  1.3 EW=  2.2 | req=SWITCH applied=SWITCH (rl_greedy) | VALID
+[t=  280s] J3 NS_green   green=15s | queue NS= 0 EW= 4 | pred NS=  0.2 EW=  1.5 | req=SWITCH applied=SWITCH (rl_greedy) | VALID
+[t=  290s] J1 NS_green   green=25s | queue NS= 0 EW= 7 | pred NS=  0.4 EW=  3.4 | req=SWITCH applied=SWITCH (rl_greedy) | VALID
+[t=  300s] J1 EW_green   green= 5s | queue NS= 1 EW= 1 | pred NS=  4.4 EW=  1.1 | req=HOLD   applied=HOLD   (rl_greedy) | VALID
+[t=  300s] J2 EW_green   green=15s | queue NS= 2 EW= 0 | pred NS=  0.2 EW=  0.2 | req=SWITCH applied=SWITCH (rl_greedy) | VALID
+[t=  300s] J3 EW_green   green=15s | queue NS= 1 EW= 1 | pred NS=  0.5 EW=  4.1 | req=EXTEND applied=HOLD   (no_confirmed_emergency) | VALID
+[t=  300s] J4 EW_green   green=10s | queue NS= 2 EW= 0 | pred NS=  0.2 EW=  0.2 | req=SWITCH applied=SWITCH (rl_greedy) | VALID
+[t=  320s] J1 EW_green   green=25s | queue NS= 3 EW= 0 | pred NS=  0.2 EW=  2.9 | req=SWITCH applied=SWITCH (rl_greedy) | VALID
+[t=  320s] J4 NS_green   green=15s | queue NS= 0 EW= 2 | pred NS=  0.3 EW=  0.6 | req=SWITCH applied=SWITCH (rl_greedy) | VALID
+[t=  340s] J4 EW_green   green=15s | queue NS= 2 EW= 0 | pred NS=  0.6 EW=  0.1 | req=SWITCH applied=SWITCH (rl_greedy) | VALID
+[t=  350s] J1 NS_green   green=25s | queue NS= 0 EW= 3 | pred NS=  1.8 EW=  0.3 | req=SWITCH applied=SWITCH (rl_greedy) | VALID
+[t=  360s] J4 NS_green   green=15s | queue NS= 0 EW= 0 | pred NS=  0.1 EW=  0.4 | req=SWITCH applied=SWITCH (rl_greedy) | VALID
+[t=  370s] J1 EW_green   green=15s | queue NS= 0 EW= 0 | pred NS=  1.0 EW=  0.5 | req=SWITCH applied=SWITCH (rl_greedy) | VALID
+[t=  380s] J3 EW_green   green=25s | queue NS= 7 EW= 0 | pred NS=  2.2 EW=  1.2 | req=SWITCH applied=SWITCH (rl_greedy) | VALID
+[t=  380s] J4 EW_green   green=15s | queue NS= 0 EW= 0 | pred NS=  0.6 EW=  0.1 | req=SWITCH applied=SWITCH (rl_greedy) | VALID
+[t=  420s] J1 EW_green   green=10s | queue NS= 4 EW= 0 | pred NS=  0.7 EW=  0.4 | req=SWITCH applied=SWITCH (rl_greedy) | VALID
+[t=  430s] J2 EW_green   green=20s | queue NS= 1 EW= 0 | pred NS=  0.1 EW=  0.9 | req=SWITCH applied=SWITCH (rl_greedy) | VALID
+[t=  430s] J3 EW_green   green=10s | queue NS= 0 EW= 0 | pred NS=  0.9 EW=  0.1 | req=SWITCH applied=SWITCH (rl_greedy) | VALID
+[t=  430s] J4 EW_green   green=10s | queue NS= 1 EW= 0 | pred NS=  0.5 EW=  0.7 | req=SWITCH applied=SWITCH (rl_greedy) | VALID
+[t=  440s] J1 NS_green   green=15s | queue NS= 0 EW= 3 | pred NS=  0.6 EW=  0.6 | req=SWITCH applied=SWITCH (rl_greedy) | VALID
+[t=  450s] J2 NS_green   green=15s | queue NS= 0 EW= 0 | pred NS=  0.1 EW=  2.0 | req=SWITCH applied=SWITCH (rl_greedy) | VALID

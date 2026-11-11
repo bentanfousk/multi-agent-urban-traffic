@@ -1,0 +1,1 @@
+Warning: Vehicle 'medium_00407' collision with person 'ped367', lane=':J3_10_0', time=1330.00, stage=move.

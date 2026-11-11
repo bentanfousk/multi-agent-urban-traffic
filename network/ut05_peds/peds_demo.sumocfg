@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- UT-05 pedestrian network, for manual viewing only (experiments pass -n/-a on the command line). -->
+<configuration>
+    <input>
+        <net-file value="urban_peds.net.xml"/>
+        <additional-files value="traffic_lights_peds.add.xml"/>
+    </input>
+    <time><begin value="0"/><end value="4200"/><step-length value="1"/></time>
+    <processing><collision.action value="warn"/><collision.check-junctions value="true"/></processing>
+</configuration>

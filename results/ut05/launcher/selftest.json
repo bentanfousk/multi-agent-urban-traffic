@@ -1,0 +1,122 @@
+{
+  "results": [
+    {
+      "card": 1,
+      "view": "agent",
+      "ok": true,
+      "seconds": 18,
+      "detail": [
+        "C:\\Users\\LENOVO\\anaconda3\\python.exe scripts/run_ut05_rush_hour_demo.py --seed 50 --mode cooperative --real-world --gui-delay 1000 --begin 1200 --label \"AGENT: cooperative\" --end 1260 --close-at-end --gui-delay 50 --screenshot-at 1230 --screenshot-dir C:\\Users\\LENOVO\\Documents\\Personal\\Projects\\urban-traffic\\results\\ut05\\launcher\\screenshots\\card1_agent_agent_cooperative"
+      ]
+    },
+    {
+      "card": 1,
+      "view": "side",
+      "ok": true,
+      "seconds": 20,
+      "detail": [
+        "C:\\Users\\LENOVO\\anaconda3\\python.exe scripts/run_ut05_rush_hour_demo.py --seed 50 --mode fixed --real-world --gui-delay 1000 --begin 1200 --label \"BASELINE: fixed\" --window-pos 0,0 --window-size 960,1000 --end 1260 --close-at-end --gui-delay 50 --screenshot-at 1230 --screenshot-dir C:\\Users\\LENOVO\\Documents\\Personal\\Projects\\urban-traffic\\results\\ut05\\launcher\\screenshots\\card1_side_baseline_fixed",
+        "C:\\Users\\LENOVO\\anaconda3\\python.exe scripts/run_ut05_rush_hour_demo.py --seed 50 --mode cooperative --real-world --gui-delay 1000 --begin 1200 --label \"AGENT: cooperative\" --window-pos 960,0 --window-size 960,1000 --end 1260 --close-at-end --gui-delay 50 --screenshot-at 1230 --screenshot-dir C:\\Users\\LENOVO\\Documents\\Personal\\Projects\\urban-traffic\\results\\ut05\\launcher\\screenshots\\card1_side_agent_cooperative"
+      ]
+    },
+    {
+      "card": 2,
+      "view": "agent",
+      "ok": true,
+      "seconds": 12,
+      "detail": [
+        "C:\\Users\\LENOVO\\anaconda3\\python.exe scripts/run_ut05_emergency.py --demo --scenario medium --seed 50 --mode priority --real-world --gui-delay 1000 --begin 580 --label \"AGENT: priority\" --end 640 --close-at-end --gui-delay 50 --screenshot-at 610 --screenshot-dir C:\\Users\\LENOVO\\Documents\\Personal\\Projects\\urban-traffic\\results\\ut05\\launcher\\screenshots\\card2_agent_agent_priority"
+      ]
+    },
+    {
+      "card": 2,
+      "view": "side",
+      "ok": true,
+      "seconds": 14,
+      "detail": [
+        "C:\\Users\\LENOVO\\anaconda3\\python.exe scripts/run_ut05_emergency.py --demo --scenario medium --seed 50 --mode cooperative --real-world --gui-delay 1000 --begin 580 --label \"BASELINE: cooperative\" --window-pos 0,0 --window-size 960,1000 --end 640 --close-at-end --gui-delay 50 --screenshot-at 610 --screenshot-dir C:\\Users\\LENOVO\\Documents\\Personal\\Projects\\urban-traffic\\results\\ut05\\launcher\\screenshots\\card2_side_baseline_cooperative",
+        "C:\\Users\\LENOVO\\anaconda3\\python.exe scripts/run_ut05_emergency.py --demo --scenario medium --seed 50 --mode priority --real-world --gui-delay 1000 --begin 580 --label \"AGENT: priority\" --window-pos 960,0 --window-size 960,1000 --end 640 --close-at-end --gui-delay 50 --screenshot-at 610 --screenshot-dir C:\\Users\\LENOVO\\Documents\\Personal\\Projects\\urban-traffic\\results\\ut05\\launcher\\screenshots\\card2_side_agent_priority"
+      ]
+    },
+    {
+      "card": 3,
+      "view": "agent",
+      "ok": true,
+      "seconds": 12,
+      "detail": [
+        "C:\\Users\\LENOVO\\anaconda3\\python.exe scripts/run_ut05_emergency.py --demo --scenario high --seed 50 --mode priority --real-world --gui-delay 1000 --begin 580 --label \"AGENT: priority\" --end 640 --close-at-end --gui-delay 50 --screenshot-at 610 --screenshot-dir C:\\Users\\LENOVO\\Documents\\Personal\\Projects\\urban-traffic\\results\\ut05\\launcher\\screenshots\\card3_agent_agent_priority"
+      ]
+    },
+    {
+      "card": 3,
+      "view": "side",
+      "ok": true,
+      "seconds": 14,
+      "detail": [
+        "C:\\Users\\LENOVO\\anaconda3\\python.exe scripts/run_ut05_emergency.py --demo --scenario high --seed 50 --mode cooperative --real-world --gui-delay 1000 --begin 580 --label \"BASELINE: cooperative\" --window-pos 0,0 --window-size 960,1000 --end 640 --close-at-end --gui-delay 50 --screenshot-at 610 --screenshot-dir C:\\Users\\LENOVO\\Documents\\Personal\\Projects\\urban-traffic\\results\\ut05\\launcher\\screenshots\\card3_side_baseline_cooperative",
+        "C:\\Users\\LENOVO\\anaconda3\\python.exe scripts/run_ut05_emergency.py --demo --scenario high --seed 50 --mode priority --real-world --gui-delay 1000 --begin 580 --label \"AGENT: priority\" --window-pos 960,0 --window-size 960,1000 --end 640 --close-at-end --gui-delay 50 --screenshot-at 610 --screenshot-dir C:\\Users\\LENOVO\\Documents\\Personal\\Projects\\urban-traffic\\results\\ut05\\launcher\\screenshots\\card3_side_agent_priority"
+      ]
+    },
+    {
+      "card": 4,
+      "view": "agent",
+      "ok": true,
+      "seconds": 10,
+      "detail": [
+        "C:\\Users\\LENOVO\\anaconda3\\python.exe scripts/run_ut05_peds.py --demo --ped-level high --seed 50 --mode ped_coop --real-world --gui-delay 1000 --begin 300 --label \"AGENT: ped_coop\" --end 360 --close-at-end --gui-delay 50 --screenshot-at 330 --screenshot-dir C:\\Users\\LENOVO\\Documents\\Personal\\Projects\\urban-traffic\\results\\ut05\\launcher\\screenshots\\card4_agent_agent_ped_coop"
+      ]
+    },
+    {
+      "card": 4,
+      "view": "side",
+      "ok": true,
+      "seconds": 12,
+      "detail": [
+        "C:\\Users\\LENOVO\\anaconda3\\python.exe scripts/run_ut05_peds.py --demo --ped-level high --seed 50 --mode cooperative --real-world --gui-delay 1000 --begin 300 --label \"BASELINE: cooperative\" --window-pos 0,0 --window-size 960,1000 --end 360 --close-at-end --gui-delay 50 --screenshot-at 330 --screenshot-dir C:\\Users\\LENOVO\\Documents\\Personal\\Projects\\urban-traffic\\results\\ut05\\launcher\\screenshots\\card4_side_baseline_cooperative",
+        "C:\\Users\\LENOVO\\anaconda3\\python.exe scripts/run_ut05_peds.py --demo --ped-level high --seed 50 --mode ped_coop --real-world --gui-delay 1000 --begin 300 --label \"AGENT: ped_coop\" --window-pos 960,0 --window-size 960,1000 --end 360 --close-at-end --gui-delay 50 --screenshot-at 330 --screenshot-dir C:\\Users\\LENOVO\\Documents\\Personal\\Projects\\urban-traffic\\results\\ut05\\launcher\\screenshots\\card4_side_agent_ped_coop"
+      ]
+    },
+    {
+      "card": 5,
+      "view": "figure",
+      "ok": true,
+      "detail": "/figure/sweep.png"
+    },
+    {
+      "card": 6,
+      "view": "agent",
+      "ok": true,
+      "seconds": 12,
+      "detail": [
+        "C:\\Users\\LENOVO\\anaconda3\\python.exe scripts/run_ut05_rl_v2.py --demo --demand medium --seed 50 --mode rl --real-world --gui-delay 1000 --begin 580 --label \"AGENT: rl\" --end 640 --close-at-end --gui-delay 50 --screenshot-at 610 --screenshot-dir C:\\Users\\LENOVO\\Documents\\Personal\\Projects\\urban-traffic\\results\\ut05\\launcher\\screenshots\\card6_agent_agent_rl"
+      ]
+    },
+    {
+      "card": 6,
+      "view": "side",
+      "ok": true,
+      "seconds": 16,
+      "detail": [
+        "C:\\Users\\LENOVO\\anaconda3\\python.exe scripts/run_ut05_rl_v2.py --demo --demand medium --seed 50 --mode full_rules --real-world --gui-delay 1000 --begin 580 --label \"BASELINE: full_rules\" --window-pos 0,0 --window-size 960,1000 --end 640 --close-at-end --gui-delay 50 --screenshot-at 610 --screenshot-dir C:\\Users\\LENOVO\\Documents\\Personal\\Projects\\urban-traffic\\results\\ut05\\launcher\\screenshots\\card6_side_baseline_full_rules",
+        "C:\\Users\\LENOVO\\anaconda3\\python.exe scripts/run_ut05_rl_v2.py --demo --demand medium --seed 50 --mode rl --real-world --gui-delay 1000 --begin 580 --label \"AGENT: rl\" --window-pos 960,0 --window-size 960,1000 --end 640 --close-at-end --gui-delay 50 --screenshot-at 610 --screenshot-dir C:\\Users\\LENOVO\\Documents\\Personal\\Projects\\urban-traffic\\results\\ut05\\launcher\\screenshots\\card6_side_agent_rl"
+      ]
+    }
+  ],
+  "screenshots": [
+    "results\\ut05\\launcher\\screenshots\\card1_agent_agent_cooperative\\t01230.png",
+    "results\\ut05\\launcher\\screenshots\\card1_side_agent_cooperative\\t01230.png",
+    "results\\ut05\\launcher\\screenshots\\card1_side_baseline_fixed\\t01230.png",
+    "results\\ut05\\launcher\\screenshots\\card2_agent_agent_priority\\t00610.png",
+    "results\\ut05\\launcher\\screenshots\\card2_side_agent_priority\\t00610.png",
+    "results\\ut05\\launcher\\screenshots\\card2_side_baseline_cooperative\\t00610.png",
+    "results\\ut05\\launcher\\screenshots\\card3_agent_agent_priority\\t00610.png",
+    "results\\ut05\\launcher\\screenshots\\card3_side_agent_priority\\t00610.png",
+    "results\\ut05\\launcher\\screenshots\\card3_side_baseline_cooperative\\t00610.png",
+    "results\\ut05\\launcher\\screenshots\\card4_agent_agent_ped_coop\\t00330.png",
+    "results\\ut05\\launcher\\screenshots\\card4_side_agent_ped_coop\\t00330.png",
+    "results\\ut05\\launcher\\screenshots\\card4_side_baseline_cooperative\\t00330.png",
+    "results\\ut05\\launcher\\screenshots\\card6_agent_agent_rl\\t00610.png",
+    "results\\ut05\\launcher\\screenshots\\card6_side_agent_rl\\t00610.png",
+    "results\\ut05\\launcher\\screenshots\\card6_side_baseline_full_rules\\t00610.png"
+  ]
+}

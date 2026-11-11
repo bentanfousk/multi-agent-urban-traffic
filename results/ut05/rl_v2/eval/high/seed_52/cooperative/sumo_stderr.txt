@@ -1,0 +1,12 @@
+Warning: Vehicle 'high_00711'; junction collision with vehicle 'high_00675', lane=':J4_17_0', gap=-1.00, time=1173.00, stage=move.
+Warning: Vehicle 'high_01192'; junction collision with vehicle 'high_01321', lane=':J4_11_0', gap=-1.00, time=2264.00, stage=move.
+Warning: Vehicle 'high_01068' collision with person 'ped578', lane=':J2_4_0', time=2290.00, stage=events.
+Warning: Vehicle 'high_01248'; junction collision with vehicle 'high_01141', lane=':J2_8_0', gap=-1.00, time=2508.00, stage=move.
+Warning: Vehicle 'high_01777'; junction collision with vehicle 'high_01924', lane=':J3_2_0', gap=-1.00, time=3026.00, stage=move.
+Warning: Vehicle 'high_01944'; junction collision with vehicle 'high_01734', lane=':J4_11_0', gap=-1.00, time=3252.00, stage=move.
+Warning: Vehicle 'high_01624'; junction collision with vehicle 'high_01932', lane=':J1_8_0', gap=-1.00, time=3466.00, stage=move.
+Warning: Vehicle 'high_01394'; junction collision with vehicle 'high_01749', lane=':J2_15_0', gap=-1.00, time=3572.00, stage=move.
+Warning: Vehicle 'high_02301' collision with person 'ped1049', lane=':J1_10_0', time=3655.00, stage=move.
+Warning: Vehicle 'high_02301' collision with person 'ped1043', lane=':J1_10_0', time=3655.00, stage=move.
+Warning: Vehicle 'high_02272' collision with person 'ped1136', lane=':J3_19_0', time=3713.00, stage=events.
+Warning: Vehicle 'high_02272' collision with person 'ped1153', lane=':J3_19_0', time=3732.00, stage=move.

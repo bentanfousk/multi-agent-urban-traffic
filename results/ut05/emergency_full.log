@@ -1,0 +1,108 @@
+40 runs to execute (full), 6 parallel
+  File "C:\Users\LENOVO\anaconda3\Lib\site-packages\joblib\externals\loky\backend\context.py", line 257, in _count_physical_cores
+    cpu_info = subprocess.run(
+               ^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\anaconda3\Lib\site-packages\joblib\externals\loky\backend\context.py", line 257, in _count_physical_cores
+    cpu_info = subprocess.run(
+               ^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\anaconda3\Lib\site-packages\joblib\externals\loky\backend\context.py", line 257, in _count_physical_cores
+    cpu_info = subprocess.run(
+               ^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\anaconda3\Lib\site-packages\joblib\externals\loky\backend\context.py", line 257, in _count_physical_cores
+    cpu_info = subprocess.run(
+               ^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\anaconda3\Lib\site-packages\joblib\externals\loky\backend\context.py", line 257, in _count_physical_cores
+    cpu_info = subprocess.run(
+               ^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\anaconda3\Lib\site-packages\joblib\externals\loky\backend\context.py", line 257, in _count_physical_cores
+    cpu_info = subprocess.run(
+               ^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\LENOVO\anaconda3\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  medium  seed 50 fixed       ok ext=0 (43.49 s)
+  medium  seed 50 reactive    ok ext=0 (43.62 s)
+  medium  seed 51 fixed       ok ext=0 (43.66 s)
+  medium  seed 50 priority    ok ext=4 (43.68 s)
+  medium  seed 50 cooperative ok ext=0 (43.87 s)
+  medium  seed 51 reactive    ok ext=0 (43.81 s)
+  medium  seed 51 priority    ok ext=12 (44.4 s)
+  medium  seed 51 cooperative ok ext=0 (44.62 s)
+  medium  seed 52 fixed       ok ext=0 (44.67 s)
+  medium  seed 52 priority    ok ext=11 (44.66 s)
+  medium  seed 52 reactive    ok ext=0 (44.8 s)
+  medium  seed 52 cooperative ok ext=0 (44.84 s)
+  medium  seed 53 fixed       ok ext=0 (44.85 s)
+  medium  seed 53 reactive    ok ext=0 (45.15 s)
+  medium  seed 54 fixed       ok ext=0 (45.0 s)
+  medium  seed 53 priority    ok ext=10 (45.2 s)
+  medium  seed 53 cooperative ok ext=0 (45.52 s)
+  medium  seed 54 reactive    ok ext=0 (45.27 s)
+  medium  seed 54 cooperative ok ext=0 (50.16 s)
+  medium  seed 54 priority    ok ext=15 (50.03 s)
+  high    seed 50 reactive    ok ext=0 (57.34 s)
+  high    seed 50 priority    ok ext=34 (57.16 s)
+  high    seed 50 cooperative ok ext=0 (59.31 s)
+  high    seed 50 fixed       ok ext=0 (60.51 s)
+  high    seed 51 fixed       ok ext=0 (57.26 s)
+  high    seed 51 reactive    ok ext=0 (57.45 s)
+  high    seed 51 priority    ok ext=39 (53.64 s)
+  high    seed 51 cooperative ok ext=0 (54.06 s)
+  high    seed 52 reactive    ok ext=0 (52.62 s)
+  high    seed 52 fixed       ok ext=0 (54.45 s)
+  high    seed 52 priority    ok ext=36 (67.33 s)
+  high    seed 52 cooperative ok ext=0 (69.48 s)
+  high    seed 53 reactive    ok ext=0 (72.81 s)
+  high    seed 53 fixed       ok ext=0 (73.38 s)
+  high    seed 53 priority    ok ext=61 (72.95 s)
+  high    seed 53 cooperative ok ext=0 (74.79 s)
+  high    seed 54 fixed       ok ext=0 (75.58 s)
+  high    seed 54 reactive    ok ext=0 (75.58 s)
+  high    seed 54 priority    ok ext=41 (75.7 s)
+  high    seed 54 cooperative ok ext=0 (76.48 s)
+done; failures: 0

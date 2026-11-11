@@ -1,0 +1,22 @@
+Warning: Vehicle 'high_00323'; junction collision with vehicle 'high_00293', lane=':J4_8_0', gap=-1.00, time=532.00, stage=move.
+Warning: Vehicle 'high_00772'; junction collision with vehicle 'high_00626', lane=':J2_11_0', gap=-1.00, time=1333.00, stage=move.
+Warning: Vehicle 'high_00665'; junction collision with vehicle 'high_00712', lane=':J2_11_0', gap=-1.00, time=1655.00, stage=move.
+Warning: Vehicle 'high_00753'; junction collision with vehicle 'high_00718', lane=':J1_8_0', gap=-1.00, time=1674.00, stage=move.
+Warning: Vehicle 'high_01000'; junction collision with vehicle 'high_01027', lane=':J3_16_0', gap=-1.00, time=1695.00, stage=move.
+Warning: Vehicle 'high_01006' collision with person 'ped282', lane=':J2_12_0', time=1719.00, stage=events.
+Warning: Person 'ped425' is jammed on edge ':J4_c0', time=2007.00.
+Warning: Vehicle 'high_00959' collision with person 'ped425', lane=':J4_19_0', time=2021.00, stage=events.
+Warning: Vehicle 'high_01055'; junction collision with vehicle 'high_01207', lane=':J3_5_0', gap=-1.00, time=2276.00, stage=move.
+Warning: Person 'ped526' is jammed on edge ':J3_c0', time=2287.00.
+Warning: Person 'ped664' is jammed on edge ':J3_c0', time=2287.00.
+Warning: Vehicle 'high_01042' collision with person 'ped713', lane=':J4_19_0', time=2407.00, stage=move.
+Warning: Vehicle 'high_01042' collision with person 'ped582', lane=':J4_19_0', time=2417.00, stage=events.
+Warning: Person 'ped522' is jammed on edge ':J4_c0', time=2493.00.
+Warning: Vehicle 'high_01082' collision with person 'ped522', lane=':J4_10_0', time=2522.00, stage=move.
+Warning: Vehicle 'high_01412' collision with person 'ped680', lane=':J3_16_0', time=2526.00, stage=events.
+Warning: Teleporting vehicle 'high_01278'; waited too long (jam), lane=':J1_4_0', time=2849.00.
+Warning: Vehicle 'high_01278' ends teleporting on edge 'J1_to_W1', time=2849.00.
+Warning: Person 'ped664' is jammed on edge ':J1_w2', time=2857.00.
+Warning: Person 'ped684' is jammed on edge ':J1_w2', time=2865.00.
+Warning: Person 'ped771' is jammed on edge ':J1_w1', time=2872.00.
+Warning: Vehicle 'high_01936' collision with person 'ped696', lane=':J2_12_0', time=3216.00, stage=events.

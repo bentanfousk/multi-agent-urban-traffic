@@ -1,0 +1,1 @@
+Warning: Vehicle 'asymmetric_00340'; junction collision with vehicle 'asymmetric_00343', lane=':J2_15_0', gap=-1.00, time=1115.00, stage=move.

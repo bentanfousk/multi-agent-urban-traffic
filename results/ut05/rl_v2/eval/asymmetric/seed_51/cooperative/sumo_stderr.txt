@@ -1,0 +1,2 @@
+Warning: Vehicle 'asymmetric_00766'; junction collision with vehicle 'asymmetric_00784', lane=':J3_5_0', gap=-1.00, time=2506.00, stage=move.
+Warning: Vehicle 'asymmetric_00931' collision with person 'ped820', lane=':J1_18_0', time=2890.00, stage=events.

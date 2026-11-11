@@ -1,0 +1,57 @@
+***Starting server on port 62846 ***
+Loading net-file from 'C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\network\ut05_peds\urban_peds.net.xml' ... done (9ms).
+Loading additional-files from 'C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\network\ut05_peds\traffic_lights_peds.add.xml' ... done (0ms).
+Loading route-files incrementally from 'C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\results\ut05\routes\emergency\high_seed51_amb.rou.xml'
+Loading route-files incrementally from 'C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\results\ut05\routes\peds\peds_high_seed51.rou.xml'
+Loading done.
+Simulation version 1.28.0 started with time: 0.00.
+Warning: Teleporting vehicle 'high_01287'; waited too long (yield), lane=':J3_2_0', time=2695.00.
+Warning: Vehicle 'high_01287' ends teleporting on edge 'J3_to_J4', time=2695.00.
+Warning: Teleporting vehicle 'high_01542'; waited too long (jam), lane=':J3_7_0', time=2718.00.
+Warning: Teleporting vehicle 'high_01569'; waited too long (yield), lane=':J3_11_0', time=2718.00.
+Warning: Vehicle 'high_01542' ends teleporting on edge 'J3_to_J1', time=2718.00.
+Warning: Vehicle 'high_01569' ends teleporting on edge 'J3_to_J1', time=2718.00.
+Warning: Teleporting vehicle 'high_01462'; waited too long (yield), lane='W1_to_J1_1', time=2747.00.
+Warning: Teleporting vehicle 'high_01171'; waited too long (yield), lane='E1_to_J2_1', time=2750.00.
+Warning: Vehicle 'high_01462' ends teleporting on edge 'J1_to_J3', time=2790.00.
+Warning: Vehicle 'high_01171' ends teleporting on edge 'J2_to_J1', time=2841.00.
+Warning: Teleporting vehicle 'high_01685'; waited too long (yield), lane='N2_to_J2_1', time=2853.00.
+Warning: Teleporting vehicle 'high_01349'; waited too long (yield), lane='S2_to_J4_1', time=2910.00.
+Warning: Teleporting vehicle 'high_01365'; waited too long (yield), lane='J3_to_J4_1', time=2949.00.
+Warning: Vehicle 'high_01685' ends teleporting on edge 'J2_to_J1', time=2984.00.
+Warning: Vehicle 'high_01349' ends teleporting on edge 'J4_to_J2', time=2990.00.
+Warning: Vehicle 'high_01365' ends teleporting on edge 'J4_to_J2', time=2993.00.
+Warning: Vehicle 'high_01165' collision with person 'ped1014', lane=':J4_10_0', time=3080.00, stage=events.
+Warning: Teleporting vehicle 'high_02013'; waited too long (yield), lane='N1_to_J1_1', time=3618.00.
+Warning: Vehicle 'high_02013' ends teleporting on edge 'J1_to_J3', time=3644.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 125.87s
+ TraCI-Duration: 110.60s
+ Real time factor: 33.3688
+ UPS: 10737.705179
+ UPS-Persons: 5578.106876
+Vehicles:
+ Inserted: 2259 (Loaded: 2405)
+ Running: 366
+ Waiting: 146
+ Teleports: 9 (Collisions: 1, Jam: 1, Yield: 8)
+Persons:
+ Inserted: 1200
+ Running: 24
+Statistics (avg of 1893):
+ RouteLength: 916.98
+ Speed: 3.24
+ Duration: 558.60
+ WaitingTime: 348.71
+ TimeLoss: 490.13
+ DepartDelay: 15.05
+Pedestrian Statistics (avg of 1176 walks):
+ RouteLength: 693.29
+ Duration: 582.36
+ TimeLoss: 79.02
+DijkstraRouter answered 27138 queries and explored 20.48 edges on average.
+DijkstraRouter spent 0.16s answering queries (0.01ms on average).
+DijkstraRouter answered 1200 queries and explored 86.61 edges on average.
+DijkstraRouter spent 0.03s answering queries (0.02ms on average).

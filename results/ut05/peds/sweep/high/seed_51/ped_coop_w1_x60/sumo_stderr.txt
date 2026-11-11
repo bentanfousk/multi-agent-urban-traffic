@@ -1,0 +1,1 @@
+Warning: Vehicle 'medium_00201'; junction collision with vehicle 'medium_00239', lane=':J2_11_0', gap=-1.00, time=737.00, stage=move.

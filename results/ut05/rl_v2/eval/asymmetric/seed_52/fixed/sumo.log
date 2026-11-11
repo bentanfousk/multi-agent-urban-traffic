@@ -1,0 +1,39 @@
+***Starting server on port 52675 ***
+Loading net-file from 'C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\network\ut05_peds\urban_peds.net.xml' ... done (11ms).
+Loading additional-files from 'C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\network\ut05_peds\traffic_lights_peds.add.xml' ... done (0ms).
+Loading route-files incrementally from 'C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\results\ut05\routes\emergency\asymmetric_seed52_amb.rou.xml'
+Loading route-files incrementally from 'C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\results\ut05\routes\peds\peds_high_seed52.rou.xml'
+Loading done.
+Simulation version 1.28.0 started with time: 0.00.
+Warning: Vehicle 'asymmetric_00340'; junction collision with vehicle 'asymmetric_00343', lane=':J2_15_0', gap=-1.00, time=1115.00, stage=move.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 103.42s
+ TraCI-Duration: 98.12s
+ Real time factor: 40.6131
+ UPS: 1482.811971
+ UPS-Persons: 6657.612532
+Vehicles:
+ Inserted: 1199
+ Running: 0
+ Waiting: 0
+ Teleports: 0 (Collisions: 1)
+Persons:
+ Inserted: 1200
+ Running: 24
+Statistics (avg of 1199):
+ RouteLength: 927.31
+ Speed: 8.10
+ Duration: 127.89
+ WaitingTime: 37.33
+ TimeLoss: 59.13
+ DepartDelay: 0.51
+Pedestrian Statistics (avg of 1176 walks):
+ RouteLength: 681.97
+ Duration: 570.49
+ TimeLoss: 74.34
+DijkstraRouter answered 24404 queries and explored 20.32 edges on average.
+DijkstraRouter spent 0.17s answering queries (0.01ms on average).
+DijkstraRouter answered 1200 queries and explored 85.58 edges on average.
+DijkstraRouter spent 0.02s answering queries (0.02ms on average).

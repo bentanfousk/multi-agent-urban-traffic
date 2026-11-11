@@ -1,0 +1,3 @@
+ped_level,seed,mode,baseline,delta_ped_wait_mean_s,delta_ped_wait_p95_s,delta_ped_wait_max_s,delta_ped_time_loss_mean_s,delta_veh_wait_mean_s,delta_veh_time_loss_mean_s,delta_switches_applied,delta_ped_on_crossing_vetoes,delta_ped_min_green_vetoes,delta_cuts_with_peds_on_crossing,delta_collisions,delta_emergency_stops,delta_emergency_braking,delta_teleports,delta_forecast_valid_pct_after_warmup,delta_persons_completed
+high,47,fixed,cooperative,2.526,3.25,-4.0,2.668,2.26,3.455,-26,0,0,-6,0,0,0,0,0.0,-1
+high,47,ped_coop,cooperative,0.239,-2.75,4.0,-0.171,-1.075,-1.705,-1,3,0,-6,0,0,0,0,0.0,-1

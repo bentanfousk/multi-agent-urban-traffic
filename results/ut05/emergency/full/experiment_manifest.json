@@ -1,0 +1,64 @@
+{
+  "scenarios": [
+    "medium",
+    "high"
+  ],
+  "seeds": [
+    50,
+    51,
+    52,
+    53,
+    54
+  ],
+  "modes": [
+    "fixed",
+    "reactive",
+    "cooperative",
+    "priority"
+  ],
+  "routes": {
+    "medium_seed50": {
+      "file": "results\\ut05\\routes\\emergency\\medium_seed50_amb.rou.xml",
+      "sha256": "e97f4d3a7209f093a5f1c430715eb8d04a184b9ad8b44e2a7edf6711f583ab84"
+    },
+    "medium_seed51": {
+      "file": "results\\ut05\\routes\\emergency\\medium_seed51_amb.rou.xml",
+      "sha256": "07fe0048e50f49888bab218ff56fd336f4c4f6609f834e7dd0a0ce1f83bd4b2c"
+    },
+    "medium_seed52": {
+      "file": "results\\ut05\\routes\\emergency\\medium_seed52_amb.rou.xml",
+      "sha256": "394147d35eac72dbf4bcab6d6318155808093dc24d37d15d9ea130a9313978d1"
+    },
+    "medium_seed53": {
+      "file": "results\\ut05\\routes\\emergency\\medium_seed53_amb.rou.xml",
+      "sha256": "e2d9bd9dbb4b36a2b2cb0577dc8fdc2b83fa4550ba74dda919801bc9e58b26a8"
+    },
+    "medium_seed54": {
+      "file": "results\\ut05\\routes\\emergency\\medium_seed54_amb.rou.xml",
+      "sha256": "4acb04fcef9ac3134ab38df9ec88f590ac1ba819445c44de2c851ed77ecbad23"
+    },
+    "high_seed50": {
+      "file": "results\\ut05\\routes\\emergency\\high_seed50_amb.rou.xml",
+      "sha256": "2effb91d54a8ada347f159a4597479752eaa54bca88b2da99da0e9efeca99547"
+    },
+    "high_seed51": {
+      "file": "results\\ut05\\routes\\emergency\\high_seed51_amb.rou.xml",
+      "sha256": "cbf264b03fe0fb42e00d8ee7b553cdf86ba18268ef18add4dcf044754bf20893"
+    },
+    "high_seed52": {
+      "file": "results\\ut05\\routes\\emergency\\high_seed52_amb.rou.xml",
+      "sha256": "e1795d7f1ffc8344448b0a41db10611852ebe6d935d028667c3cc061deec826f"
+    },
+    "high_seed53": {
+      "file": "results\\ut05\\routes\\emergency\\high_seed53_amb.rou.xml",
+      "sha256": "adf861b2aef45d99686d8ed6ccd8080fc796f8ec9f6bafe2acf375a8305eff19"
+    },
+    "high_seed54": {
+      "file": "results\\ut05\\routes\\emergency\\high_seed54_amb.rou.xml",
+      "sha256": "083d7963d55fdc5746ef6c6bc322e70bf50407ae22d65eefb09af97eaa6e53c9"
+    }
+  },
+  "completed_runs": 40,
+  "failures": [],
+  "event_window": "[ambulance depart, arrival + 60 s], all 4 agents"
+}

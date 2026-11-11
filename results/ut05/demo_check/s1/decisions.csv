@@ -1,0 +1,1 @@
+sim_time_s,agent,phase,green_group,green_elapsed_s,queue_NS,queue_EW,vehicles_NS,vehicles_EW,predicted_NS,predicted_EW,forecast_status,requested,policy_reason,used_forecast,fallback_reason,served_score,waiting_score,messages_used,approved,veto,applied

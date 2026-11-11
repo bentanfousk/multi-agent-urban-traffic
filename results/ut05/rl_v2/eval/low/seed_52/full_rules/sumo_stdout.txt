@@ -1,0 +1,37 @@
+***Starting server on port 58633 ***
+Loading net-file from 'C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\network\ut05_peds\urban_peds.net.xml' ... done (10ms).
+Loading additional-files from 'C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\network\ut05_peds\traffic_lights_peds.add.xml' ... done (1ms).
+Loading route-files incrementally from 'C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\results\ut05\routes\emergency\low_seed52_amb.rou.xml'
+Loading route-files incrementally from 'C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\results\ut05\routes\peds\peds_high_seed52.rou.xml'
+Loading done.
+Simulation version 1.28.0 started with time: 0.00.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 110.49s
+ TraCI-Duration: 105.80s
+ Real time factor: 38.0118
+ UPS: 362.632589
+ UPS-Persons: 6218.685516
+Vehicles:
+ Inserted: 395
+ Running: 0
+ Waiting: 0
+Persons:
+ Inserted: 1200
+ Running: 26
+Statistics (avg of 395):
+ RouteLength: 936.77
+ Speed: 9.67
+ Duration: 101.44
+ WaitingTime: 18.60
+ TimeLoss: 31.76
+ DepartDelay: 0.48
+Pedestrian Statistics (avg of 1174 walks):
+ RouteLength: 682.13
+ Duration: 569.24
+ TimeLoss: 74.13
+DijkstraRouter answered 24440 queries and explored 20.42 edges on average.
+DijkstraRouter spent 0.15s answering queries (0.01ms on average).
+DijkstraRouter answered 1200 queries and explored 85.58 edges on average.
+DijkstraRouter spent 0.04s answering queries (0.03ms on average).

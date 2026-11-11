@@ -1,0 +1,50 @@
+***Starting server on port 62848 ***
+Loading net-file from 'C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\network\ut05_peds\urban_peds.net.xml' ... done (11ms).
+Loading additional-files from 'C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\network\ut05_peds\traffic_lights_peds.add.xml' ... done (1ms).
+Loading route-files incrementally from 'C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\results\ut05\routes\emergency\high_seed51_amb.rou.xml'
+Loading route-files incrementally from 'C:\Users\LENOVO\Documents\Personal\Projects\urban-traffic\results\ut05\routes\peds\peds_high_seed51.rou.xml'
+Loading done.
+Simulation version 1.28.0 started with time: 0.00.
+Warning: Vehicle 'high_01154'; junction collision with vehicle 'high_01204', lane=':J4_2_0', gap=-1.00, time=2282.00, stage=move.
+Warning: Person 'ped639' is jammed on edge ':J4_c3', time=2436.00.
+Warning: Vehicle 'high_01570' collision with person 'ped639', lane=':J2_18_0', time=2706.00, stage=move.
+Warning: Vehicle 'high_01750'; junction collision with vehicle 'high_01476', lane=':J4_19_0', gap=-1.00, time=2961.00, stage=move.
+Warning: Vehicle 'high_01415'; junction collision with vehicle 'high_01267', lane=':J2_8_0', gap=-1.00, time=3052.00, stage=move.
+Warning: Vehicle 'high_01247'; junction collision with vehicle 'high_02022', lane=':J1_5_0', gap=-1.00, time=3149.00, stage=move.
+Warning: Vehicle 'high_02049'; junction collision with vehicle 'high_01348', lane=':J1_11_0', gap=-1.00, time=3383.00, stage=move.
+Warning: Vehicle 'high_02128'; junction collision with vehicle 'high_02170', lane=':J3_2_0', gap=-1.00, time=3479.00, stage=move.
+Warning: Vehicle 'high_02098'; junction collision with vehicle 'high_01501', lane=':J2_11_0', gap=-1.00, time=3568.00, stage=move.
+Warning: Vehicle 'high_01969' collision with person 'ped1071', lane=':J1_16_0', time=3766.00, stage=events.
+Warning: Vehicle 'high_01761'; junction collision with vehicle 'high_02040', lane=':J4_2_0', gap=-1.00, time=3968.00, stage=move.
+Simulation ended at time: 4200.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 124.72s
+ TraCI-Duration: 110.30s
+ Real time factor: 33.676
+ UPS: 10040.266842
+ UPS-Persons: 5603.770105
+Vehicles:
+ Inserted: 2299 (Loaded: 2405)
+ Running: 264
+ Waiting: 106
+ Teleports: 0 (Collisions: 10)
+Persons:
+ Inserted: 1200
+ Running: 24
+ Jammed: 1
+Statistics (avg of 2035):
+ RouteLength: 922.06
+ Speed: 3.12
+ Duration: 528.71
+ WaitingTime: 303.89
+ TimeLoss: 460.07
+ DepartDelay: 24.30
+Pedestrian Statistics (avg of 1176 walks):
+ RouteLength: 693.78
+ Duration: 580.13
+ TimeLoss: 76.50
+DijkstraRouter answered 26119 queries and explored 20.55 edges on average.
+DijkstraRouter spent 0.20s answering queries (0.01ms on average).
+DijkstraRouter answered 1200 queries and explored 86.61 edges on average.
+DijkstraRouter spent 0.03s answering queries (0.03ms on average).

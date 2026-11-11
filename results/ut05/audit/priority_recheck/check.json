@@ -1,0 +1,20 @@
+[
+  {
+    "scenario": "medium",
+    "seed": 50,
+    "summary_identical": false,
+    "differing_keys": [
+      "config"
+    ],
+    "decisions_csv_identical": true
+  },
+  {
+    "scenario": "high",
+    "seed": 50,
+    "summary_identical": false,
+    "differing_keys": [
+      "config"
+    ],
+    "decisions_csv_identical": true
+  }
+]
